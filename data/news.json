@@ -1,8 +1,86 @@
 {
-  "updated_at": "2026-11-29T01:50:43.103987Z",
-  "updated_label": "2026/11/29 10:50",
-  "count": 162,
+  "updated_at": "2026-11-29T19:53:59.811994Z",
+  "updated_label": "2026/11/30 04:53",
+  "count": 161,
   "items": [
+    {
+      "title": "規制改革推進会議 医療分野のＡＩ活用範囲明確化など検討課題に 27年５月頃目途に答申取りまとめ",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81312",
+      "source": "ミクスOnline",
+      "published": "2026-11-29T19:51:00Z",
+      "published_label": "2026/11/30 04:51",
+      "summary": "政府の規制改革推進会議が11月27日、規制・制度改革の今後の検討課題について議論した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "上野厚労相 マンジャロのSNSを通じた個人間売買は薬機法違反 旅行者への過剰処方で医療機関に周知も",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81311",
+      "source": "ミクスOnline",
+      "published": "2026-11-29T19:51:00Z",
+      "published_label": "2026/11/30 04:51",
+      "summary": "上野賢一郎厚労相は11月27日の閣議後会見で、2型糖尿病治療薬・マンジャロのSNS等を通じた個人間売買について、医薬品医療機器等法（薬機法）違反になると改めて注意喚起した。",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "アボットジャパン 松阪市、松坂地区医師会と連携協定 医療DX活用し健康寿命延長目指す",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81309",
+      "source": "ミクスOnline",
+      "published": "2026-11-29T19:50:00Z",
+      "published_label": "2026/11/30 04:50",
+      "summary": "アボットジャパンと三重県松阪市、松阪地区医師会の3者は11月27日、医療DXを活用した市民の健康寿命延伸に向け、連携協定を結んだ。アボットの診断支援システム「DSS」を用いて、血液検査の結果や問診データなどを継続的に解析し、隠れた重症化リスクのある人を早期に発見・治療する取り組み。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "MSD キイトルーダ／キイジェクト 進行・再発の子宮体がん１次治療の単剤療法を一変申請",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81302",
+      "source": "ミクスOnline",
+      "published": "2026-11-29T19:50:00Z",
+      "published_label": "2026/11/30 04:50",
+      "summary": "MSDは11月26日、がん免疫療法薬で抗PD-1抗体のキイトルーダ点滴静注（一般名：ペムブロリズマブ）とキイジェクト配合皮下注（ペムブロリズマブ／ベラヒアルロニダーゼ アルファ）について、進行・再発の子宮体がんに対する１次治療における単剤療法を一変申請したと発表した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "肥満を伴う喘息の重度増悪抑制、GLP-1関連薬vs.テゼペルマブ",
+      "link": "https://www.carenet.com/news/general/carenet/64042?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-11-29T19:00:00Z",
+      "published_label": "2026/11/30 04:00",
+      "summary": "肥満は喘息の転帰不良と関連する。グルカゴン様ペプチド-1（GLP-1）受容体作動薬やGLP-1/グルコース依存性インスリン分泌刺激ポリペプチド（GIP）受容体作動薬は、体重減少をもたらすほか、既存の生物学的製剤と…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "IDH1変異陽性胆道がんにイボシデニブ、遺伝子検査はいつ行う？／日本セルヴィエ",
+      "link": "https://www.carenet.com/news/general/carenet/64032?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-11-29T19:00:00Z",
+      "published_label": "2026/11/30 04:00",
+      "summary": "日本セルヴィエは2026年6月、イボシデニブ（商品名：ティブソボ）について、がん化学療法後に増悪したIDH1遺伝子変異陽性の治癒切除不能な胆道がんへの適応追加承認を取得したと発表した。イボシデニブは2025年3…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
     {
       "title": "薬局の個別指導の対象や流れ、確認されるポイントと対策",
       "link": "https://pharmacist.m3.com/column/summary/8041?promotionCode=op_pcolumn",
@@ -134,19 +212,6 @@
         "その他"
       ],
       "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "麻しん排除認定失う、米国のワクチン接種低下が深刻",
-      "link": "https://www.carenet.com/hihyofri/338.html?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-27T01:00:03Z",
-      "published_label": "2026/11/27 10:00",
-      "summary": "米国が26年間維持してきた麻しん排除の認定を失いました。小児のワクチン接種率が下がり、接種免除が広がる中、トランプ政権はMMRの単剤接種方針を提示。この状況をどう見るべきか、村上氏が考察します。",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
@@ -464,32 +529,6 @@
       "summary": "日本医療政策機構は11月26日、医療機関がＡＩ診断支援機器を導入する際の初期費用を支える「ＡＩ診断支援導入バウチャー」の創設に関する提言を発表した。",
       "tags": [
         "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "心血管高リスク/CKD肥満成人へのsurvodutide、心血管リスクは増加せず／Lancet",
-      "link": "https://www.carenet.com/news/journal/carenet/64043?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-26T19:00:00Z",
-      "published_label": "2026/11/27 04:00",
-      "summary": "心血管疾患または慢性腎臓病（CKD）を有する、あるいは心血管疾患リスクが高い肥満成人において、グルカゴン受容体とGLP-1受容体の二重作動薬（デュアルアゴニスト）survodutideは、プラセボと比較し主要心血管イ…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "出産後のGLP-1薬使用開始、約7年で24倍に",
-      "link": "https://www.carenet.com/news/general/hdn/63912?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-26T19:00:00Z",
-      "published_label": "2026/11/27 04:00",
-      "summary": "米国では、出産後に肥満症や2型糖尿病の治療に用いられるGLP-1受容体作動薬の使用を開始する女性が急増していることが、新たな研究で明らかになった。出産後6カ月以内に同薬の使用を開始した女性の割合は、2018年…",
-      "tags": [
-        "学術・エビデンス"
       ],
       "importance": 2,
       "keywords": []
@@ -1101,45 +1140,6 @@
       "keywords": []
     },
     {
-      "title": "AZ 福島県と乳がん受診支援 医療機関のアクセスや専門性など検索するツール提供",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81252",
-      "source": "ミクスOnline",
-      "published": "2026-11-19T19:50:00Z",
-      "published_label": "2026/11/20 04:50",
-      "summary": "アストラゼネカは11月18日、福島県および福島県がん診療連携協議会と連携し、乳がん検診の精密検査受診を支援する「福島県乳がん検診受診支援プロジェクト」を始動したと発表した。検査受診者が、医療機関へのアクセスや診療実績、専門性など、受診する際に必要な情報を確認できる病院検索ツールを提供するというもの。2027年３月頃までに県内での利用開始を目指す。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "アッヴィ スキリージの55mgシリンジを発売 ４つの乾癬適応で６歳以上・40kg未満の小児に投与可能...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81242",
-      "source": "ミクスOnline",
-      "published": "2026-11-19T19:49:00Z",
-      "published_label": "2026/11/20 04:49",
-      "summary": "アッヴィは11月18日、ヒト化抗ヒトIL-23p19モノクローナル抗体製剤・スキリージ（一般名：リサンキズマブ（遺伝子組換え））の新剤形となるスキリージ皮下注55mgプレフィルドシリンジを発売した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "インフルエンザ ９月の患者数は推計約64万人 過去10年で最多 10代の割合が例年と比べ低く",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81075",
-      "source": "ミクスOnline",
-      "published": "2026-11-19T19:49:00Z",
-      "published_label": "2026/11/20 04:49",
-      "summary": "2026年９月のインフルエンザ治療薬の推計処方患者数が約64万人だったことがわかった。",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
       "title": "動画で見て聞く「逆流性食道炎の患者の処方が、ネキシウムCapからガスター錠へ変更された理由は？」",
       "link": "https://pharmacist.m3.com/column/movie/7984?promotionCode=op_pcolumn",
       "source": "Web監視",
@@ -1163,19 +1163,6 @@
         "承認・新薬"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "塩野義製薬・手代木社長CEO 米国IntraBio社の買収完了を報告 グローバルで希少疾患領域を強化...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81247",
-      "source": "ミクスOnline",
-      "published": "2026-11-18T19:53:00Z",
-      "published_label": "2026/11/19 04:53",
-      "summary": "塩野義製薬の手代木功代表取締役会長兼社長CEOは11月18日に開催した「SHIONOGI R&D Day 2026」で、米国IntraBio社の買収が完了したと報告した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
