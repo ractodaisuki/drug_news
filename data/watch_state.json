@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T19:30:13.049980Z",
+  "updated_at": "2026-11-29T01:50:43.103590Z",
   "sites": {
     "https://pharmacist.m3.com/column::::li.m3p-column-list__item::a.m3-heading1::a.m3-heading1::.m3p-column-list__description::.m3p-column-list__tagwarap a": {
       "name": "m3.com 薬剤師コラム",
       "url": "https://pharmacist.m3.com/column",
       "tag": "薬剤師コラム",
-      "hash": "3fb3278c79d4a741223e78812ecc304566a5e41be7c8ca93311b98d29e6c278b",
-      "last_checked_at": "2026-11-28T19:30:11.253634Z",
-      "last_changed_at": "2026-11-28T19:30:11.253634Z"
+      "hash": "953f4825ac00b98bb92b81affdd895b6f9779224b2f769bc04739b8f62b1fd56",
+      "last_checked_at": "2026-11-29T01:50:41.736177Z",
+      "last_changed_at": "2026-11-29T01:50:41.736177Z"
     }
   }
 }
