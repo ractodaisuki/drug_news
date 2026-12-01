@@ -1,8 +1,441 @@
 {
-  "updated_at": "2026-11-30T12:54:12.700804Z",
-  "updated_label": "2026/11/30 21:54",
-  "count": 161,
+  "updated_at": "2026-12-01T05:29:05.169168Z",
+  "updated_label": "2026/12/01 14:29",
+  "count": 162,
   "items": [
+    {
+      "title": "日本女性薬剤師会 研修会 2026/12",
+      "link": "https://www.yakuji.co.jp/entry142404.html",
+      "source": "薬事日報",
+      "published": "2026-12-01T04:48:43Z",
+      "published_label": "2026/12/01 13:48",
+      "summary": "2026年度第2回医療安全Webセミナー「心不全」 今回のセミナーは心不全を取り上げます。この分野でご活躍の新潟大学大学院 医歯学総合研究科循環器内科学教授で日…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "日薬 岩月会長「薬局の集約化なじまず」‐財政審建議に反論",
+      "link": "https://www.yakuji.co.jp/entry142292.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:31:27Z",
+      "published_label": "2026/12/01 08:31",
+      "summary": "日本薬剤師会の岩月進会長は11月25日の定例会見で、財務省の財政制度等審議会が秋の建議において規制的な手法を含む薬局の集約化・適正化を提言したことに対し、「医…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【PMDA】製造現場の配置形骸化‐無菌試験不適合事例で",
+      "link": "https://www.yakuji.co.jp/entry142290.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:30:58Z",
+      "published_label": "2026/12/01 08:30",
+      "summary": "医薬品医療機器総合機構（PMDA）は、無菌試験の不適合事例に関するオレンジレター（GMP／GCTP調査事例速報）の後編を発出し、製造現場での作業資格認定や人員…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "薬事日報 薬学生新聞 2026/12/01 就職準備特集号",
+      "link": "https://www.yakuji.co.jp/entry142239.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:29:19Z",
+      "published_label": "2026/12/01 08:29",
+      "summary": "薬学生の学業・生活を支援する「薬事日報 薬学生新聞」をPDFファイルでご覧いただけます。 ■PDFファイルはコチラ（約4.27MB） また、下記に各記事タ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【ヒト・シゴト・ライフスタイル】豪州でメディケーションレビュー‐薬物治療を個別最適化 ヒューズデールファーマシー 中村真未さん",
+      "link": "https://www.yakuji.co.jp/entry142354.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:18:56Z",
+      "published_label": "2026/12/01 08:18",
+      "summary": "オーストラリア・メルボルンの薬局で働く薬剤師の中村真未さんは、薬局業務を行う傍ら、コンサルタント薬剤師として、薬物治療全体を評価する「メディケーションレビュー…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【各業界の動向と展望をチェック！】薬局の価値を競う時代に～保険薬局～",
+      "link": "https://www.yakuji.co.jp/entry142353.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:16:43Z",
+      "published_label": "2026/12/01 08:16",
+      "summary": "保険薬局を取り巻く環境に地殻変動が起きている。厚生労働省が発表した2025年度の調剤医療費（電算処理分）によると、処方箋枚数は前年度比1.1％減の8億8669…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【各業界の動向と展望をチェック！】急速に高まる中国の存在感～製薬産業～",
+      "link": "https://www.yakuji.co.jp/entry142352.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:14:54Z",
+      "published_label": "2026/12/01 08:14",
+      "summary": "製薬産業界で中国の存在感が急速に高まっている。時代の変わり目である。製薬市場は長らく、新薬を創出でき、確立された薬事規制がある日米欧を軸に進んできた。それが今…",
+      "tags": [
+        "業界動向",
+        "承認・新薬"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【各業界の動向と展望をチェック！】病棟薬剤業務に高い評価～病院薬剤師～",
+      "link": "https://www.yakuji.co.jp/entry142351.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:12:45Z",
+      "published_label": "2026/12/01 08:12",
+      "summary": "病院薬剤師の業務は年々拡大し、その役割について、国や医療関係者も理解を深めるようになっている。その表れの一つが、2026年度の診療報酬改定で、病棟薬剤業務実施…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【各業界の動向と展望をチェック！】調剤、食品拡大し利便性向上～ドラッグストア～",
+      "link": "https://www.yakuji.co.jp/entry142350.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:10:55Z",
+      "published_label": "2026/12/01 08:10",
+      "summary": "日本チェーンドラッグストア協会（JACDS）が公表した2025年度版「日本のドラッグストア実態調査」の結果によると、ドラッグストアの全国総売上高は10兆642…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【薬学生キャリア相談Q＆A】グループディスカッションのコツは？ キャリア・ポジション代表取締役 西鶴智香",
+      "link": "https://www.yakuji.co.jp/entry142349.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:08:55Z",
+      "published_label": "2026/12/01 08:08",
+      "summary": "Q 薬学部5年生です。数社のインターンシップに参加中ですが、グループディスカッションで上手に議論することが苦手だと自覚しました。選考会でもグループディスカッシ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本薬学生連盟・先輩薬剤師に聞く進路選択】質問重ね入職後をイメージ 公益財団法人がん研究会有明病院薬剤部 橋本全子さんに聞く（九州大学薬学部2025年3月卒業）",
+      "link": "https://www.yakuji.co.jp/entry142347.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:06:10Z",
+      "published_label": "2026/12/01 08:06",
+      "summary": "日本薬学生連盟広報部は、薬学部を卒業して社会で活躍する先輩に、進路選択に関するお話を伺いました。庄司春菜（東京薬科大学薬学部4年生）、柘植風果（金城学院大学薬…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本薬学生連盟・先輩薬剤師に聞く進路選択】今やりたいことに取り組む パナプラス薬局 水谷朋加さんに聞く（名城大学薬学部2024年3月卒業）",
+      "link": "https://www.yakuji.co.jp/entry142346.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:04:51Z",
+      "published_label": "2026/12/01 08:04",
+      "summary": "――学生時代はどのような薬剤師になりたいと考えていましたか。 実務実習に行く頃まで、薬剤師という職業に憧れを持てませんでした。その理由は、閉鎖的な場所で同じ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【これから『薬』の話をしよう】臨床判断における「平均の罠」 医療法人徳仁会中野病院薬局 青島周一",
+      "link": "https://www.yakuji.co.jp/entry142345.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:02:53Z",
+      "published_label": "2026/12/01 08:02",
+      "summary": "臨床情報を取り扱う上で、しばしば平均という概念が用いられます。平均体重や平均身長、平均血圧など、診療ガイドラインや医学論文には、平均で示された臨床情報が数多く…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【薬ゼミ国試対策】直前、最終チェックポイント",
+      "link": "https://www.yakuji.co.jp/entry142343.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T23:00:18Z",
+      "published_label": "2026/12/01 08:00",
+      "summary": "学校法人医学アカデミーグループ薬学ゼミナール 第112回薬剤師国家試験が2027年2月20、21日に実施されます。これからの限られた時間でタイパ良く学修するた…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "第12回DIA医療機器開発シンポジウム 生成AIを組み込んだ医療機器の評価と、承認申請に向けた医療データの活用で議論",
+      "link": "https://www.yakuji.co.jp/entry142341.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:39:22Z",
+      "published_label": "2026/12/01 07:39",
+      "summary": "ディー・アイ・エー・ジャパンが11月27日に東京・日本橋で開いた第12回DIA医療機器開発シンポジウムのラウンドテーブルディスカッションでは、第1部と第2部の…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】濃密メレンゲテクスチャーの毛穴レス下地に新色登場‐毛穴をぼかし、カラーコントロールで肌トーンまで整うクリーンな肌へ A’pieu",
+      "link": "https://www.yakuji.co.jp/entry142339.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:38:35Z",
+      "published_label": "2026/12/01 07:38",
+      "summary": "韓国コスメブランドA’pieu（アピュー）は、濃密なメレンゲテクスチャーの毛穴下地にカラーコントロール機能が追加された「アピュー ウォーターロック メレンゲ …",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【東陽テクニカ】放射線測定装置メーカー「アロカ」を子会社化‐エネルギー・医療分野でさらなる成長を目指す",
+      "link": "https://www.yakuji.co.jp/entry142334.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:34:05Z",
+      "published_label": "2026/12/01 07:34",
+      "summary": "東陽テクニカは11月24日付けで、放射線測定装置メーカーであるアロカの全株式を取得し、子会社化した。東陽テクニカグループとしては本格的な計測器メーカーの取得は…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【三井化学】高屈折率メガネレンズ材料「MR」、中国「知名商標ブランド評価制度」で「AAA」評価",
+      "link": "https://www.yakuji.co.jp/entry142333.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:33:23Z",
+      "published_label": "2026/12/01 07:33",
+      "summary": "三井化学は11月27日、同社の高屈折率メガネレンズ材料ブランド「MR」が、中国の「知名商標ブランド評価制度」で日本企業として初めて「AAA」の評価を取得したと…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】「Aplio me X / Women’s Healthモデル」発売‐産婦人科向け超音波診断装置の販売事業を加速 キヤノンMJ、コニカミノルタJ",
+      "link": "https://www.yakuji.co.jp/entry142331.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:32:19Z",
+      "published_label": "2026/12/01 07:32",
+      "summary": "キヤノンメディカルシステムズ（キヤノンMS）とコニカミノルタジャパン（コニカミノルタJ）は11月27日、キヤノンが製造する女性診療に特化した超音波診断装置「A…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】「ファインパルス RR」を発売‐呼吸数も測定できるパルスオキシメータ テルモ",
+      "link": "https://www.yakuji.co.jp/entry142329.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:31:16Z",
+      "published_label": "2026/12/01 07:31",
+      "summary": "テルモは11月30日、血中酸素飽和度と脈拍数に加え、呼吸数を同時に測定できる「テルモパルスオキシメータA ファインパルス RR」を医療機関向けに発売した。同製…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【積水化学】「水循環ACTIVE企業」に認証",
+      "link": "https://www.yakuji.co.jp/entry142328.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T22:30:33Z",
+      "published_label": "2026/12/01 07:30",
+      "summary": "積水化学工業はこのほど、内閣官房水循環政策本部事務局が実施する令和8年度「水循環企業登録・認証制度」で、「水量水質カテゴリー」と「人材資金カテゴリー」の両カテ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "複数規格ある薬一覧",
+      "link": "https://yakuzaic.com/archives/145958",
+      "source": "くすりの勉強（薬剤師のブログ）",
+      "published": "2026-11-30T22:00:00Z",
+      "published_label": "2026/12/01 07:00",
+      "summary": "複数規格ある主な粉薬一覧 医薬品名 規格 L-ケフレックス® 顆粒50%、小児用顆粒20% アスベリン® 散10%、DS2% イグザレルト® DS小児用51.7mg、DS小児用103.4mg、細粒分包10mg、細粒分包1 […] The post 複数規格ある薬一覧 first appeared on くすりの勉強 -薬剤師のブログ-.",
+      "tags": [
+        "医療安全"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【神奈川県薬】診療所が薬局に購入依頼‐「モーラステープ売って」",
+      "link": "https://www.yakuji.co.jp/entry142288.html",
+      "source": "薬事日報",
+      "published": "2026-11-30T21:31:46Z",
+      "published_label": "2026/12/01 06:31",
+      "summary": "東京都内や神奈川県横浜市内の薬局にクリニックから医薬品の購入・提供を求める電話が相次いでいる。神奈川県薬剤師会によると、品川区のクリニックから複数の会員薬局に…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "バイエル薬品 「Bayer Co.Lab Japan」始動 対話重視の伴走型支援へ アイデア段階から...",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81319",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T20:00:00Z",
+      "published_label": "2026/12/01 05:00",
+      "summary": "バイエル薬品は、新たなオープンイノベーションモデル「Bayer Co.Lab Japan」を始動した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "ヘルスケア産業プラットフォーム 27年度改定へ薬価引き下げ凍結を厚労省に要請 米MFN対応も焦点に",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81317",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T19:51:00Z",
+      "published_label": "2026/12/01 04:51",
+      "summary": "医薬関連労組で構成するヘルスケア産業プラットフォームは11月30日、2027年度薬価改定における薬価引下げ凍結を求める要請書を厚生労働省大臣官房の安藤公一医薬産業振興審議官に手渡した。",
+      "tags": [
+        "薬価・制度",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "新薬等19製品承認へ 初のシェーグレン症候群治療薬・コニデイアなど 薬事審・第二部会が了承",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81318",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T19:50:00Z",
+      "published_label": "2026/12/01 04:50",
+      "summary": "厚生労働省の薬事審議会・医薬品第二部会は11月30日、ノバルティス ファーマの国内初のシェーグレン症候群治療薬・コニデイア皮下注（一般名：イアナルマブ）など新薬７製品の承認の可否を審議し、承認を了承した。",
+      "tags": [
+        "承認・新薬",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "中外製薬 ピアスカイで非典型溶血性尿毒症症候群の適応追加を承認申請 希少疾病用医薬品に指定",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81316",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T19:50:00Z",
+      "published_label": "2026/12/01 04:50",
+      "summary": "中外製薬は11月30日、抗補体C5リサイクリング抗体・ピアスカイ注（一般名：クロバリマブ（遺伝子組換え））について、非典型溶血性尿毒症症候群（aHUS）に係る適応追加を承認申請したと発表した。",
+      "tags": [
+        "承認・新薬",
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "協和キリン MLDに対する造血幹細胞遺伝子治療・リブルメディの承認取得 １回投与で使用",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81315",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T19:50:00Z",
+      "published_label": "2026/12/01 04:50",
+      "summary": "協和キリンは11月30日、特定の病型の異染性白質ジストロフィー（MLD）に対する１回投与の造血幹細胞遺伝子治療・リブメルディ点滴静注（一般名：アチダルサゲン オートテムセル）の承認を取得したと発表した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "オオカド 製薬企業・医療機器メーカー向けのPSP研修、ワークショップ提供 患者に役立つ支援戦略立案",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81314",
+      "source": "ミクスOnline",
+      "published": "2026-11-30T19:49:00Z",
+      "published_label": "2026/12/01 04:49",
+      "summary": "株式会社オオカド（代表取締役：大角知也）は11月30日、製薬企業・医療機器メーカーを対象に患者サポートプログラム（PSP）を企画立案する研修・現地ワークショップの提供を開始すると発表した。",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "非糖尿病の肥満成人の減量にribupatideが有効／JAMA",
+      "link": "https://www.carenet.com/news/journal/carenet/64058?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-11-30T19:00:00Z",
+      "published_label": "2026/12/01 04:00",
+      "summary": "ribupatideは、減量を目的に開発が進められているグルコース依存性インスリン分泌刺激ポリペプチド（GIP）受容体とグルカゴン様ペプチド-1（GLP-1）受容体の二重作動薬（デュアルアゴニスト）。中国・復旦大学のL…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "管理薬剤師の責任見える化、161項目のチェックリスト作成",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/trend/202612/595190.html",
+      "source": "日経メディカル Online",
+      "published": "2026-11-30T15:00:00Z",
+      "published_label": "2026/12/01 00:00",
+      "summary": "薬局の法令遵守や従業員の管理監督など、幅広い役割を担う管理薬剤師。求められる知識や業務は多岐にわたり、勤務先での経験や管理薬剤師歴の長さなどによってその能力にはばらつきがある。愛知県薬剤師会は2026年8月、管理薬剤師の資質向上を目的に、必要な知識や業務を整理した161項目のチェックリストを作成した。作成の狙いと薬局での活用法を聞いた。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "病院薬剤師が在宅訪問し退院後の服薬管理を支援",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/trend/202612/595323.html",
+      "source": "日経メディカル Online",
+      "published": "2026-11-30T15:00:00Z",
+      "published_label": "2026/12/01 00:00",
+      "summary": "病院薬剤師が、退院後も在宅での服薬支援が必要な患者の自宅を訪問し、服薬管理や処方提案、多職種との情報共有を行うことで、地域での治療継続を支えている。2026年11月21～23日に金沢市で開催された第36回日本医療薬学会年会で、浅ノ川総合病院（金沢市）薬剤部長の笹山潔氏は、自施設が2015年4月から取り組んでいる、病院薬剤師による在宅訪問の成果と課題について発表した。",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "抗菌薬適正使用体制加算の新ルールでボーダーラインが約10ポイント上昇、47.25％に",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595378.html",
+      "source": "日経メディカル Online",
+      "published": "2026-11-30T15:00:00Z",
+      "published_label": "2026/12/01 00:00",
+      "summary": "2026年11月27日、抗菌薬の使用状況サーベイランスを実施しているAMR臨床リファレンスセンターJ-SIPHE（感染対策連携共通プラットフォーム）事務局が、「外来抗菌薬に係るAWaRe分類での評価2026年度3回目レポート」を公開した。今回から集計仕様が変更されており、抗菌薬適正使用体制加算（5点）の対象となるAccess抗菌薬の使用比率のボーダーラインは、前回のレポート公開時（2026年8月）から約10ポイント上昇の47.25％と…",
+      "tags": [
+        "安全性情報"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "動画で見て聞く「救急での軽度熱傷の対処法は？」",
       "link": "https://pharmacist.m3.com/column/movie/7990?promotionCode=op_pcolumn",
@@ -17,163 +450,6 @@
       "keywords": []
     },
     {
-      "title": "日本薬剤師研修センター 研修会 2026/12",
-      "link": "https://www.yakuji.co.jp/entry141926.html",
-      "source": "薬事日報",
-      "published": "2026-11-30T01:30:27Z",
-      "published_label": "2026/11/30 10:30",
-      "summary": "巻頭言 AIを使って薬剤師の新たな役割を考えてみませんか？ 厚生労働省 大臣官房審議官（医薬担当） 中井清人 私事ではありますが、役人生活も35年を超えてしまい…",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "オピオイドが効きにくい、それは本当に耐性？",
-      "link": "https://www.carenet.com/series/kanwa/cg005252_136.html?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-30T01:00:08Z",
-      "published_label": "2026/11/30 10:00",
-      "summary": "がん患者の長期フォローが増える中、オピオイドが効きにくいという訴えを受けることがあります。効果減弱の理由を耐性と決めつけず、病状や痛みの性状、服薬状況を慎重に見極めるアプローチを解説します。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【AMED事業】小児薬開発を一層後押し‐国内試験省力化へ条件整理",
-      "link": "https://www.yakuji.co.jp/entry142287.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T23:31:58Z",
-      "published_label": "2026/11/30 08:31",
-      "summary": "日本医療研究開発機構（AMED）の医薬品等規制調和・評価研究事業で、小児用医薬品の開発促進に向けた薬事規制上の方策を検討する研究が始まった。2026～28年度…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【機器・体診部会】糖尿病患者と予備群中心‐血糖測定検査薬OTC化",
-      "link": "https://www.yakuji.co.jp/entry142289.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T23:30:19Z",
-      "published_label": "2026/11/30 08:30",
-      "summary": "厚生労働省は25日の薬事審議会医療機器・体外診断薬部会に、穿刺血を用いた血糖自己測定（SMBG）検査薬の一般用検査薬（OTC）への転用に向けた対応方針案を示し…",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【DIAジャパン】第12回DIA医療機器開発シンポジウム開催",
-      "link": "https://www.yakuji.co.jp/entry142263.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:37:13Z",
-      "published_label": "2026/11/30 07:37",
-      "summary": "一般社団法人ディー・アイ・エー・ジャパンは11月27日、東京・日本橋本町の日本橋ライフサイエンスビルディングで、第12回DIA医療機器開発シンポジウムを開いた…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ミンテルジャパン調査レポート】日本女性の4割が美容製品の定期購入を経験、一方で利用理由トップは「特に理由なし」",
-      "link": "https://www.yakuji.co.jp/entry142262.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:36:45Z",
-      "published_label": "2026/11/30 07:36",
-      "summary": "グローバル市場調査会社Mintel Groupの日本法人であるミンテルジャパン（東京都千代田区）は、最新のミンテルジャパンレポート「BPC（ビューティ＆パーソ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【LSIメディエンス／APGアジア準訳】感染症mNGS技術の臨床研究で連携・協力の基本合意書を締結",
-      "link": "https://www.yakuji.co.jp/entry142261.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:35:27Z",
-      "published_label": "2026/11/30 07:35",
-      "summary": "LSIメディエンスと台湾の亞洲準譯股份有限公司（APG Taiwan）および同社の日本子会社であるAPG アジア準訳ジャパン（Asia Pathogenomi…",
-      "tags": [
-        "感染症・ワクチン",
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【積水ホームテクノ】「入浴介助と入浴設備」実態調査を公開‐71.5％が移乗介助に負担",
-      "link": "https://www.yakuji.co.jp/entry142260.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:34:56Z",
-      "published_label": "2026/11/30 07:34",
-      "summary": "積水ホームテクノは「いい風呂の日」の11月26日、介護施設・事業所における入浴介助の実態と、今後の入浴設備に求められる機能を明らかにするため実施した、アンケー…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【東京科学大／鶴見大／三井化学】3Dプリンターで製作した総入れ歯、良好な臨床成績を確認",
-      "link": "https://www.yakuji.co.jp/entry142259.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:33:18Z",
-      "published_label": "2026/11/30 07:33",
-      "summary": "東京科学大学医歯学総合研究科口腔デジタルプロセス学分野の岩城麻衣子准教授、高齢者歯科学分野の金澤学教授らの研究グループは11月26日、鶴見大学歯学部口腔リハビ…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【キヤノンMS】「画論34th The Best Image」12月3日に最終審査／結果発表式を開催",
-      "link": "https://www.yakuji.co.jp/entry142258.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:32:02Z",
-      "published_label": "2026/11/30 07:32",
-      "summary": "キヤノンメディカルシステムズは12月13日午前10時から、東京・丸の内のJPタワーホール＆カンファレンスで「画論34th The Best Image」の最終…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ニプロ】脳血管内OCTイメージングシステム、臨床試験で主要な有効性評価を達成",
-      "link": "https://www.yakuji.co.jp/entry142257.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:31:40Z",
-      "published_label": "2026/11/30 07:31",
-      "summary": "ニプロは11月26日、同社の持分法適用会社である米国のSpryte Medical（Spryte）が米国で開発を進める、世界初の「脳血管内（Neuro）OCT…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【富士通】「未来のトイレ」体験のプロトタイプ開発‐TOTOと横浜市立盲特別支援学校との共創通じ",
-      "link": "https://www.yakuji.co.jp/entry142253.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T22:30:28Z",
-      "published_label": "2026/11/30 07:30",
-      "summary": "富士通は11月27日、TOTOおよび横浜市立盲特別支援学校の生徒との共創を通じて、トイレ空間のレイアウトや人の移動を触覚で把握できる空間知覚装置「FURERO…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "クレアチンとクレアチニンは何が違う？―筋肉と腎機能をつなぐ2つの物質",
       "link": "https://yakuzaic.com/archives/144465",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -184,99 +460,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【自民党PTが決議案】MFNは薬価で機動的対応‐社会保障費と別枠財源を",
-      "link": "https://www.yakuji.co.jp/entry142285.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:33:35Z",
-      "published_label": "2026/11/30 06:33",
-      "summary": "自民党は25日、社会保障制度調査会と創薬力の強化育成等に関するプロジェクトチームの合同会議を開き、「わが国の創薬力向上に関する決議案」を座長一任で了承した。医…",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【アステラス製薬】iPS細胞製品が臨床入り‐網膜細胞で視力回復目指す",
-      "link": "https://www.yakuji.co.jp/entry142283.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:32:44Z",
-      "published_label": "2026/11/30 06:32",
-      "summary": "アステラス製薬は、iPS細胞由来の網膜色素上皮細胞を用いて眼の難病である黄斑ジストロフィーの視力回復を目指す「ASP2020」を臨床試験入りさせた。米国食品医…",
-      "tags": [
-        "業界動向",
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【田辺ファーマ】道修町「知らない」が62.7％‐前年から1.7ポイント改善",
-      "link": "https://www.yakuji.co.jp/entry142203.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:31:46Z",
-      "published_label": "2026/11/30 06:31",
-      "summary": "製薬企業が集まる「道修町」について「知っていることはない」と回答した人は62.7％だったことが、田辺ファーマが一般の人を対象に毎年行っているアンケート結果で明…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ツムラ】調剤薬局を中心に展開へ‐「薬用養命酒」お試しサイズ",
-      "link": "https://www.yakuji.co.jp/entry142207.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:30:23Z",
-      "published_label": "2026/11/30 06:30",
-      "summary": "ツムラは、連結子会社化した養命酒製造の主力製品「薬用養命酒」（第2類医薬品）について、新たに投入した300mLの「お試しサイズ」を調剤薬局を中心に展開する方針…",
-      "tags": [
-        "薬局経営",
-        "一般用医薬品"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "本社を日比谷フォートタワーへ移転 ツムラ",
-      "link": "https://www.yakuji.co.jp/entry142278.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:03:31Z",
-      "published_label": "2026/11/30 06:03",
-      "summary": "ツムラ＝本社を東京・赤坂から西新橋の日比谷フォートタワーへ移し、24日から業務を開始した。 本社機能をワンフロアに集約し、組織間のコミュニケーションと連携を…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】再発乳癌治療薬を発売‐内分泌療法抵抗性の選択肢 アストラゼネカ日本法人",
-      "link": "https://www.yakuji.co.jp/entry142276.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:02:21Z",
-      "published_label": "2026/11/30 06:02",
-      "summary": "アストラゼネカ日本法人は27日、再発乳癌の治療薬「エトカマ錠75mg」（一般名：カミゼストラント）を新発売した。効能・効果は「内分泌療法中にESR1遺伝子変異…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "ステミラック注の本承認、広がる治療の可能性",
-      "link": "https://www.yakuji.co.jp/entry142277.html",
-      "source": "薬事日報",
-      "published": "2026-11-29T21:01:09Z",
-      "published_label": "2026/11/30 06:01",
-      "summary": "◆急性期脊髄損傷を対象とするニプロの再生医療等製品「ステミラック注」が本承認を取得した。条件・期限付承認から本承認への移行は国内初の事例となる ◆脊髄を損傷する…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
@@ -342,32 +525,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "肥満を伴う喘息の重度増悪抑制、GLP-1関連薬vs.テゼペルマブ",
-      "link": "https://www.carenet.com/news/general/carenet/64042?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-29T19:00:00Z",
-      "published_label": "2026/11/30 04:00",
-      "summary": "肥満は喘息の転帰不良と関連する。グルカゴン様ペプチド-1（GLP-1）受容体作動薬やGLP-1/グルコース依存性インスリン分泌刺激ポリペプチド（GIP）受容体作動薬は、体重減少をもたらすほか、既存の生物学的製剤と…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "IDH1変異陽性胆道がんにイボシデニブ、遺伝子検査はいつ行う？／日本セルヴィエ",
-      "link": "https://www.carenet.com/news/general/carenet/64032?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-11-29T19:00:00Z",
-      "published_label": "2026/11/30 04:00",
-      "summary": "日本セルヴィエは2026年6月、イボシデニブ（商品名：ティブソボ）について、がん化学療法後に増悪したIDH1遺伝子変異陽性の治癒切除不能な胆道がんへの適応追加承認を取得したと発表した。イボシデニブは2025年3…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
@@ -691,34 +848,6 @@
       "keywords": []
     },
     {
-      "title": "スチル病のマクロファージ活性化症候群に初の治療薬",
-      "link": "https://medical.nikkeibp.co.jp/leaf/all/series/drug/update/202611/595338.html",
-      "source": "日経メディカル Online",
-      "published": "2026-11-26T15:00:00Z",
-      "published_label": "2026/11/27 00:00",
-      "summary": "2026年11月16日、ヒト抗インターフェロンγ（IFNγ）モノクローナル抗体エマパルマブ（遺伝子組換え）（商品名ガミファント点滴静注液50mg）が発売された。同薬は、9月16日に製造販売が承認され、11月13日に薬価収載されていた。適応は「全身型若年性特発性関節炎または成人発症スチル病に伴うマクロファージ活性化症候群」、用法用量は「初回に6mg/kgを、その後の5回は3日ごとに3mg/kgを、以降は週2回3mg/kgを、1時間以上か…",
-      "tags": [
-        "承認・新薬",
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "日赤90病院のうちロボット支援手術に関する加算の届け出は23.3％",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/t358/202611/595344.html",
-      "source": "日経メディカル Online",
-      "published": "2026-11-26T15:00:00Z",
-      "published_label": "2026/11/27 00:00",
-      "summary": "外科系学会社会保険委員会連合（外保連）は2026年11月16日、「2026年度診療報酬改定の検証と課題」をテーマに、メディア向けの説明を実施。大森赤十字病院院長の橋口陽二郎氏は、全国の赤十字病院90施設における外科関連の新加算の届け出状況を紹介し、500床未満の病院では、外科医療確保特別加算や内視鏡手術用支援機器加算の届け出が難しい状況にあることを説明した。このうち内視鏡手術用支援機器加算については、半数に当たる45病院がロボットを保…",
-      "tags": [
-        "薬価・制度",
-        "学術・エビデンス"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "動画で見て聞く「レム睡眠行動障害の薬剤選択」",
       "link": "https://pharmacist.m3.com/column/movie/7988?promotionCode=op_pcolumn",
       "source": "Web監視",
@@ -838,32 +967,6 @@
       "keywords": []
     },
     {
-      "title": "嚥下困難でナルサス錠を注射薬に切り替えるには",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/diquiz/202611/595315.html",
-      "source": "日経メディカル Online",
-      "published": "2026-11-25T15:00:00Z",
-      "published_label": "2026/11/26 00:00",
-      "summary": "膵臓がんのため、在宅療養している75歳男性のSさん。医師の診療に薬剤師が同行した際、医師がSさんについて次のように相談しました。嚥下困難が進んで、錠剤を飲むのが難しくなっているようです。今服用してもらっているオピオイドのナルサスを、注射薬のナルベインに切り替えたいと思いますが、どのように変更するのがよいでしょう。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "「自主回収だから薬を交換して」と訴えられて",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/kumagai/202611/595307.html",
-      "source": "日経メディカル Online",
-      "published": "2026-11-25T15:00:00Z",
-      "published_label": "2026/11/26 00:00",
-      "summary": "半年ほど前（2026年6月）ですが、ラックビー錠の自主回収（クラスII）が発生しました。そしてつい最近、それを何らかの形で目にした患者さんが「手元にあるラックビーを交換してほしい」と、私の薬局に申し出て来られました。一瞬ですが、「えっ」と思いました。まず、半年以上前に処方された薬です。本来は処方された期間で飲み切るべきものですから、そんなに前のものが残っていること自体、どうなのかなと思いました。さらに、クラスIIの自主回収です。健康被…",
-      "tags": [
-        "回収"
-      ],
-      "importance": 5,
-      "keywords": []
-    },
-    {
       "title": "経済財政諮問会議 27年度予算編成の基本方針（原案）提示 創薬・先端医療含む「成長型経済」実現へ",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81263",
       "source": "ミクスOnline",
@@ -970,59 +1073,6 @@
       "keywords": []
     },
     {
-      "title": "財政審建議 社会保障負担率「25年度と比べ上昇しないよう取り組む」 医療版マクロ経済スライド検討も",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81259",
-      "source": "ミクスOnline",
-      "published": "2026-11-23T19:53:00Z",
-      "published_label": "2026/11/24 04:53",
-      "summary": "財務省の財政制度等審議会財政制度分科会が11月20日、片山さつき財務相に手渡した「令和９年度予算の編成等に関する建議」では、社会保障負担率について「2025年度と比べて上昇しないよう取り組むべき」と主張した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "日薬連・安川会長 医薬品政策の意思決定機関設置を要望「中医協への報告では解決できない」 官民対話",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81257",
-      "source": "ミクスOnline",
-      "published": "2026-11-23T19:51:00Z",
-      "published_label": "2026/11/24 04:51",
-      "summary": "日本製薬団体連合会（日薬連）の安川健司会長は11月20日に開催した「革新的医薬品・医療機器・再生医療等製品創出のための官民対話」で、医薬品政策の意思決定機関を設置するよう政府に要請した。",
-      "tags": [
-        "薬価・制度",
-        "業界動向"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "帝人ファーマ DX Vision策定 全社CRMで営業の質的向上と業務効率化 AI活用で業務時間20...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81260",
-      "source": "ミクスOnline",
-      "published": "2026-11-23T19:50:00Z",
-      "published_label": "2026/11/24 04:50",
-      "summary": "帝人ファーマは11月20日、「帝人ファーマ DX Vision」を策定したと発表した。在宅医療の顧客基盤とデジタル技術を掛け合わせて新たな価値の創出と事業基盤の高度化を図る。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "エーザイ レカネマブ「LEADER研究」 治療36か月時点 推定95%が早期ADのステージ内にとどま...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81256",
-      "source": "ミクスOnline",
-      "published": "2026-11-23T19:49:00Z",
-      "published_label": "2026/11/24 04:49",
-      "summary": "エーザイは11月20日、米ボストンで開催した「第19回アルツハイマー病臨床試験会議」（CTAD 2026）のフォローアップ説明会を開催した。",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "PCAポンプ使用患者への訪問で算定する加算は？",
       "link": "https://pharmacist.m3.com/column/kurumi/8020?promotionCode=op_pcolumn",
       "source": "Web監視",
@@ -1123,32 +1173,6 @@
       "keywords": []
     },
     {
-      "title": "ニプロ・山崎社長 ステミラック注本承認 投与可能施設は50～60施設 アジア・北米視野に海外展開も",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81253",
-      "source": "ミクスOnline",
-      "published": "2026-11-19T19:52:00Z",
-      "published_label": "2026/11/20 04:52",
-      "summary": "ニプロの山崎剛司代表取締役社長執行役員は11月19日の会見で、条件及び期限付承認制度で初の本承認を取得した脊髄損傷治療用再生医療等製品「ステミラック注」について、「本承認はゴールではなく新たなスタートだ」と強調した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "田辺ファーマ イスラエルの完全子会社ニューロダームの事業活動を終了 経営資源の戦略的配分踏まえ判断",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81254",
-      "source": "ミクスOnline",
-      "published": "2026-11-19T19:51:00Z",
-      "published_label": "2026/11/20 04:51",
-      "summary": "田辺ファーマは11月19日、海外連結子会社のニューロダーム（本社：イスラエル）の事業活動を終了すると発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "動画で見て聞く「逆流性食道炎の患者の処方が、ネキシウムCapからガスター錠へ変更された理由は？」",
       "link": "https://pharmacist.m3.com/column/movie/7984?promotionCode=op_pcolumn",
       "source": "Web監視",
@@ -1157,19 +1181,6 @@
       "summary": "人気の薬剤師コラムを音声つき動画にして、m3のおすすめ動画とあわせて平日の毎朝7時にお届けします。通勤中や家事の合間に、画面を見なくても「聞くだけ」で楽しめます。",
       "tags": [
         "薬剤師コラム"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "ビレーズトリ7.2と14.4の違いは？｜COPDと喘息で異なる配合量と新薬の処方日数制限",
-      "link": "https://yakuzaic.com/archives/144612",
-      "source": "くすりの勉強（薬剤師のブログ）",
-      "published": "2026-11-18T22:00:00Z",
-      "published_label": "2026/11/19 07:00",
-      "summary": "ビレーズトリ7.2エアロスフィアとビレーズトリ14.4エアロスフィア ビレーズトリ14.4エアロスフィアが2026年10月15日に発売された。 ビレーズトリといえば、慢性閉塞性肺疾患（COPD）に使用するICS・LAMA […] The post ビレーズトリ7.2と14.4の違いは？｜COPDと喘息で異なる配合量と新薬の処方日数制限 first appeared on くすりの勉強 -薬剤師のブログ-.",
-      "tags": [
-        "承認・新薬"
       ],
       "importance": 3,
       "keywords": []
