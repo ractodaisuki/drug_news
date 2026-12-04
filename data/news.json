@@ -1,8 +1,60 @@
 {
-  "updated_at": "2026-12-04T03:52:43.375047Z",
-  "updated_label": "2026/12/04 12:52",
-  "count": 160,
+  "updated_at": "2026-12-04T14:17:43.450560Z",
+  "updated_label": "2026/12/04 23:17",
+  "count": 159,
   "items": [
+    {
+      "title": "米FDA、12歳以上の非分節型尋常性白斑患者に対するリンヴォックの使用を承認",
+      "link": "https://www.yakuji.co.jp/entry142594.html",
+      "source": "薬事日報",
+      "published": "2026-12-04T06:00:25Z",
+      "published_label": "2026/12/04 15:00",
+      "summary": "米食品医薬品局（FDA）は、成人および12歳以上の小児の非分節型尋常性白斑（NSV）の治療薬として、リンヴォック（一般名：ウパダシチニブ、15mgを1日1回投…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "薬事審議会令和８年度第１回血液事業部会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_76883.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-04T05:00:00Z",
+      "published_label": "2026/12/04 14:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-04T04:55:00Z",
+      "published_label": "2026/12/04 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-04T04:55:00Z",
+      "published_label": "2026/12/04 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "国策が仇に!?公立病院の経営を圧迫する構造とは",
       "link": "https://www.carenet.com/hihyofri/339.html?utm_source=rss&utm_medium=rss",
@@ -64,9 +116,9 @@
       "published_label": "2026/12/04 07:36",
       "summary": "Aiロボティクス（所在地：東京都港区）が展開するスキンケアブランドYunth（ユンス）は、ディズニー・アニメーション映画『アナと雪の女王』のキャラクターをあし…",
       "tags": [
-        "その他"
+        "承認・新薬"
       ],
-      "importance": 2,
+      "importance": 3,
       "keywords": []
     },
     {
@@ -428,45 +480,6 @@
         "薬剤師コラム"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "埼玉県病院薬剤師会 研修会 2027/01",
-      "link": "https://www.yakuji.co.jp/entry142488.html",
-      "source": "薬事日報",
-      "published": "2026-12-03T01:30:34Z",
-      "published_label": "2026/12/03 10:30",
-      "summary": "第19回 埼玉緩和薬物療法研修会《オンライン研修会》 一般社団法人埼玉県病院薬剤師会 埼玉県薬剤師生涯研修センター(G15)認定単位1単位 日本病院薬剤師会病院…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ノバルティス】「オンコロジー領域事業部」発足‐治療体制整備に専属チーム",
-      "link": "https://www.yakuji.co.jp/entry142458.html",
-      "source": "薬事日報",
-      "published": "2026-12-02T23:31:55Z",
-      "published_label": "2026/12/03 08:31",
-      "summary": "ノバルティスファーマは、国内の固形腫瘍と血液腫瘍の事業部を統合し「オンコロジー領域事業部」を来年1月1日付で発足する。癌治療については、地方で進む医療資源の偏…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【藤田医科大 小林教授】BPSDケアの負担軽減‐レキサルティに可能性",
-      "link": "https://www.yakuji.co.jp/entry142460.html",
-      "source": "薬事日報",
-      "published": "2026-12-02T23:30:47Z",
-      "published_label": "2026/12/03 08:30",
-      "summary": "藤田医科大学医学部認知症・加齢脳科学科の小林良太教授は11月24日、大塚製薬が開いたメディアラウンドテーブルで、認知症に伴う行動・心理症状（BPSD）について…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -961,32 +974,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "薬事審議会 医療機器・体外診断薬部会を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77674.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-11-27T05:00:00Z",
-      "published_label": "2026/11/27 14:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "最近の調剤医療費（電算処理分）の動向 令和8年度7月号",
-      "link": "https://www.mhlw.go.jp/topics/medias/c-med/2026/07/",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-11-27T05:00:00Z",
-      "published_label": "2026/11/27 14:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
       "keywords": []
     },
     {
