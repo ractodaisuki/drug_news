@@ -1,8 +1,73 @@
 {
-  "updated_at": "2026-12-06T23:53:44.872100Z",
-  "updated_label": "2026/12/07 08:53",
-  "count": 163,
+  "updated_at": "2026-12-07T06:02:18.388390Z",
+  "updated_label": "2026/12/07 15:02",
+  "count": 166,
   "items": [
+    {
+      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77411.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-07T05:00:00Z",
+      "published_label": "2026/12/07 14:00",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "「高齢者」は75歳から？年齢区分の見直し検討へ／厚労省",
+      "link": "https://www.carenet.com/hihyomon/323.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-07T01:00:10Z",
+      "published_label": "2026/12/07 10:00",
+      "summary": "「診療報酬改定で病院収支が改善、27年度の上乗せ巡り議論」「『高齢者』の定義見直しを検討へ 自民提言に75歳案も」ほか。先週の医療ニュースのキャッチアップにお役立てください！",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "心不全で3度入院した75歳、退院後の処方に何を足す？",
+      "link": "https://www.carenet.com/series/geriatrics/cg005701_009.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-07T01:00:08Z",
+      "published_label": "2026/12/07 10:00",
+      "summary": "心不全で3度入院した75歳男性の症例です。利尿薬を増量しても再入院し、退院後も自宅を歩くだけで息が切れます。喘息もあるこの患者に、どの薬を、どの順番で足すべきでしょうか。予後改善を目指す「4本柱」の組み立て方を症例から考えます。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【文科省薬学部調査】ストレート合格率は55.6％‐私立薬大、養成の質が課題",
+      "link": "https://www.yakuji.co.jp/entry142629.html",
+      "source": "薬事日報",
+      "published": "2026-12-06T23:31:09Z",
+      "published_label": "2026/12/07 08:31",
+      "summary": "文部科学省は、2026年度の6年制薬学部における修学状況等の調査結果を公表した。私立大学における20年度入学生の標準修業年限内での薬剤師国家試験合格率（ストレ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【薬学教育協議会】病院薬剤部への就職率上昇‐6年制卒業生動向に変化",
+      "link": "https://www.yakuji.co.jp/entry142630.html",
+      "source": "薬事日報",
+      "published": "2026-12-06T23:30:19Z",
+      "published_label": "2026/12/07 08:30",
+      "summary": "薬学教育協議会は、2026年3月の薬系大学卒業生の就職動向調査結果を公表した。6年制学科卒業生のうち、ドラッグストアの調剤部門への就職割合は16.1％となり、…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "【新製品】神奈川大学の新技術を活用したエタノールフリーのフレグランスが、人気ブランド「ザ・フラワーショップ」などを展開するmsh社から新発売 神奈川大学",
       "link": "https://www.yakuji.co.jp/entry142614.html",
@@ -503,32 +568,6 @@
       "summary": "栄研化学は12月3日、グローバルに環境調査・情報開示を実施する非政府組織CDP（本部：英国）から、「気候変動」対応に関する調査で、3年連続でAリスト企業に選定…",
       "tags": [
         "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【日立ハイテク】CDPの「気候変動」「ウォーター」、3年連続で最高評価「Aリスト」企業に",
-      "link": "https://www.yakuji.co.jp/entry142550.html",
-      "source": "薬事日報",
-      "published": "2026-12-03T22:34:35Z",
-      "published_label": "2026/12/04 07:34",
-      "summary": "日立ハイテクは12月2日、グローバルに環境調査・情報開示を実施する非政府組織CDP（本部：英国）から、「気候変動」および「ウォーター」で最高評価「Aリスト」企…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【島津製作所／CiRA】再生医療用培地の共同研究開始‐iPS細胞の分化に適した培地開発へ",
-      "link": "https://www.yakuji.co.jp/entry142548.html",
-      "source": "薬事日報",
-      "published": "2026-12-03T22:33:04Z",
-      "published_label": "2026/12/04 07:33",
-      "summary": "島津製作所は12月2日、京都大学iPS細胞研究所（CiRA）と、iPS細胞向けの培地および培地添加剤の開発に関する共同研究契約を締結したと発表した。同日からの…",
-      "tags": [
-        "学術・エビデンス"
       ],
       "importance": 2,
       "keywords": []
