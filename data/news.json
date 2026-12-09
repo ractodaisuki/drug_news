@@ -1,8 +1,140 @@
 {
-  "updated_at": "2026-12-08T23:03:33.266526Z",
-  "updated_label": "2026/12/09 08:03",
+  "updated_at": "2026-12-09T09:29:58.858342Z",
+  "updated_label": "2026/12/09 18:29",
   "count": 167,
   "items": [
+    {
+      "title": "健康増進支援薬局とは？健康サポート薬局との違い・認定基準・要件・メリットを解説",
+      "link": "https://www.yakuji.co.jp/entry142770.html",
+      "source": "薬事日報",
+      "published": "2026-12-09T08:15:24Z",
+      "published_label": "2026/12/09 17:15",
+      "summary": "健康増進支援薬局は、改正薬機法で新設され、2027年（令和9年）5月20日に制度が始まる認定薬局です。届出制だった健康サポート薬局の制度は、都道府県知事の認定を…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "医師の何割がコロナワクチンを接種している？／医師1,000人アンケート",
+      "link": "https://www.carenet.com/enquete/drsvoice/cg006032_index.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-09T01:00:10Z",
+      "published_label": "2026/12/09 10:00",
+      "summary": "ケアネット会員医師1,000人を対象に実施した「今冬のコロナ・インフルワクチン接種」に関するアンケート結果を発表。プライベートでのマスク着用状況、それぞれのワクチンの接種意向は？",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "病院の赤字・黒字で診療報酬を決める、もうそんな時代ではないのでは？",
+      "link": "https://www.carenet.com/hihyowed/344.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-09T01:00:08Z",
+      "published_label": "2026/12/09 10:00",
+      "summary": "2026年度診療報酬改定後、一般病院の赤字額は半減し、医療法人立の病院は平均で黒字に転じた。2027年度の臨時改定の行方が注目される中、地域医療の維持を見据えた診療報酬改定の在り方を考える。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "後発品企業指標活用手探り‐項目別得点の開示カギに",
+      "link": "https://www.yakuji.co.jp/entry142720.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T23:31:22Z",
+      "published_label": "2026/12/09 08:31",
+      "summary": "厚生労働省が11月に初めて公表した後発品企業の安定供給に関する評価結果について、本紙が薬局経営者らに取材したところ、大手薬局チェーンを中心に「後発品選定の判断…",
+      "tags": [
+        "供給・出荷",
+        "法令・行政",
+        "薬局経営"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【都薬調査】立地などで機能に差なし‐近接薬局有りも地域貢献",
+      "link": "https://www.yakuji.co.jp/entry142724.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T23:30:23Z",
+      "published_label": "2026/12/09 08:30",
+      "summary": "東京都薬剤師会は、都内の薬局機能に関する実態調査結果をまとめた。薬局間の距離や処方箋集中率と、夜間・休日の調剤体制など地域機能4項目との関係を分析した結果、距…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【矢野経済研究所】ヘアケア市場に関する調査を実施（2026年）‐2025年度のヘアケア市場規模は前年度比102.3％の5493億円",
+      "link": "https://www.yakuji.co.jp/entry142698.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T22:34:30Z",
+      "published_label": "2026/12/09 07:34",
+      "summary": "矢野経済研究所は、国内のヘアケア市場を調査し、カテゴリー別の市場動向、参入企業の動向、また、将来展望を明らかにした。それによると、2025年度のヘアケア市場規…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "スマートELISA、企業向け供給を開始へ‐産総研グループとニッポーが社会実装本格化",
+      "link": "https://www.yakuji.co.jp/entry142696.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T22:33:47Z",
+      "published_label": "2026/12/09 07:33",
+      "summary": "産総研グループ（国立研究開発法人産業技術総合研究所とAIST Solutions）とニッポーは12月8日、世界中の研究機関、医療機関、食品検査機関などで広く利…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【順天堂大／信州大】糖尿病眼手帳をスマートフォンアプリ化‐患者・医師調査で課題が明らかに",
+      "link": "https://www.yakuji.co.jp/entry142695.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T22:32:44Z",
+      "published_label": "2026/12/09 07:32",
+      "summary": "順天堂大学大学院医学研究科眼科学と信州大学医学部眼科学教室の共同研究グループはこのほど、糖尿病眼手帳のスマートフォンアプリケーションを開発し、患者と医師が求め…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本ゼオン】CDPの「気候変動」調査、初の最高評価「Aリスト」企業を獲得",
+      "link": "https://www.yakuji.co.jp/entry142694.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T22:31:05Z",
+      "published_label": "2026/12/09 07:31",
+      "summary": "日本ゼオンは12月7日、グローバルに環境調査・情報開示を実施する非政府組織で英国に本部を置く国際的な非営利団体CDPから、「気候変動」分野で、最高評価である「…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【PHC】「2026年度（令和8年度）省エネ大賞」、「TwinGuard シリーズ」が資源エネルギー庁長官賞を受賞",
+      "link": "https://www.yakuji.co.jp/entry142692.html",
+      "source": "薬事日報",
+      "published": "2026-12-08T22:30:48Z",
+      "published_label": "2026/12/09 07:30",
+      "summary": "PHCはこのほど、一般財団法人省エネルギーセンターが主催する「2026年度（令和8年度）省エネ大賞」の製品・ビジネスモデル部門で、資源エネルギー庁長官賞（業務…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "インスリン注射や吸入剤の数字が見えない？医薬品の専用拡大鏡",
       "link": "https://yakuzaic.com/archives/147409",
@@ -313,125 +445,6 @@
       "published": "2026-12-07T23:30:57Z",
       "published_label": "2026/12/08 08:30",
       "summary": "アルフレッサホールディングス（HD）は3日、細胞・遺伝子治療に特化したCDMOサービスを展開するミナリス日本法人（神奈川県）を子会社化すると発表した。年内の取…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】Yunth「生PDRNシートマスク」に28枚入り大容量ボックスが新登場 Aiロボティクス",
-      "link": "https://www.yakuji.co.jp/entry142667.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:36:42Z",
-      "published_label": "2026/12/08 07:36",
-      "summary": "Aiロボティクス（本社：東京都港区）が展開するスキンケアブランドYunth（ユンス）は、水光肌を叶える生PDRNシートマスク「ピュア PD マスク」から28枚…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "【NEC／QuEra】量子コンピューティングの産業活用に向け共同検討に関する覚書を締結",
-      "link": "https://www.yakuji.co.jp/entry142666.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:35:25Z",
-      "published_label": "2026/12/08 07:35",
-      "summary": "NECと、中性原子方式の量子コンピュータを開発する米国のQuEra Computing Inc.（QuEra）は12月7日、量子コンピューティングの産業活用に…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【H.U.グループHD】D&I AWARD 2026「ベストワークプレイス」を3年連続認定",
-      "link": "https://www.yakuji.co.jp/entry142665.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:34:50Z",
-      "published_label": "2026/12/08 07:34",
-      "summary": "H.U.グループホールディングスは12月7日、「D&I AWARD 2026」で、最高評価である「ベストワークプレイス」に3年連続で認定されたと発表…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【アイリス】村田製作所を引受先とする第三者割当増資を実施",
-      "link": "https://www.yakuji.co.jp/entry142664.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:33:34Z",
-      "published_label": "2026/12/08 07:33",
-      "summary": "アイリスはこのほど、村田製作所を引受先とする第三者割当増資を行うと共に、医療領域における協業を開始した。 村田製作所は、ファンクショナルセラミックスをベース…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【日立ハイテク／旭川医大】地域連携プロジェクトの実証試験を開始‐膵がんの早期診断を目指す",
-      "link": "https://www.yakuji.co.jp/entry142663.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:32:12Z",
-      "published_label": "2026/12/08 07:32",
-      "summary": "日立ハイテクは12月7日、旭川医科大学と連携し、北海道旭川地域における膵がんの早期診断を目指す地域連携プロジェクト「旭川・しまえなが見守りプロジェクト」の実証…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【島津製作所】野村不動産のシェア型テストラボと連携‐宇宙産業の研究開発支援でX線CTを提供",
-      "link": "https://www.yakuji.co.jp/entry142661.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:31:52Z",
-      "published_label": "2026/12/08 07:31",
-      "summary": "島津製作所は12月7日、野村不動産が横浜市の横浜ビジネスパーク（YBP）で来年4月に開業を予定しているシェア型テストラボ事業に参画すると発表した。島津製作所は…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【富士通】CDPの「気候変動」調査、通算9回目の最高評価を獲得",
-      "link": "https://www.yakuji.co.jp/entry142659.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T22:30:19Z",
-      "published_label": "2026/12/08 07:30",
-      "summary": "富士通は12月7日、グローバルに環境調査・情報開示を実施する非政府組織で英国に本部を置く国際的な非営利団体CDPから、「気候変動」分野で、透明性とパフォーマン…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【PhRMA デイビス会長】市場成長へ「薬価改革を」‐年度ごとの成果目標提示",
-      "link": "https://www.yakuji.co.jp/entry142632.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T21:31:04Z",
-      "published_label": "2026/12/08 06:31",
-      "summary": "米国研究製薬工業協会（PhRMA）のロバート・デイビス会長（米メルク会長兼CEO）は、来日に合わせて3日に都内で記者会見し、日本政府が特許医薬品の国内年平均市…",
-      "tags": [
-        "薬価・制度",
-        "学術・エビデンス",
-        "業界動向"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【小野薬品】経口AD薬 第III相開始へ‐関係遺伝子の発現調節作用",
-      "link": "https://www.yakuji.co.jp/entry142631.html",
-      "source": "薬事日報",
-      "published": "2026-12-07T21:30:15Z",
-      "published_label": "2026/12/08 06:30",
-      "summary": "小野薬品は3日、自社創製した新規作用の経口アルツハイマー型認知症治療薬として日米で開発を進めている「ONO-2020」を第III相試験に進めると発表した。同剤…",
       "tags": [
         "その他"
       ],
@@ -755,20 +768,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "新薬登場で注目の肺線維症、“併用時代”の幕開けへ",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/t335/202612/595406.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-06T15:00:00Z",
-      "published_label": "2026/12/07 00:00",
-      "summary": "2026年7月に、肺線維症治療において10年以上ぶりとなる新薬ネランドミラストが登場した。副作用の発現頻度が低いことから、治療を継続できる患者の増加が見込まれており、専門医からは「長期予後改善に向けて、肺線維症治療は新たなステップを上った」との期待の声が聞かれる。新薬の立ち位置や、今後ますます重要になる非専門医による拾い上げのポイントを、専門家に聞いた。 日本における間質性肺炎の患者は人口10万人当たり1301人と報告されている。間質…",
-      "tags": [
-        "承認・新薬",
-        "安全性情報"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
