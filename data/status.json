@@ -1,10 +1,10 @@
 {
   "state": "success",
   "message": "更新成功",
-  "last_success_at": "2026-12-12T17:42:19Z",
-  "article_count": 159,
-  "last_completed_at": "2026-12-12T17:42:19Z",
+  "last_success_at": "2026-12-13T07:17:52Z",
+  "article_count": 157,
+  "last_completed_at": "2026-12-13T07:17:52Z",
   "last_failure_at": "",
-  "run_url": "https://github.com/ractodaisuki/drug_news/actions/runs/49005344515",
-  "updated_at": "2026-12-12T17:42:19Z"
+  "run_url": "https://github.com/ractodaisuki/drug_news/actions/runs/49081024860",
+  "updated_at": "2026-12-13T07:17:52Z"
 }
