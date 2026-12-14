@@ -1,8 +1,126 @@
 {
-  "updated_at": "2026-12-14T00:29:38.736211Z",
-  "updated_label": "2026/12/14 09:29",
+  "updated_at": "2026-12-14T12:59:51.094655Z",
+  "updated_label": "2026/12/14 21:59",
   "count": 160,
   "items": [
+    {
+      "title": "服薬アドヒアランスとは？コンプライアンスとの違いや低下の要因、改善方法を解説",
+      "link": "https://www.yakuji.co.jp/entry143040.html",
+      "source": "薬事日報",
+      "published": "2026-12-14T08:15:26Z",
+      "published_label": "2026/12/14 17:15",
+      "summary": "服薬アドヒアランスとは、簡単にいうと「患者が治療方針の決定に積極的に参加し、合意した内容に沿って薬を服用すること」です。医療者の指示にどの程度従うかをみる「コ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "薬事審議会 再生医療等製品・生物由来技術部会を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77838.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-14T05:00:00Z",
+      "published_label": "2026/12/14 14:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "日本プライマリ・ケア連合学会 研修会 2027/01",
+      "link": "https://www.yakuji.co.jp/entry142964.html",
+      "source": "薬事日報",
+      "published": "2026-12-14T04:00:17Z",
+      "published_label": "2026/12/14 13:00",
+      "summary": "『頭痛のセルフメディケーション対応を得意分野にしよう～危険な頭痛の見分け、上手なOTC医薬品の選び方・勧め方』 日時 2027年1月17日（日）9時00分～12…",
+      "tags": [
+        "学術・エビデンス",
+        "一般用医薬品"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "薬事工業生産動態統計令和8年9月分月報について",
+      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-14T02:00:00Z",
+      "published_label": "2026/12/14 11:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "2026年度 年末年始休業に伴う商品出荷（発送）停止のお知らせ",
+      "link": "https://www.yakuji.co.jp/entry142936.html",
+      "source": "薬事日報",
+      "published": "2026-12-14T01:35:42Z",
+      "published_label": "2026/12/14 10:35",
+      "summary": "日頃より格別のご愛顧を賜り、誠にありがとうございます。 下記の期間につきまして、オンラインショップの商品発送を停止させていただきます。 ■12月26日（土）～1…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "2026年度 年末年始の更新等についてのお知らせ",
+      "link": "https://www.yakuji.co.jp/entry142962.html",
+      "source": "薬事日報",
+      "published": "2026-12-14T01:31:33Z",
+      "published_label": "2026/12/14 10:31",
+      "summary": "年末年始の更新等についてお知らせいたします。 薬事日報 本紙、薬事日報 電子版 納刊号：12月25日 新年特集号：明年1月1日 初刷号：明年1月6日 薬事日報ウ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "2026年度 年末年始の営業日について",
+      "link": "https://www.yakuji.co.jp/entry142934.html",
+      "source": "薬事日報",
+      "published": "2026-12-14T01:30:27Z",
+      "published_label": "2026/12/14 10:30",
+      "summary": "平素は格別のお引き立てに賜り厚く御礼申し上げます。 当社の年末年始の営業に関しまして、下記の通りご案内いたします。 年末年始休業日：2026年12月29日（火）…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【機器・体診部会】穿刺血検査薬OTC化へ‐血糖自己測定検査薬から",
+      "link": "https://www.yakuji.co.jp/entry142972.html",
+      "source": "薬事日報",
+      "published": "2026-12-13T23:31:54Z",
+      "published_label": "2026/12/14 08:31",
+      "summary": "薬事審議会医療機器・体外診断薬部会は11日、穿刺血を用いた検査薬の一般用検査薬への転用と血糖自己測定検査薬の導入に関する取りまとめ案を了承した。使用者本人によ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【厚労省】ドラッグロス毎年調査へ‐欧米承認薬の開発把握",
+      "link": "https://www.yakuji.co.jp/entry142974.html",
+      "source": "薬事日報",
+      "published": "2026-12-13T23:30:43Z",
+      "published_label": "2026/12/14 08:30",
+      "summary": "厚生労働省は10日、「医療上の必要性の高い未承認薬・適応外薬検討会議」に、ドラッグ・ロス解消に向けた新たな調査方針を示した。欧米で承認された医薬品の国内開発状…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "【医機連×医療機器センター】“教科書”発刊",
       "link": "https://www.yakuji.co.jp/entry142960.html",
@@ -203,19 +321,6 @@
       "keywords": []
     },
     {
-      "title": "創薬の価値を社会に伝えるために",
-      "link": "https://www.yakuji.co.jp/entry142970.html",
-      "source": "薬事日報",
-      "published": "2026-12-13T21:01:36Z",
-      "published_label": "2026/12/14 06:01",
-      "summary": "◆最近、政府から「創薬」という言葉を聞く機会が増えた。無季言子が記者になった頃、必要な医薬品が日本の患者に届かない問題は「ドラッグラグ」と呼ばれたが、2020年…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "武田薬品・キム社長「32年までに業界トップクラス1桁台半ばから後半の成長実現」 ６製品上市を計画",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81388",
       "source": "ミクスOnline",
@@ -362,19 +467,6 @@
       "keywords": []
     },
     {
-      "title": "抗インフルエンザ薬はオセルタミビルが首位を維持、バロキサビルが初の2位獲得",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/survey/202612/595430.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-11T15:00:00Z",
-      "published_label": "2026/12/12 00:00",
-      "summary": "日経メディカル Onlineの医師会員を対象に、抗インフルエンザ薬のうち最も処方頻度の高いものを聞いたところ、60.9％の医師がオセルタミビルリン酸塩（商品名タミフル他）と回答した。 第2位のバロキサビル マルボキシル（ゾフルーザ）は15.5％、第3位のラニナミビルオクタン酸エステル水和物（イナビル）は13.1％の医師が最も処方頻度の高い薬剤として選んだ。",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
       "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_77411.html",
       "source": "厚生労働省 新着情報",
@@ -414,19 +506,6 @@
       "keywords": []
     },
     {
-      "title": "埼玉県病院薬剤師会 研修会 2027/02",
-      "link": "https://www.yakuji.co.jp/entry142902.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T01:30:26Z",
-      "published_label": "2026/12/11 10:30",
-      "summary": "第330回 病院薬学研修会《WEB即時配信型研修会》 一般社団法人埼玉県病院薬剤師会 埼玉県薬剤師生涯研修センター(G15)認定単位1単位 日本病院薬剤師会病院…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
       "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
       "source": "厚生労働省 新着情報",
@@ -435,71 +514,6 @@
       "summary": "",
       "tags": [
         "薬局経営"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【医薬翻訳サービス】アジア太平洋機械翻訳協会（AAMT）",
-      "link": "https://www.yakuji.co.jp/entry142873.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T00:38:46Z",
-      "published_label": "2026/12/11 09:38",
-      "summary": "AI時代の翻訳はどう変わる AIの進化が加速し、機械翻訳（MT）は激変期にある。現状と展望をアジア太平洋機械翻訳協会（AAMT）の安達久博会長（サン・フレア代…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【医薬翻訳サービス】サン・フレア",
-      "link": "https://www.yakuji.co.jp/entry142877.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T00:37:23Z",
-      "published_label": "2026/12/11 09:37",
-      "summary": "専門人材とIT技術を融合‐最適なAI、ツール、工程を提案 サン・フレアは、翻訳・ドキュメンテーションの専門家と30人を超えるIT人材を擁する強みを生かし、特定…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【医薬翻訳サービス】トランスパーフェクト",
-      "link": "https://www.yakuji.co.jp/entry142880.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T00:36:05Z",
-      "published_label": "2026/12/11 09:36",
-      "summary": "「言語」課題を包括的に支援‐AIエージェント実装も視野 トランスパーフェクトは、医薬品開発や市販後安全性情報などの業務システムと、同社独自の翻訳管理システム（…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【医薬翻訳サービス】アスカコーポレーション（ASCA）",
-      "link": "https://www.yakuji.co.jp/entry142884.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T00:35:07Z",
-      "published_label": "2026/12/11 09:35",
-      "summary": "翻訳からライティングまで‐専門人材とAIで課題解決 AIが進化する中、医薬翻訳を主にするアスカコーポレーションは、「人×テクノロジー」に全社で取り組んでいる。…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【医薬翻訳サービス】日本特許翻訳",
-      "link": "https://www.yakuji.co.jp/entry142888.html",
-      "source": "薬事日報",
-      "published": "2026-12-11T00:34:50Z",
-      "published_label": "2026/12/11 09:34",
-      "summary": "翻訳者の技術内容理解支援‐特許・学術文献を迅速に参照 日本特許翻訳は、医薬・化学分野を中心に、翻訳者が原文の技術内容を正しく理解するために、特許・学術文献を迅…",
-      "tags": [
-        "その他"
       ],
       "importance": 2,
       "keywords": []
@@ -624,20 +638,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "非専門医こそ知っておきたい 肺線維症の治療アップデート",
-      "link": "https://medical.nikkeibp.co.jp/leaf/all/report/Weekly/202612/595472.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-10T15:00:00Z",
-      "published_label": "2026/12/11 00:00",
-      "summary": "肺線維症に約10年ぶりの新薬ネランドミラストが登場しました。副作用が少なく、アドヒアランス向上や既存薬との併用療法に期待がかかります。合併症の肺高血圧症では、トレプロスチニル吸入薬により積極的な治療介入が可能に。変わりつつある肺線維症の診療現場を取材しました。 週替わりでお届けしている日経メディカルCOVER STORY、2026年12月11日号は肺線維症がテーマです。各特集記事は以下のリストからご覧いただけます。まだ日経メディカルO…",
-      "tags": [
-        "安全性情報",
-        "承認・新薬"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
