@@ -1,8 +1,151 @@
 {
-  "updated_at": "2026-12-15T23:10:33.752652Z",
-  "updated_label": "2026/12/16 08:10",
-  "count": 159,
+  "updated_at": "2026-12-16T08:21:27.954614Z",
+  "updated_label": "2026/12/16 17:21",
+  "count": 162,
   "items": [
+    {
+      "title": "第26回医薬品等行政評価・監視委員会を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78056.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-16T07:34:00Z",
+      "published_label": "2026/12/16 16:34",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78010.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-16T05:00:00Z",
+      "published_label": "2026/12/16 14:00",
+      "summary": "",
+      "tags": [
+        "薬局経営"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77962.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-16T05:00:00Z",
+      "published_label": "2026/12/16 14:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "来年1月20日に「犬猫の行動学」でオンラインセミナー開催 日本獣医療薬学協議会",
+      "link": "https://www.yakuji.co.jp/entry143105.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T01:00:37Z",
+      "published_label": "2026/12/16 10:00",
+      "summary": "日本獣医療薬学協議会は、来年1月20日午後7時から「犬猫の行動学」をテーマとしたオンラインセミナーを開催する。 犬や猫が見せる様々な行動には不安や恐怖、スト…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "MFN実効性に疑問の声‐薬価引き上げは検証必要",
+      "link": "https://www.yakuji.co.jp/entry143106.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T23:31:17Z",
+      "published_label": "2026/12/16 08:31",
+      "summary": "中間年薬価改定めぐり 2027年度中間年薬価改定の議論が大詰めを迎える中、注目されるのが米国の最恵国待遇（MFN）価格政策への対応だ。日本の薬価が米国の薬価に…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【厚労省検討会議】4件の公知申請が妥当‐膵癌の術後補助療法など",
+      "link": "https://www.yakuji.co.jp/entry143111.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T23:30:11Z",
+      "published_label": "2026/12/16 08:30",
+      "summary": "厚生労働省の医療上の必要性の高い未承認薬・適応外薬検討会議は10日、膵癌の術後補助化学療法に用いる「mFOLFIRINOX療法」など4件について、公知申請を妥…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【富士経済】国内の化粧品市場を調査‐国内化粧品市場の2026年見込は25年比1・8％増の3兆3741億円",
+      "link": "https://www.yakuji.co.jp/entry143094.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T22:34:56Z",
+      "published_label": "2026/12/16 07:34",
+      "summary": "富士経済は、消費者による美容感度の高まりを背景に、成分訴求や機能訴求の強化が進み、スキニフィケーションが広く波及しつつある国内の化粧品市場を調査し、その結果を…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "来年2月5日に「距骨下関節」でオンラインセミナー コニカミノルタJ、キヤノンメディカルシステムズ",
+      "link": "https://www.yakuji.co.jp/entry143093.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T22:33:31Z",
+      "published_label": "2026/12/16 07:33",
+      "summary": "コニカミノルタジャパンとキヤノンメディカルシステムズ共催で来年2月5日午後7時から午後9時30分まで、宮武和馬氏（横浜市立大学医学部運動器病態学）プラニングに…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【キヤノンMJ／アジラ】「XProtect」と「AI Security asilla」が連携‐警備業務省力化と施設利用者の安心・安全が向上",
+      "link": "https://www.yakuji.co.jp/entry143091.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T22:32:33Z",
+      "published_label": "2026/12/16 07:32",
+      "summary": "キヤノンマーケティングジャパン（キヤノンMJ）とアジラは12月15日、ビデオ管理ソフトウェア（VMS）「Milestone XProtect（XProtect…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本酸素】基幹生産工場7拠点をリモートオペレーション化‐生産性が従来に比べて28％向上",
+      "link": "https://www.yakuji.co.jp/entry143090.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T22:31:54Z",
+      "published_label": "2026/12/16 07:31",
+      "summary": "日本酸素は12月15日、産業ガス（酸素、窒素、アルゴンなど）の生産を行う同社グループ会社生産工場における7カ所目の空気分離装置を有する生産工場で、7工場目とな…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【テルモ】次期5カ年成長戦略「GS31」を策定‐真のグローバル医療機器企業へ",
+      "link": "https://www.yakuji.co.jp/entry143089.html",
+      "source": "薬事日報",
+      "published": "2026-12-15T22:30:01Z",
+      "published_label": "2026/12/16 07:30",
+      "summary": "テルモはこのほど、2027年4月から32年3月までを対象とする次期5カ年成長戦略「GS31」を策定した。今後、GS31で掲げる戦略の実行を通じ、▽標準治療の変…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "販売中止薬一覧｜経過措置期限・薬価削除・代替薬の備忘録",
       "link": "https://yakuzaic.com/archives/142243",
@@ -350,97 +493,6 @@
       "keywords": []
     },
     {
-      "title": "【スマートコスメ】発売わずか3カ月で快挙‐ドン・キホーテのクレンジングカテゴリーで売上No.1（2026年7月～10月 ドン・キホーテにおけるクレンジングカテゴリー販売実績に基づく）を獲得",
-      "link": "https://www.yakuji.co.jp/entry143032.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:36:24Z",
-      "published_label": "2026/12/15 07:36",
-      "summary": "スマートコスメ（本社：東京都渋谷区）が展開する毛穴専用クレンジング「CHPT.?（チャプトナイン）ポアクリアセラム」が、ドン・キホーテでの販売開始からわずか3…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【日本光電】「インターネットIR表彰」で優良賞‐「ホームページ充実度ランキング」で優秀サイト",
-      "link": "https://www.yakuji.co.jp/entry143029.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:34:59Z",
-      "published_label": "2026/12/15 07:34",
-      "summary": "日本光電は12月11日、大和インベスター・リレーションズの2026年「インターネットIR表彰」で優良賞を受賞したこと、日興アイ・アールの「2026年度全上場企…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【フランスベッド】「安心補聴器レンタル」サービス、本格提供を首都圏で開始",
-      "link": "https://www.yakuji.co.jp/entry143028.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:33:18Z",
-      "published_label": "2026/12/15 07:33",
-      "summary": "フランスベッドは12月11日から、10～11月にかけて試験提供してきた個人顧客向けの「安心補聴器レンタル」サービスを、首都圏（東京・神奈川・千葉・埼玉、一部地…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【日本電子】日本電子山形で新工場棟「T1棟」が竣工‐生産能力増強とスマートファクトリー化推進",
-      "link": "https://www.yakuji.co.jp/entry143026.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:32:09Z",
-      "published_label": "2026/12/15 07:32",
-      "summary": "日本電子は12月9日、同社の生産子会社である日本電子山形（本社：山形県天童市）で建設を進めていた新工場棟「T1棟」が完成し、竣工式を執り行った。稼働は来年4月…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【フィリップス／横浜市】「災害時の個別避難計画づくり」で協定を締結",
-      "link": "https://www.yakuji.co.jp/entry143024.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:31:25Z",
-      "published_label": "2026/12/15 07:31",
-      "summary": "フィリップス・ジャパン（フィリップス）はこのほど、11月30日に横浜市と「人工呼吸器等電源を要する医療的ケア児・者等の災害時個別避難計画の周知・運用に関する協…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【島津製作所】初のESG債を来年1月に発行‐医療・健康などの社会課題解決に取り組む",
-      "link": "https://www.yakuji.co.jp/entry143023.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T22:30:21Z",
-      "published_label": "2026/12/15 07:30",
-      "summary": "島津製作所は12月14日、同社初のESG債となるサステナビリティボンドを来年1月に発行する予定だと発表した。調達した資金は、医療・健康をはじめとする社会課題の…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す",
-      "link": "https://www.yakuji.co.jp/entry142981.html",
-      "source": "薬事日報",
-      "published": "2026-12-14T21:31:56Z",
-      "published_label": "2026/12/15 06:31",
-      "summary": "武田薬品は11日に開催した投資家向け説明会で、2032年までに、重点戦略品で既上市、近く上市見込みの3製品に加え、六つ以上の新薬上市・適応拡大を目指すと発表し…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
       "title": "JCRファーマ 政投銀から資金35億円を調達 希少疾患薬の開発・承認取得へリスクを分散",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81395",
       "source": "ミクスOnline",
@@ -543,19 +595,6 @@
         "薬局経営"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "トリプル吸入製剤のビレーズトリとテリルジーの数字が表す意味",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/blog/kurahara/202612/595470.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-14T15:00:00Z",
-      "published_label": "2026/12/15 00:00",
-      "summary": "喘息界隈では、トリプル吸入療法に用いるブデソニド・グリコピロニウム臭化物・ホルモテロールフマル酸塩水和物（商品名ビレーズトリ14.4エアロスフィア）が話題になっています。2026年8月、吸入3剤配合剤ビレーズトリに、喘息用の新しい薬剤として承認されました。 国内の喘息用3剤配合剤は、これまでインダカテロール酢酸塩・グリコピロニウム臭化物・モメタゾンフランカルボン酸エステル（エナジア、2020年6月承認）とフルチカゾンフランカルボン酸エ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
