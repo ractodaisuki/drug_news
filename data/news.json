@@ -1,8 +1,100 @@
 {
-  "updated_at": "2026-12-16T23:10:50.137675Z",
-  "updated_label": "2026/12/17 08:10",
-  "count": 162,
+  "updated_at": "2026-12-17T01:41:48.850534Z",
+  "updated_label": "2026/12/17 10:41",
+  "count": 164,
   "items": [
+    {
+      "title": "【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で",
+      "link": "https://www.yakuji.co.jp/entry143109.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T23:31:14Z",
+      "published_label": "2026/12/17 08:31",
+      "summary": "医薬品医療機器総合機構（PMDA）は、海外で臨床開発が先行した抗悪性腫瘍剤について、日本人患者における忍容性評価の実施に関する考え方をまとめた。海外の臨床試験…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【JACDS】地域貢献の必要性強調‐持続可能なサプライチェーンに",
+      "link": "https://www.yakuji.co.jp/entry143112.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T23:30:43Z",
+      "published_label": "2026/12/17 08:30",
+      "summary": "日本チェーンドラッグストア協会（JACDS）の塚本厚志会長は、このほど開催した定例会見で今年を振り返り、地震や大雨、酷暑など自然災害が日常的になる中、「ドラッ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】『plus eau（プリュスオー）』とろける質感のスタイリングヘアバーム2種が誕生 多田",
+      "link": "https://www.yakuji.co.jp/entry143196.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T22:35:12Z",
+      "published_label": "2026/12/17 07:35",
+      "summary": "多田（本社：兵庫県神戸市）は、ブランド累計販売数5800万個（plus eauシリーズ累計出荷実績(調査期間：2026年10月末時点)）突破のヘアケアブランド…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】「Pannoramic」シリーズに蛍光対応モデル3機種を追加‐製品のラインアップ拡充を図る PHC",
+      "link": "https://www.yakuji.co.jp/entry143189.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T22:34:58Z",
+      "published_label": "2026/12/17 07:34",
+      "summary": "PHCは12月15日、エプレディア※1の解剖病理学製品群に、研究用デジタルパソロジーシステム製品である「Pannoramic MIDI III」「Pannor…",
+      "tags": [
+        "承認・新薬",
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【ウィーメックス】「Teladoc HEALTH」発売開始から5周年‐累計接続回数3万3000回を突破",
+      "link": "https://www.yakuji.co.jp/entry143188.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T22:33:23Z",
+      "published_label": "2026/12/17 07:33",
+      "summary": "ウィーメックスは12月16日、同社が提供するリアルタイム遠隔医療システム「Teladoc HEALTH」が今年、日本で発売を開始してから5周年を迎え、この間、…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【シスメックス】カザフスタンに現地法人を設立‐中央アジアでの事業基盤を強化",
+      "link": "https://www.yakuji.co.jp/entry143187.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T22:32:01Z",
+      "published_label": "2026/12/17 07:32",
+      "summary": "シスメックスはこのほど、中央アジアに同社初となる現地法人としてカザフスタンに「Sysmex Kazakhstan LLP」を設立した。今後、同国を含む中央アジ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【島津製作所】CVCファンド「Shimadzu FIF」、ライノフラックスに追加出資し協業へ",
+      "link": "https://www.yakuji.co.jp/entry143186.html",
+      "source": "薬事日報",
+      "published": "2026-12-16T22:31:28Z",
+      "published_label": "2026/12/17 07:31",
+      "summary": "島津製作所は12月16日、コーポレートベンチャーキャピタル（CVC）ファンド「Shimadzu Future Innovation Fund」（Shimadz…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "【キッセイ薬品】膀胱癌再発リスク68％減‐腫瘍溶解性免疫療法の第III相",
       "link": "https://www.yakuji.co.jp/entry143114.html",
@@ -397,58 +489,6 @@
         "承認・新薬"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】「サークリサ」を自動投与‐専用デバイス発売 サノフィ日本法人",
-      "link": "https://www.yakuji.co.jp/entry143100.html",
-      "source": "薬事日報",
-      "published": "2026-12-15T21:04:59Z",
-      "published_label": "2026/12/16 06:04",
-      "summary": "サノフィ日本法人は10日、多発性骨髄腫治療薬「サークリサ皮下注」の1回投与量1400mgをボタンを押すだけで自動で投与できる専用デバイス「サークリック」を新発…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "新社長にカルヴァーリョ氏‐本社で中枢神経領域など統括 ノバルティスファーマ",
-      "link": "https://www.yakuji.co.jp/entry143098.html",
-      "source": "薬事日報",
-      "published": "2026-12-15T21:03:08Z",
-      "published_label": "2026/12/16 06:03",
-      "summary": "ノバルティスファーマは14日、今月末で退任が決まっているジョンポール・プリシーノ社長の後任が決まったと発表した。ノバルティス本社で中枢神経領域シニアバイスプレ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "来年2月14日に「アンチ・ドーピング講習会」 東京都薬剤師会",
-      "link": "https://www.yakuji.co.jp/entry143096.html",
-      "source": "薬事日報",
-      "published": "2026-12-15T21:02:32Z",
-      "published_label": "2026/12/16 06:02",
-      "summary": "東京都薬剤師会＝来年2月14日に帝京大学板橋キャンパスで、2026年度公認スポーツファーマシストのためのアンチ・ドーピング講習会を行う。対象は、全国の公認スポ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "私大再編と薬大の使命",
-      "link": "https://www.yakuji.co.jp/entry143095.html",
-      "source": "薬事日報",
-      "published": "2026-12-15T21:01:41Z",
-      "published_label": "2026/12/16 06:01",
-      "summary": "◆私立大学の統合・再編に政府が本腰を入れ始めた。既に文部科学省は大学の量的規模適正化総合施策を打ち出し、財務省は「2040年までに私立大学を約4割削減する必要が…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -898,19 +938,6 @@
         "業界動向"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "薬事審議会を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77909.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-10T05:00:00Z",
-      "published_label": "2026/12/10 14:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
       "keywords": []
     },
     {
