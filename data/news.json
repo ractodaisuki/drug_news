@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-17T01:41:48.850534Z",
-  "updated_label": "2026/12/17 10:41",
-  "count": 164,
+  "updated_at": "2026-12-17T09:14:06.629979Z",
+  "updated_label": "2026/12/17 18:14",
+  "count": 162,
   "items": [
+    {
+      "title": "採用情報（期間業務職員（医薬局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-17T05:30:00Z",
+      "published_label": "2026/12/17 14:30",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "第4回厚生科学審議会医療用医薬品迅速・安定供給部会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78139.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-17T04:55:00Z",
+      "published_label": "2026/12/17 13:55",
+      "summary": "",
+      "tags": [
+        "供給・出荷"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
     {
       "title": "【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で",
       "link": "https://www.yakuji.co.jp/entry143109.html",
@@ -857,58 +883,6 @@
       "summary": "国立大学病院長会議（大鳥精司会長・千葉大学医学部附属病院著）は12月11日の記者会見で、病院情報システムの標準化に向けた検討を深める目的で、「主要ベンダー別検討サブサーキンググループ（ＷＧ）」を設置すると発表した。",
       "tags": [
         "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77411.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-11T05:00:00Z",
-      "published_label": "2026/12/11 14:00",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-11T04:55:00Z",
-      "published_label": "2026/12/11 13:55",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-11T04:55:00Z",
-      "published_label": "2026/12/11 13:55",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-11T01:00:00Z",
-      "published_label": "2026/12/11 10:00",
-      "summary": "",
-      "tags": [
-        "薬局経営"
       ],
       "importance": 2,
       "keywords": []
