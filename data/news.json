@@ -1,8 +1,86 @@
 {
-  "updated_at": "2026-12-18T03:51:14.789568Z",
-  "updated_label": "2026/12/18 12:51",
-  "count": 165,
+  "updated_at": "2026-12-18T11:56:58.566197Z",
+  "updated_label": "2026/12/18 20:56",
+  "count": 163,
   "items": [
+    {
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-18T09:30:00Z",
+      "published_label": "2026/12/18 18:30",
+      "summary": "",
+      "tags": [
+        "回収"
+      ],
+      "importance": 5,
+      "keywords": []
+    },
+    {
+      "title": "神戸薬科大学 研修会 2027/02",
+      "link": "https://www.yakuji.co.jp/entry143269.html",
+      "source": "薬事日報",
+      "published": "2026-12-18T07:00:17Z",
+      "published_label": "2026/12/18 16:00",
+      "summary": "神戸薬科大学 第24回症例検討会 開催日時 2027年2月7日（日）10:00～12:30 開催場所 神戸薬科大学 地域連携サテライトセンター （JR神戸線住吉…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-18T04:55:00Z",
+      "published_label": "2026/12/18 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-18T04:55:00Z",
+      "published_label": "2026/12/18 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "27年度薬価改定 MFN対応の外国平均価格調整の柔軟な適用 「参照国のネット価格提出」も条件に",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81424",
+      "source": "ミクスOnline",
+      "published": "2026-12-18T04:40:00Z",
+      "published_label": "2026/12/18 13:40",
+      "summary": "厚労省保険局は12月18日の中医協薬価専門部会に、米国の最恵国待遇（MFN）価格政策への機動的な対応として「外国平均価格調整における特例的な対応」を行う方針を示した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【中医協薬価専門部会 12月18日 議事要旨 27年度薬価改定について】",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81423",
+      "source": "ミクスOnline",
+      "published": "2026-12-18T04:39:00Z",
+      "published_label": "2026/12/18 13:39",
+      "summary": "中医協薬価専門部会が12月18日に開かれ、令和９年度薬価改定の骨子（たたき台）について議論した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "【速報】27年度薬価改定 対象範囲は25年度改定を踏襲、Ｇ１ルールを初実施 MFNで「臨時・特例的」...",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81422",
@@ -380,6 +458,19 @@
       "keywords": []
     },
     {
+      "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-17T06:48:00Z",
+      "published_label": "2026/12/17 15:48",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
       "title": "採用情報（期間業務職員（医薬局）募集情報）",
       "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
       "source": "厚生労働省 新着情報",
@@ -495,45 +586,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【島津製作所】CVCファンド「Shimadzu FIF」、ライノフラックスに追加出資し協業へ",
-      "link": "https://www.yakuji.co.jp/entry143186.html",
-      "source": "薬事日報",
-      "published": "2026-12-16T22:31:28Z",
-      "published_label": "2026/12/17 07:31",
-      "summary": "島津製作所は12月16日、コーポレートベンチャーキャピタル（CVC）ファンド「Shimadzu Future Innovation Fund」（Shimadz…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【キッセイ薬品】膀胱癌再発リスク68％減‐腫瘍溶解性免疫療法の第III相",
-      "link": "https://www.yakuji.co.jp/entry143114.html",
-      "source": "薬事日報",
-      "published": "2026-12-16T21:31:30Z",
-      "published_label": "2026/12/17 06:31",
-      "summary": "キッセイ薬品は、新たな膀胱癌治療薬として開発している膀胱内投与型の腫瘍溶解性免疫療法「CG0070」（一般名：クレトスチモゲングレナデノレプベク）が、中リスク…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【PMDA】副作用報告サイト停止‐不正アクセスで再開未定",
-      "link": "https://www.yakuji.co.jp/entry143108.html",
-      "source": "薬事日報",
-      "published": "2026-12-16T21:30:20Z",
-      "published_label": "2026/12/17 06:30",
-      "summary": "医薬品医療機器総合機構（PMDA）は、医薬品の安全対策システムへの不正アクセスを検知したことを受け、医薬関係者からの副作用報告などを受け付けるオンラインサイト…",
-      "tags": [
-        "安全性情報"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
@@ -856,32 +908,6 @@
       "keywords": []
     },
     {
-      "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78077.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-15T03:00:00Z",
-      "published_label": "2026/12/15 12:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "医療用医薬品の流通の改善に関する懇談会",
-      "link": "https://www.mhlw.go.jp/stf/shingi/other-isei_127251.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-15T03:00:00Z",
-      "published_label": "2026/12/15 12:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
       "title": "JCRファーマ 政投銀から資金35億円を調達 希少疾患薬の開発・承認取得へリスクを分散",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81395",
       "source": "ミクスOnline",
@@ -892,58 +918,6 @@
         "承認・新薬"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "ノバルティスファーマ 社長にヘナート・カルヴァーリョ氏 27年1月1日付",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81390",
-      "source": "ミクスOnline",
-      "published": "2026-12-14T19:49:00Z",
-      "published_label": "2026/12/15 04:49",
-      "summary": "ノバルティス ファーマは12月14日、新たな代表取締役社長にヘナート・カルヴァーリョ氏が就任すると発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "中外製薬 オンコロジー領域でコバレント創薬のライセンス契約締結 米Frontier Medicine...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81396",
-      "source": "ミクスOnline",
-      "published": "2026-12-14T19:48:00Z",
-      "published_label": "2026/12/15 04:48",
-      "summary": "中外製薬は12月14日、オンコロジー領域における複数の新たな低分子医薬品候補の創出に向けて、米Frontier Medicines Corporationとコバレント創薬に関するライセンス契約を締結したと発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "薬事審議会 再生医療等製品・生物由来技術部会を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77838.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-14T05:00:00Z",
-      "published_label": "2026/12/14 14:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "薬事工業生産動態統計令和8年9月分月報について",
-      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-14T02:00:00Z",
-      "published_label": "2026/12/14 11:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
       "keywords": []
     },
     {
