@@ -1,8 +1,87 @@
 {
-  "updated_at": "2026-12-17T23:10:34.420291Z",
-  "updated_label": "2026/12/18 08:10",
-  "count": 162,
+  "updated_at": "2026-12-18T03:51:14.789568Z",
+  "updated_label": "2026/12/18 12:51",
+  "count": 165,
   "items": [
+    {
+      "title": "【速報】27年度薬価改定 対象範囲は25年度改定を踏襲、Ｇ１ルールを初実施 MFNで「臨時・特例的」...",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81422",
+      "source": "ミクスOnline",
+      "published": "2026-12-18T01:15:00Z",
+      "published_label": "2026/12/18 10:15",
+      "summary": "上野賢一郎厚労相、片山さつき財務相、木原稔内閣官房長官は12月18日午前、2027年度薬価改定について３大臣合意した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【資料】令和９年度薬価改定について",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81421",
+      "source": "ミクスOnline",
+      "published": "2026-12-18T01:14:00Z",
+      "published_label": "2026/12/18 10:14",
+      "summary": "令和９年度薬価改定については、令和８年薬価調査に基づいて、以下のとおり実施する。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "令和９年度薬価改定について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78127.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-18T00:30:00Z",
+      "published_label": "2026/12/18 09:30",
+      "summary": "",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【薬価部会】外国価格調整は特例的対応‐MFN政策受け厚労省提案",
+      "link": "https://www.yakuji.co.jp/entry143238.html",
+      "source": "薬事日報",
+      "published": "2026-12-17T23:31:51Z",
+      "published_label": "2026/12/18 08:31",
+      "summary": "厚生労働省は、2027年度中間年薬価改定に向けた論点整理案をまとめ、16日の中央社会保険医療協議会薬価専門部会に示した。米国の最恵国待遇（MFN）価格政策への…",
+      "tags": [
+        "薬価・制度",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【中医協総会】追加引き上げは両論併記‐診療報酬加減算で意見書",
+      "link": "https://www.yakuji.co.jp/entry143247.html",
+      "source": "薬事日報",
+      "published": "2026-12-17T23:30:33Z",
+      "published_label": "2026/12/18 08:30",
+      "summary": "中央社会保険医療協議会は16日の総会で、経済・物価動向等を踏まえた2027年度の診療報酬の加減算を含む対応について、上野賢一郎厚生労働相への意見書をまとめ、厚…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】多くの読者に支持された矢沢あい氏の名作『ご近所物語』がコスメになって登場‐作品のポップな色彩を取り入れたコスメシリーズを発売 粧美堂",
+      "link": "https://www.yakuji.co.jp/entry143221.html",
+      "source": "薬事日報",
+      "published": "2026-12-17T22:31:37Z",
+      "published_label": "2026/12/18 07:31",
+      "summary": "化粧品、化粧雑貨、服飾雑貨及びキャラクター雑貨等の企画・製造・販売、コンタクトレンズの企画・販売を行う粧美堂は、少女雑誌「りぼん」で多くの読者に愛された人気漫…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
     {
       "title": "湿布の端数処方は疑義照会してもいい？",
       "link": "https://yakuzaic.com/archives/147395",
@@ -327,6 +406,19 @@
       "keywords": []
     },
     {
+      "title": "採用情報（期間業務職員（医薬局）募集情報）",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-ippangyouseijimuhojo.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-17T01:00:00Z",
+      "published_label": "2026/12/17 10:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
       "title": "【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で",
       "link": "https://www.yakuji.co.jp/entry143109.html",
       "source": "薬事日報",
@@ -472,7 +564,7 @@
       "keywords": []
     },
     {
-      "title": "中医協 27年度薬価改定 不採算品再算定支払側は「幅広い適用」求める 支払側「G1ルールの適用を」",
+      "title": "中医協 27年度薬価改定 不採算品再算定診療側は「幅広い適用」求める 支払側「G1ルールの適用を」",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81416",
       "source": "ミクスOnline",
       "published": "2026-12-16T21:00:00Z",
@@ -630,19 +722,6 @@
       "keywords": []
     },
     {
-      "title": "来年1月20日に「犬猫の行動学」でオンラインセミナー開催 日本獣医療薬学協議会",
-      "link": "https://www.yakuji.co.jp/entry143105.html",
-      "source": "薬事日報",
-      "published": "2026-12-16T01:00:37Z",
-      "published_label": "2026/12/16 10:00",
-      "summary": "日本獣医療薬学協議会は、来年1月20日午後7時から「犬猫の行動学」をテーマとしたオンラインセミナーを開催する。 犬や猫が見せる様々な行動には不安や恐怖、スト…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "販売中止薬一覧｜経過措置期限・薬価削除・代替薬の備忘録",
       "link": "https://yakuzaic.com/archives/142243",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -777,19 +856,6 @@
       "keywords": []
     },
     {
-      "title": "おたふくかぜワクチン、RSウイルス抗体製剤などが2027年度から定期接種化",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595608.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-15T15:00:00Z",
-      "published_label": "2026/12/16 00:00",
-      "summary": "2027年度からの定期接種に、（1）おたふくかぜワクチン、（2）小児におけるRSウイルス感染症に対する抗体製剤、（3）高齢者に対する21価肺炎球菌結合型ワクチン（PCV21［キャップバックス］）──の3つを新たに導入する方針が、2026年12月14日に開催された第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会で了承された。おたふくかぜワクチンについては、キャッチアップ接種も併せて実施される。また、同種造血幹細胞移植後…",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
       "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78077.html",
       "source": "厚生労働省 新着情報",
@@ -850,32 +916,6 @@
       "summary": "中外製薬は12月14日、オンコロジー領域における複数の新たな低分子医薬品候補の創出に向けて、米Frontier Medicines Corporationとコバレント創薬に関するライセンス契約を締結したと発表した。",
       "tags": [
         "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "KMバイオロジクス 静注用人免疫グロブリン製剤・KD-380を承認申請",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81391",
-      "source": "ミクスOnline",
-      "published": "2026-12-14T19:47:00Z",
-      "published_label": "2026/12/15 04:47",
-      "summary": "Meiji Seika ファルマは12月14日、連結子会社のKMバイオロジクスがpH4処理酸性人免疫グロブリン「KD-380」（開発コード）について、慢性炎症性脱髄性多発根神経炎（CIDP）患者及び多巣性運動ニューロパチー（MMN）患者の急性期治療、維持療法を対象に承認申請したと発表した。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "サノフィ ベイフォータスの定期接種化受け声明 「乳幼児をＲＳウイルスから守る新たな選択肢」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81394",
-      "source": "ミクスOnline",
-      "published": "2026-12-14T19:46:00Z",
-      "published_label": "2026/12/15 04:46",
-      "summary": "サノフィは12月14日、ＲＳウイルス予防薬・ベイフォータスが2027年4月1日から定期接種に導入されることが了承されたことを受け、「すべての乳幼児をＲＳウイルスから守るための新たな選択肢が定期接種に加わるものだ」との声明を発表した。",
-      "tags": [
-        "その他"
       ],
       "importance": 2,
       "keywords": []
