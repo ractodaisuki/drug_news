@@ -1,8 +1,74 @@
 {
-  "updated_at": "2026-12-20T16:46:50.783143Z",
-  "updated_label": "2026/12/21 01:46",
-  "count": 165,
+  "updated_at": "2026-12-20T21:03:08.088095Z",
+  "updated_label": "2026/12/21 06:03",
+  "count": 166,
   "items": [
+    {
+      "title": "第２回ヘルスケアフェス 患者の暮らしから薬の価値を考える 学生と社会人が語る2050年の医療と働き方",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81429",
+      "source": "ミクスOnline",
+      "published": "2026-12-20T19:52:00Z",
+      "published_label": "2026/12/21 04:52",
+      "summary": "医療者、弁護士、製薬・ヘルスケア・ベンチャー業界、投資家、官僚、メディア、高校生・大学生などが一堂に会し、2050年を起点に医療・ヘルスケアの“いま”を考える「2050 Project」（主宰・大角知也氏）の第２回ヘルスケアフェスが12月12日、東京都内で開催された。",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "厚労省 17製品の適応追加等を承認 パドセブとキイトルーダの膀胱がん術前・術後補助療法の併用など",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81427",
+      "source": "ミクスOnline",
+      "published": "2026-12-20T19:51:00Z",
+      "published_label": "2026/12/21 04:51",
+      "summary": "厚生労働省は12月18日、17製品の適応追加や用法追加などを承認した。",
+      "tags": [
+        "承認・新薬",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "楽天メディカル 鴻海精密工業と光免疫療法のＡＩを活用した3D治療計画支援ソフトウェアを共同開発へ",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81428",
+      "source": "ミクスOnline",
+      "published": "2026-12-20T19:50:00Z",
+      "published_label": "2026/12/21 04:50",
+      "summary": "楽天メディカルは12月18日、台湾の鴻海精密工業股份有限公司と共同で、頭頸部がんに対するアルミノックス治療（光免疫療法）の治療計画をＡＩで支援する三次元（3D）ソフトウェアプログラムを開発すると発表した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "リジェネロン 補体C5siRNA薬・セムディシラン 全身型重症筋無力症を対象に承認申請",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81426",
+      "source": "ミクスOnline",
+      "published": "2026-12-20T19:50:00Z",
+      "published_label": "2026/12/21 04:50",
+      "summary": "リジェネロン・ジャパンは12月18日、補体成分C5を標的とする新規の低分子干渉RNA（siRNA）治療薬・セムディシランについて、成人の抗アセチルコリン受容体（ACｈR）抗体陽性の全身型重症筋無力症（gMG）を対象に承認申請したと発表した。",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "風邪への抗菌薬削減、高齢者の死亡は増えた？",
+      "link": "https://www.carenet.com/news/general/carenet/64115?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-20T19:00:00Z",
+      "published_label": "2026/12/21 04:00",
+      "summary": "わが国では2025年8月、社会保険診療報酬支払基金が感冒などに対する一部の経口抗菌薬の処方について、原則として算定を認めない方針を示した。しかし、重症化が懸念される高齢患者では、抗菌薬の使用を減らしても予…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "内視鏡検査の鎮静は「レミマゾラム一強」となるか",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/202612/595634.html",
@@ -907,59 +973,6 @@
         "業界動向"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "愛知県医薬品工業協会 理事長に元厚生労働事務次官・大島一博氏 地域と国をつなぐ役割に期待",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81406",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:46:00Z",
-      "published_label": "2026/12/16 04:46",
-      "summary": "愛知県医薬品工業協会は12月15日、元厚生労働事務次官の大島一博氏を理事長に選任したと発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "富士製薬 韓国HKイノエン社から胃酸分泌抑制剤・テゴプラザンを導入 日本で共同開発・商業化へ",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81402",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:45:00Z",
-      "published_label": "2026/12/16 04:45",
-      "summary": "富士製薬は12月15日、韓国HKイノエン社との間で胃酸分泌抑制薬・テゴプラザンについて、日本における共同開発及び商業化に関する独占的ライセンス契約を締結したと発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "新薬２製品が薬価収載 全身性ALアミロイドーシス薬・アミロペイブは即日発売",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81397",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:44:00Z",
-      "published_label": "2026/12/16 04:44",
-      "summary": "新医薬品２製品が12月15日に薬価収載され、アレクシオンファーマの全身性ALアミロイドーシス治療薬・アミロペイブ点滴静注（一般名：アンセラミマブ（遺伝子組換え））は即日発売した。",
-      "tags": [
-        "承認・新薬",
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "JCRファーマ 政投銀から資金35億円を調達 希少疾患薬の開発・承認取得へリスクを分散",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81395",
-      "source": "ミクスOnline",
-      "published": "2026-12-14T19:50:00Z",
-      "published_label": "2026/12/15 04:50",
-      "summary": "JCRファーマは12月14日、ムコ多糖症Ⅱ型（ハンター症候群）を対象とするJR-141のグローバル開発と、デュシェンヌ型筋ジストロフィー（DMD）治療候補・Givinostatの承認取得および上市に向けた資金として、日本政策投資銀行設立の合同会社・日本創薬支援から計35億円を調達すると発表した。新薬の開発～上市に伴うリスクを分散することが狙いで、成功すれば報酬や収益の一部を日本創薬支援に支払う。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
