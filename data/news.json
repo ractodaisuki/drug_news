@@ -1,8 +1,180 @@
 {
-  "updated_at": "2026-12-21T14:09:23.672565Z",
-  "updated_label": "2026/12/21 23:09",
-  "count": 170,
+  "updated_at": "2026-12-21T22:21:39.366932Z",
+  "updated_label": "2026/12/22 07:21",
+  "count": 168,
   "items": [
+    {
+      "title": "【第一三共HC】月経痛研究で「発明奨励賞」-OTC開発に活用",
+      "link": "https://www.yakuji.co.jp/entry143318.html",
+      "source": "薬事日報",
+      "published": "2026-12-21T21:31:15Z",
+      "published_label": "2026/12/22 06:31",
+      "summary": "第一三共ヘルスケアは、月経痛に関する研究成果に基づく発明が発明協会主催の2026年度関東地方発明表彰において「発明奨励賞」を受賞したと発表した。同研究で得られ…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【介護給付費分科会】同一建物居住者は見直し‐居宅療養指導で適正化案",
+      "link": "https://www.yakuji.co.jp/entry143325.html",
+      "source": "薬事日報",
+      "published": "2026-12-21T21:30:26Z",
+      "published_label": "2026/12/22 06:30",
+      "summary": "厚生労働省は16日の社会保障審議会介護給付費分科会に、2027年度介護報酬改定に関する審議報告案を示した。薬剤師による薬物療法の最適化や居宅療養管理指導の算定…",
+      "tags": [
+        "薬価・制度",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "厚労省 27年度予算案 創薬・先端医療1262億円、MCM1415億円で調整 新たな投資枠を積極活用",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81437",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:52:00Z",
+      "published_label": "2026/12/22 04:52",
+      "summary": "厚生労働省は2027年度予算案で、「創薬・先端医療」に日本成長戦略で新設する「強く豊かな日本投資枠」の1197億円を含む1262億円確保する方向で調整を進める。",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "アルフレッサHD 田辺ファーマのアジア7子会社を買収 日本とアジア一体でドラッグ・ロス解消に貢献",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81436",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:50:00Z",
+      "published_label": "2026/12/22 04:50",
+      "summary": "アルフレッサ ホールディングス（HD）は12月21日、田辺ファーマのアジア事業を担う子会社7社の株式を取得し、子会社化すると発表した。",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "自民厚労部会 27年度予算編成の最重点項目に薬価改定「必要な予算確保を」 不採算品再算定は品目増へ",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81435",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:50:00Z",
+      "published_label": "2026/12/22 04:50",
+      "summary": "自民党厚生労働部会（仁木博文部会長）は12月21日、今週に大臣折衝が控えるなか、2027年度予算編成の最重点項目を部会長一任で了承した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "サノフィ 年齢を問わず活躍できる職場づくりで国際認証を初取得 「Generations+」でエイジズ...",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81433",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:49:00Z",
+      "published_label": "2026/12/22 04:49",
+      "summary": "サノフィは12月21日、年齢を問わず活躍できる職場づくりで国際認証（CAFE）を日本企業として初めて取得したと発表した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "薬粧連合 25年度改定と同様の対象範囲設定は「遺憾」 27年度改定の３大臣合意受け",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81434",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:48:00Z",
+      "published_label": "2026/12/22 04:48",
+      "summary": "医薬化粧品産業労働組合連合会（薬粧連合）の松尾仁雄会長は12月21日、2027年度薬価改定に関する３大臣合意を受け、「2025年度と同様の考え方により改定対象範囲が設定されたことは遺憾だ」とするコメントを発表した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "子宮収縮薬・頸管熟化薬 使用の必要性及び危険性の説明と同意取得を 製薬５社が注意喚起",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81431",
+      "source": "ミクスOnline",
+      "published": "2026-12-21T19:48:00Z",
+      "published_label": "2026/12/22 04:48",
+      "summary": "子宮収縮薬や子宮頸管熟化薬を製造販売する製薬企業５社が12月21日、使用の必要性及び危険性を十分に説明し、同意を得てから使用することなどの適正使用を改めて注意喚起した。",
+      "tags": [
+        "業界動向",
+        "安全性情報"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "GLP-1受容体作動薬による減量で乳腺濃度が上昇か",
+      "link": "https://www.carenet.com/news/general/hdn/64109?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-21T19:00:00Z",
+      "published_label": "2026/12/22 04:00",
+      "summary": "GLP-1受容体作動薬を使用して体重が減少した女性では、マンモグラフィで評価した乳腺濃度が上昇する可能性があることが、新たな研究で示唆された。乳腺濃度が高いことは乳がんのリスク因子の一つとされている。ま…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "ゾフルーザ顆粒の登場で薬剤師が注意すべきこと",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/matsumoto/202612/595579.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-21T15:00:00Z",
+      "published_label": "2026/12/22 00:00",
+      "summary": "2026年第49週（11月30日～12月6日）の全国の定点当たりの報告数は22.63となり、インフルエンザの流行が続いています。そのような中、今年も日本小児科学会から「2026／27シーズンのインフルエンザ治療・予防指針」が発表されました。昨年とどう変わったのか？薬剤師としては気になるところです。結論から言うと、今回の指針改訂は、",
+      "tags": [
+        "感染症・ワクチン",
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "GLP-1薬orforglipronは閉塞性睡眠時無呼吸を改善",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/jama/202612/595639.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-21T15:00:00Z",
+      "published_label": "2026/12/22 00:00",
+      "summary": "米国California大学San Diego校のAtul Malhotra氏らは、BMIが27以上で中等症から重症の閉塞性睡眠時無呼吸（OSA）患者を対象に、経口GLP-1受容体作動薬であるorforglipronを52週間投与する第3相臨床試験を行ったところ、プラセボ群より無呼吸低呼吸指数（AHI）の改善が大きかったと報告した。結果は2026年11月9日のJAMA誌電子版に掲載された。OSA治療の第1選択は気道陽圧（PAP）療法だ…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "マクロライド長期療法でNTMは増えるのか？",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/kurahara/202612/595638.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-21T15:00:00Z",
+      "published_label": "2026/12/22 00:00",
+      "summary": "気管支拡張症や慢性閉塞性肺疾患（COPD）で増悪を繰り返す患者に、マクロライド系抗菌薬を長期処方している方も多いのではないでしょうか。増悪抑制効果はランダム化比較試験で繰り返し示されており、国際ガイドラインでも言及されています。ただ、処方前に気になるのは非結核性抗酸菌（NTM）への影響です。NTM症が隠れているところにマクロライド単剤を投与すると、マクロライド耐性を誘導してしまいます。そして、もう一つ別の心配もあります。アジスロマイシ…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "平均乖離率4.4％を基準に薬価改定",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595662.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-21T15:00:00Z",
+      "published_label": "2026/12/22 00:00",
+      "summary": "内閣官房長官、財務大臣、厚生労働大臣は2026年12月18日、2027年度薬価改定において、平均乖離率4.4％を基準に品目ごとの性格に応じて2025年度改定と同様の範囲を対象とすることに合意した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "薬事審議会血液事業部会令和８年度第３回運営委員会（資料）",
       "link": "https://www.mhlw.go.jp/stf/newpage_77418.html",
@@ -23,32 +195,6 @@
       "published": "2026-12-21T03:01:00Z",
       "published_label": "2026/12/21 12:01",
       "summary": "ＭＲ認定センターは12月21日、「2026年版ＭＲ白書」を公開し、ＭＲ総数は前年比1727人減の４万1919人だったと発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "診療報酬本体3.77％増も、追加引き上げは見送りへ／厚労省",
-      "link": "https://www.carenet.com/hihyomon/325.html?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-21T01:00:10Z",
-      "published_label": "2026/12/21 10:00",
-      "summary": "「診療報酬本体3.77％引き上げも追加改定は見送りの方向へ」「出産無償化、分娩費の施設基準・算定要件の議論開始」ほか。先週の医療ニュースのキャッチアップにお役立てください！",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "Refeeding症候群の3大電解質異常、どう補正する？",
-      "link": "https://www.carenet.com/series/yueki/cg005674_009.html?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-21T01:00:08Z",
-      "published_label": "2026/12/21 10:00",
-      "summary": "Refeeding症候群では、低カリウム血症、低マグネシウム血症、低リン血症といった三大電解質異常への対処が必要です。今回は、坂総合病院の処方例を紹介しつつ、補正時の注意点を確認していきましょう。",
       "tags": [
         "その他"
       ],
@@ -358,19 +504,6 @@
       "keywords": []
     },
     {
-      "title": "風邪への抗菌薬削減、高齢者の死亡は増えた？",
-      "link": "https://www.carenet.com/news/general/carenet/64115?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-20T19:00:00Z",
-      "published_label": "2026/12/21 04:00",
-      "summary": "わが国では2025年8月、社会保険診療報酬支払基金が感冒などに対する一部の経口抗菌薬の処方について、原則として算定を認めない方針を示した。しかし、重症化が懸念される高齢患者では、抗菌薬の使用を減らしても予…",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "薬剤師の働き方と調剤の自前主義をどう変えるか",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/hazama/202612/595622.html",
       "source": "日経メディカル Online",
@@ -451,19 +584,6 @@
         "回収"
       ],
       "importance": 5,
-      "keywords": []
-    },
-    {
-      "title": "神戸薬科大学 研修会 2027/02",
-      "link": "https://www.yakuji.co.jp/entry143269.html",
-      "source": "薬事日報",
-      "published": "2026-12-18T07:00:17Z",
-      "published_label": "2026/12/18 16:00",
-      "summary": "神戸薬科大学 第24回症例検討会 開催日時 2027年2月7日（日）10:00～12:30 開催場所 神戸薬科大学 地域連携サテライトセンター （JR神戸線住吉…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -732,34 +852,6 @@
       "keywords": []
     },
     {
-      "title": "びまん性正中膠腫にClpPとDRD2を標的とする新機序治療薬",
-      "link": "https://medical.nikkeibp.co.jp/leaf/all/series/drug/update/202612/595619.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-17T15:00:00Z",
-      "published_label": "2026/12/18 00:00",
-      "summary": "2026年11月13日、抗悪性腫瘍薬ドルダビプロン塩酸塩（商品名モデーソカプセル125mg）が薬価収載と同時に発売された。同薬は、9月16日に製造販売が承認されていた。適応は「びまん性正中膠腫」、用法用量は「成人に625mgを週1回空腹時に経口投与する。体重が10kg以上の小児には添付文書の「用法及び用量」に記載された体重に応じた投与量を週1回空腹時に経口投与する。なお、患者の状態により適宜減量する」となっている。 びまん性正中膠腫は…",
-      "tags": [
-        "安全性情報",
-        "承認・新薬",
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "チルゼパチド使用時は経口避妊薬の効果減弱のおそれ、日産婦学会などが注意喚起",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595640.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-17T15:00:00Z",
-      "published_label": "2026/12/18 00:00",
-      "summary": "日本産科婦人科学会と日本女性医学学会は2026年12月16日、GIP/GLP-1受容体作動薬チルゼパチド（商品名マンジャロ、ゼップバウンド）使用中に経口避妊薬を併用した場合、胃内容物排出遅延作用により、経口避妊薬の効果が減弱するおそれがあると連名で注意喚起した（外部リンク：日本産科婦人科学会ウェブサイト）。経口避妊薬を新規に処方する際、または継続処方する際に、他の併用薬とあわせてチルゼパチドの使用の有無についても確認することを求めてい…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
       "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
       "source": "厚生労働省 新着情報",
@@ -905,59 +997,6 @@
       "keywords": []
     },
     {
-      "title": "中司規制担当相・上野厚労相が大臣折衝で合意 OTC薬の表示をわかりやすく “鎮うん薬”を“酔い止め”...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81412",
-      "source": "ミクスOnline",
-      "published": "2026-12-16T19:50:00Z",
-      "published_label": "2026/12/17 04:50",
-      "summary": "中司宏規制改革担当相と上野賢一郎厚生労働相は12月16日、厚労省内で大臣折衝を行い、来年５月に始まる、事前に服薬指導を受ければコンビニなどでOTC類似薬を受け取れる制度について、国民に分かりやすい表示のあり方を今年度中に検討することで合意した。表示の一例として、「鎮うん薬」は「酔い止め」、「含嗽薬」は「うがい薬」、「鎮咳去痰薬」は「せき止め・たん切り」などが考えられる。折衝後、中司担当相は記者団に対し、上野厚労相からも「（鎮うん薬や含…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "ベースアップ評価料・物価対応料、2027年度に予定通りの引き上げを提言",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/t358/202612/595629.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-16T15:00:00Z",
-      "published_label": "2026/12/17 00:00",
-      "summary": "厚生労働省が2026年12月16日に開催した中央社会保険医療協議会（中医協）総会は、経済・物価動向などを踏まえた2027年度の診療報酬上の対応方針に関する中医協としての意見書を了承した。2027年度予算編成に向けて、意見書を厚生労働大臣に提出した。意見書では、直近の賃金上昇率や物価上昇率が、2026年度診療報酬改定時点の想定と大きな差がないことを踏まえて、ベースアップ評価料と物価対応料については、2027年6月以降に予定している点数の…",
-      "tags": [
-        "薬価・制度",
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "生存期間2倍の治験結果にインパクト、新規経口RAS阻害薬の登場に期待",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/t384/202612/595335.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-16T15:00:00Z",
-      "published_label": "2026/12/17 00:00",
-      "summary": "2026年8月26日、米国で転移性膵腺癌（mPDAC）に対する初の経口RAS阻害薬、daraxonrasibが承認された。同薬は、同年5月に開催された米国臨床腫瘍学会（ASCO）のPlenary Session（最重要演題セッション）において第3相国際共同無作為化試験（RASolute 302試験）の結果が発表され、全生存期間（OS）の中央値が13.2カ月と標準化学療法群（6.6カ月）の2倍、二次治療ながら1年を超えたことが専門医の間…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "零売はどこまで可能？「やむを得ない場合」の3要件、省令で規定",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/trend/202612/595614.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-16T15:00:00Z",
-      "published_label": "2026/12/17 00:00",
-      "summary": "厚生労働省は2026年12月15日、2027年5月20日に施行される改正医薬品医療機器等法に基づき、医療用医薬品の零売が認められる「やむを得ない場合」の要件を定めた省令を公布した。零売が可能となるのは、以下の3要件の全てを満たす場合と規定。販売を必要な数量に限るほか、該当すると判断した事由の記録と、その記録の2年間の保存を薬局開設者に義務付けた。",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "販売中止薬一覧｜経過措置期限・薬価削除・代替薬の備忘録",
       "link": "https://yakuzaic.com/archives/142243",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -969,73 +1008,6 @@
         "薬価・制度"
       ],
       "importance": 5,
-      "keywords": []
-    },
-    {
-      "title": "くすり未来塾 MCMは原価計算方式の算定、加算で新薬価設定を 高市政権の成長戦略「国策で新薬並みに」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81408",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T20:30:00Z",
-      "published_label": "2026/12/16 05:30",
-      "summary": "薬価流通政策研究会・くすり未来塾は12月15日、「健康安全保障の観点等で国の要請又は補助で製造された医薬品」に対し、原価計算方式で算定し、加算で評価した新薬価を設定するようルールを見直すべきだと提言した。",
-      "tags": [
-        "薬価・制度",
-        "承認・新薬",
-        "学術・エビデンス"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "英アストラゼネカ 米リズム社を１兆8000億円で買収 希少肥満症治療薬・イムシブリーをポートフォリオ...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81409",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T20:29:00Z",
-      "published_label": "2026/12/16 05:29",
-      "summary": "英アストラゼネカは12月15日（現地時間）、米バイオ医薬品企業のリズム・ファーマシューティカルズを最大112億ドル（約１兆8000億円）で買収すると発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "上野厚労相 マンジャロの処方実態を把握へ 対馬への配送上位５医療機関からヒアリング",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81403",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:50:00Z",
-      "published_label": "2026/12/16 04:50",
-      "summary": "上野賢一郎厚労相は12月15日の閣議後会見で、2型糖尿病治療薬・マンジャロの処方実態を把握するため、医療機関へのヒアリングを実施すると発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "メディパルHD 英機関投資会社提案の渡辺秀一取取締役の解任 臨時株主総会で賛成４割「否決」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81407",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:49:00Z",
-      "published_label": "2026/12/16 04:49",
-      "summary": "メディパルホールディングスは12月15日、臨時株主総会で、会長を務める渡辺秀一取締役の解任を含む英国の資産運用会社シルチェスター・インターナショナル・インベスターズの提案がいずれも否決されたと発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "中外製薬・奥田社長 「薬を開発して届けた後もできることが数多くある」 CHUGAI INNOVATI...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81405",
-      "source": "ミクスOnline",
-      "published": "2026-12-15T19:48:00Z",
-      "published_label": "2026/12/16 04:48",
-      "summary": "中外製薬の奥田修社長は12月15日、同社主催のビジネスカンファレンス「CHUGAI INNOVATION DAY 2026」で、「薬を開発して届けた後も、私たちにはまだまだできることが数多くある」と強調した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
