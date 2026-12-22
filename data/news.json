@@ -1,15 +1,41 @@
 {
-  "updated_at": "2026-12-22T05:27:21.261900Z",
-  "updated_label": "2026/12/22 14:27",
-  "count": 171,
+  "updated_at": "2026-12-22T13:26:44.236712Z",
+  "updated_label": "2026/12/22 22:26",
+  "count": 168,
   "items": [
+    {
+      "title": "バリデーションとは？医薬品製造での意味や種類・適格性評価・文書化の手順まで解説",
+      "link": "https://www.yakuji.co.jp/entry143382.html",
+      "source": "薬事日報",
+      "published": "2026-12-22T08:15:03Z",
+      "published_label": "2026/12/22 17:15",
+      "summary": "バリデーションとは、医薬品の製造所の構造設備や手順、工程などが期待される結果を与えることを検証し、文書とすることです。求められる品質の製品が恒常的に得られるこ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "医療用医薬品の流通改善に関する懇談会（第43回）資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78260.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-22T04:34:00Z",
+      "published_label": "2026/12/22 13:34",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
     {
       "title": "厚労省 血管炎治療薬・タブネオスの承認27年３月末で取消し キッセイ薬品に業務改善命令を発出",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81439",
       "source": "ミクスOnline",
       "published": "2026-12-22T04:20:00Z",
       "published_label": "2026/12/22 13:20",
-      "summary": "厚生労働省は11月22日、血管炎治療薬・タブネオスカプセル10mg（一般名：アバコパン）に関して、製造販売承認を取消すと発表した。",
+      "summary": "厚生労働省は12月22日、血管炎治療薬・タブネオスカプセル10mg（一般名：アバコパン）に関して、製造販売承認を取消すと発表した。",
       "tags": [
         "承認・新薬",
         "法令・行政"
@@ -255,6 +281,20 @@
       "keywords": []
     },
     {
+      "title": "タブネオスの製造販売承認を2027年3月31日付で取り消しへ",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595676.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-21T15:00:00Z",
+      "published_label": "2026/12/22 00:00",
+      "summary": "キッセイ薬品工業（長野県松本市）は2026年12月22日、国内で販売する顕微鏡的多発血管炎（MPA）と多発血管炎性肉芽腫症（GPA）の治療薬「タブネオスカプセル10mg」（一般名アバコパン）について、製造販売承認を取り消す行政処分を、同日付で厚生労働省から受けたと発表した。承認取り消し日は、2027年3月31日。 行政処分は「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律（医薬品医療機器等法）」に基づくもの。処分理由と…",
+      "tags": [
+        "承認・新薬",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
       "title": "ゾフルーザ顆粒の登場で薬剤師が注意すべきこと",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/matsumoto/202612/595579.html",
       "source": "日経メディカル Online",
@@ -465,32 +505,6 @@
       "keywords": []
     },
     {
-      "title": "【パナソニック／東京科学大】歯垢検出カメラ付きブラシ、家庭での歯垢付着状況の変化を検証",
-      "link": "https://www.yakuji.co.jp/entry143273.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:31:08Z",
-      "published_label": "2026/12/21 07:31",
-      "summary": "パナソニックはこのほど、東京科学大学医歯学総合研究科歯科公衆衛生学分野の相田潤教授らと共同で、歯垢を見える化する歯垢検出カメラ付きブラシを家庭で使用した場合の…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【リオン】2026年「心に残った音」トップ10が決定",
-      "link": "https://www.yakuji.co.jp/entry143272.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:30:03Z",
-      "published_label": "2026/12/21 07:30",
-      "summary": "リオンは12月17日、2026年「心に残った音」を調査した結果を発表した。世の中には様々な『音』が存在している。そして『音』と『記憶に残る出来事』が密接に結び…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "ヘパリン類似物質油性クリームの一般名は軟膏？",
       "link": "https://yakuzaic.com/archives/147400",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -501,33 +515,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【PMDA】副作用報告システムが再開‐情報漏えいは確認されず",
-      "link": "https://www.yakuji.co.jp/entry143317.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T21:33:09Z",
-      "published_label": "2026/12/21 06:33",
-      "summary": "医薬品医療機器総合機構（PMDA）は17日、不正アクセスを受けて停止していた医薬関係者や製造販売業者からの副作用等報告のオンライン受付システムを再開したと発表…",
-      "tags": [
-        "安全性情報"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【製薬協 木下理事長】外国価格調整「前進した」‐米MFNへの薬価対応",
-      "link": "https://www.yakuji.co.jp/entry143314.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T21:32:19Z",
-      "published_label": "2026/12/21 06:32",
-      "summary": "日本製薬工業協会の木下賢志理事長は17日、大阪市で開いた理事会後の記者会見で、米国の最恵国待遇（MFN）薬価政策への対応をめぐり、これまで見直しを訴えてきた外…",
-      "tags": [
-        "薬価・制度",
-        "業界動向"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
@@ -929,32 +916,6 @@
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "採用情報（期間業務職員（医薬局）募集情報）",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-17T05:30:00Z",
-      "published_label": "2026/12/17 14:30",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "第4回厚生科学審議会医療用医薬品迅速・安定供給部会 開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78139.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-17T04:55:00Z",
-      "published_label": "2026/12/17 13:55",
-      "summary": "",
-      "tags": [
-        "供給・出荷"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
