@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-21T23:10:26.553653Z",
-  "updated_label": "2026/12/22 08:10",
+  "updated_at": "2026-12-22T05:27:21.261900Z",
+  "updated_label": "2026/12/22 14:27",
   "count": 171,
   "items": [
+    {
+      "title": "厚労省 血管炎治療薬・タブネオスの承認27年３月末で取消し キッセイ薬品に業務改善命令を発出",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81439",
+      "source": "ミクスOnline",
+      "published": "2026-12-22T04:20:00Z",
+      "published_label": "2026/12/22 13:20",
+      "summary": "厚生労働省は11月22日、血管炎治療薬・タブネオスカプセル10mg（一般名：アバコパン）に関して、製造販売承認を取消すと発表した。",
+      "tags": [
+        "承認・新薬",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "医薬品医療機器等法に基づく行政処分について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-22T01:40:00Z",
+      "published_label": "2026/12/22 10:40",
+      "summary": "",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【厚労省調査】ポリファーマシー認知6％‐用語の難しさ浸透の壁に",
+      "link": "https://www.yakuji.co.jp/entry143323.html",
+      "source": "薬事日報",
+      "published": "2026-12-21T23:31:50Z",
+      "published_label": "2026/12/22 08:31",
+      "summary": "「ポリファーマシー」という言葉を聞いたことがある人の割合はわずか6.2％にとどまることが、厚生労働省が実施した患者向けアンケート調査の中間報告で明らかになった…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【厚労省】来局前に診療情報閲覧へ‐電子処方箋の機能追加案",
+      "link": "https://www.yakuji.co.jp/entry143315.html",
+      "source": "薬事日報",
+      "published": "2026-12-21T23:30:05Z",
+      "published_label": "2026/12/22 08:30",
+      "summary": "厚生労働省は16日、健康・医療・介護情報利活用検討会の電子処方箋等検討ワーキンググループに、電子処方箋管理サービスの機能追加・改善に向けた対応案を示した。既存…",
+      "tags": [
+        "薬局経営",
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "【ナリス化粧品】製品の価格を改定",
       "link": "https://www.yakuji.co.jp/entry143361.html",
@@ -267,6 +321,19 @@
       "keywords": []
     },
     {
+      "title": "第26回 医薬品等行政評価・監視委員会資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78225.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-21T04:30:00Z",
+      "published_label": "2026/12/21 13:30",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
       "title": "ＭＲ認定センター ＭＲ総数は前年比1727人減の４万1919人 雇用規模縮小は「やや緩和傾向」 Ｍ...",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81430",
       "source": "ミクスOnline",
@@ -461,32 +528,6 @@
         "業界動向"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【KOTRAなど】日本企業に連携呼びかけ‐韓国薬事行政動向で説明会",
-      "link": "https://www.yakuji.co.jp/entry143250.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T21:31:11Z",
-      "published_label": "2026/12/21 06:31",
-      "summary": "韓国の薬事行政動向の説明会が1日に大阪市内で開かれ、韓国の地方行政機関や製薬企業の担当者が日本の製薬企業に連携を呼びかけた。忠清北道経済自由区域庁は、区域内の…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ウエルシア薬局】ケアタクシーのエリア拡大‐さいたま、上尾に事業所開設",
-      "link": "https://www.yakuji.co.jp/entry143253.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T21:30:59Z",
-      "published_label": "2026/12/21 06:30",
-      "summary": "ウエルシア薬局は、昨年3月から事業を開始したケアタクシー・民間救急専門の子会社「ウエルシアケアトランスポート」について、新たに埼玉県のさいたま市と上尾市に事業…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -878,19 +919,6 @@
       "keywords": []
     },
     {
-      "title": "2040年の自分は地域に必要な医師か？ 霧が晴れる前にキャリアの設計を",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/202612/595556.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-17T15:00:00Z",
-      "published_label": "2026/12/18 00:00",
-      "summary": "今いる地域で、自分のような医師は必要とされ続けるのか──。2040年を見据えた「新たな地域医療構想」を策定するための調整会議が始まる中、実際に病院の集約化が起きている地域もある。医師は未来の働き方をどのように予見できるのか。医療統計の分析に詳しい国際医療福祉大学大学院教授の石川ベンジャミン光一氏に、データから見える医療提供体制の未来と、キャリア構築について聞いた。（初出は2026年11月30日発行の特別編集版「巻頭インタビュー」、文中…",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
       "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
       "source": "厚生労働省 新着情報",
@@ -927,19 +955,6 @@
         "供給・出荷"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "採用情報（期間業務職員（医薬局）募集情報）",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-ippangyouseijimuhojo.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-17T01:00:00Z",
-      "published_label": "2026/12/17 10:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
       "keywords": []
     },
     {
@@ -1019,20 +1034,6 @@
         "薬価・制度"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "サワイHD子会社３社 外部の支払処理サービスに不正アクセスで情報漏洩",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81413",
-      "source": "ミクスOnline",
-      "published": "2026-12-16T19:50:00Z",
-      "published_label": "2026/12/17 04:50",
-      "summary": "サワイグループホールディングスは12月16日、連結子会社である沢井製薬、メディサ新薬、化研生薬の３社が利用している、Miletos社のシステムSAPPHIREに、第三者による不正アクセスが発生し、登録していた情報の一部が第三者に取得されたことが判明したと発表した。",
-      "tags": [
-        "承認・新薬",
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
