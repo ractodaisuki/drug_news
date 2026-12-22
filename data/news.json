@@ -1,8 +1,87 @@
 {
-  "updated_at": "2026-12-22T20:40:03.918290Z",
-  "updated_label": "2026/12/23 05:40",
-  "count": 164,
+  "updated_at": "2026-12-22T23:10:45.217280Z",
+  "updated_label": "2026/12/23 08:10",
+  "count": 163,
   "items": [
+    {
+      "title": "一社流通 製薬協調査で37社、約150品目に 卸の仲間売り豊見構成員「一社流通で逆ザヤ、許されない」",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81444",
+      "source": "ミクスOnline",
+      "published": "2026-12-22T21:41:00Z",
+      "published_label": "2026/12/23 06:41",
+      "summary": "日本製薬工業協会（製薬協）は12月22日の医療用医薬品の流通改善に関する懇談会に、一社流通の実態調査の結果を報告した。",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "厚労省 価格代行業者の取引実態把握へ 単品単価向上も卸連が取引内容把握できず「不透明」 流改懇",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81443",
+      "source": "ミクスOnline",
+      "published": "2026-12-22T21:40:00Z",
+      "published_label": "2026/12/23 06:40",
+      "summary": "厚生労働省医政局医薬産業振興企画課は12月22日に開かれた「医療用医薬品の流通改善に関する懇談会」で、価格代行業者を介した取引実態の把握に向けた調査を行う方針を示した。",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【規制改革推進会議】表示や配送要件見直し要求‐一般薬遠隔販売で意見書",
+      "link": "https://www.yakuji.co.jp/entry143409.html",
+      "source": "薬事日報",
+      "published": "2026-12-22T21:31:30Z",
+      "published_label": "2026/12/23 06:31",
+      "summary": "政府の規制改革推進会議は18日、規制・制度改革として早急に措置・検討すべき事項を盛り込んだ意見書を取りまとめた。医療分野では、一般用医薬品のオンライン販売に関…",
+      "tags": [
+        "一般用医薬品"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "医薬品アクセスに対応を‐日薬 岩月会長、27年度中間年改定で所感",
+      "link": "https://www.yakuji.co.jp/entry143412.html",
+      "source": "薬事日報",
+      "published": "2026-12-22T21:30:38Z",
+      "published_label": "2026/12/23 06:30",
+      "summary": "日本薬剤師会の岩月進会長は18日の定例会見で、2027年度中間年薬価改定に関する3大臣折衝の合意内容について「大変重く受け止めている」と述べた。26年度薬価調…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】サンリオコラボ商品を発売‐「ヴィックス」シリーズから 大正製薬",
+      "link": "https://www.yakuji.co.jp/entry143385.html",
+      "source": "薬事日報",
+      "published": "2026-12-22T21:02:06Z",
+      "published_label": "2026/12/23 06:02",
+      "summary": "大正製薬は、指定医薬部外品ドロップ「ヴイックスメディケイテッドドロップ」において、大人から子供まで幅広い世代に親しまれているサンリオのキャラクターとコラボレー…",
+      "tags": [
+        "業界動向",
+        "承認・新薬"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "子供たちの相談窓口、カードで啓発",
+      "link": "https://www.yakuji.co.jp/entry143381.html",
+      "source": "薬事日報",
+      "published": "2026-12-22T21:01:56Z",
+      "published_label": "2026/12/23 06:01",
+      "summary": "◆先日、大阪府学校薬剤師会が作成した市販薬の過量服用（OD）に悩む子供たちを相談窓口につなぐ支援カードについて話を聞いた。カードは保健室などに置き、子供たちが持…",
+      "tags": [
+        "一般用医薬品"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "小野薬品 がん悪液質治療薬・エドルミズの適正使用を注意喚起 禁忌患者への投与など確認",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81441",
@@ -54,6 +133,19 @@
         "承認・新薬"
       ],
       "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【漫画】薬代が9000円安くなった！？医療費助成の地域差",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/ganbare/202612/595612.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-22T15:00:00Z",
+      "published_label": "2026/12/23 00:00",
+      "summary": "医療費を助成する制度には、国の法令に基づく公費負担医療制度と、自治体が独自に実施する地方単独医療費助成制度があります。 公費負担医療制度には自立支援医療制度や特定医療費（指定難病）助成制度などがあります。地方単独医療費助成制度には子どもやひとり親家庭、重度障害者などを対象とした福祉医療費助成制度などがあり、対象者や自己負担額などは自治体によって異なります。 福祉医療の地域差の例として、子育てしやすいまちづくりに力を入れている兵庫県明石…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
       "keywords": []
     },
     {
@@ -480,71 +572,6 @@
       "keywords": []
     },
     {
-      "title": "【サクラグローバルHD】新経営体制が発足‐喜多村氏が代表取締役社長に就任",
-      "link": "https://www.yakuji.co.jp/entry143284.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:36:43Z",
-      "published_label": "2026/12/21 07:36",
-      "summary": "サクラグローバルホールディングは12月10日開催の定時株主総会および取締役会で、役員の選任・選定を行い、同日付で喜多村潤氏が代表取締役社長に就任し、松本滉太氏…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【ニヒンメディア】臨床支援AI「MedGen Japan」、NECとの連携を開始",
-      "link": "https://www.yakuji.co.jp/entry143282.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:35:53Z",
-      "published_label": "2026/12/21 07:35",
-      "summary": "ニヒンメディアは12月17日、医師のための臨床支援AI「MedGen Japan（メドジェン ジャパン）」と、NECが提供するヘルスケアクラウド基盤「Mega…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【フランスベッド】東急リバブルと業務提携‐利用者の「住まいの困りごと」に対応",
-      "link": "https://www.yakuji.co.jp/entry143279.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:34:32Z",
-      "published_label": "2026/12/21 07:34",
-      "summary": "フランスベッドは12月17日、東急リバブルと業務提携し、自宅の売却や買取、「売ったあとも、そのまま住めるリースバック」などを、福祉用具レンタルサービスの利用者…",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【J&J】単焦点眼内レンズ「テクニス アイハンス」、中間距離視力補正の承認を取得",
-      "link": "https://www.yakuji.co.jp/entry143277.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:33:36Z",
-      "published_label": "2026/12/21 07:33",
-      "summary": "ジョンソン・エンド・ジョンソンは12月17日、単焦点眼内レンズ「テクニス アイハンス」（テクニス アイハンス オプティブルー Simplicity1）および乱…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【J&Jメドテック】「VARIPULSE Pro Platform」の販売開始‐心房細動向けPFAポートフォリオを強化",
-      "link": "https://www.yakuji.co.jp/entry143274.html",
-      "source": "薬事日報",
-      "published": "2026-12-20T22:32:42Z",
-      "published_label": "2026/12/21 07:32",
-      "summary": "ジョンソン・エンド・ジョンソンメディカルカンパニー（ジョンソン・エンド・ジョンソン メドテック）のエレクトロフィジオロジー事業本部はこのほど、10月6日に「V…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "ヘパリン類似物質油性クリームの一般名は軟膏？",
       "link": "https://yakuzaic.com/archives/147400",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -665,19 +692,6 @@
         "業界動向"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "αグルコシダーゼ阻害薬はボグリボースが圧倒的な支持で不動の首位",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/survey/202612/595522.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-18T15:00:00Z",
-      "published_label": "2026/12/19 00:00",
-      "summary": "日経メディカル Onlineの医師会員を対象に、αグルコシダーゼ阻害薬（α-GI）のうち最も処方頻度の高いものを聞いたところ、69.6％の医師がボグリボース（商品名ベイスン他）と回答した。 第2位のミグリトール（セイブル他）は17.0％、第3位のアカルボース（アカルボース）は13.4％の医師が最も処方頻度の高い薬剤として選んだ。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -914,32 +928,6 @@
       "tags": [
         "薬価・制度",
         "承認・新薬"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "エーザイ 代表執行役CEOに内藤景介氏 39年ぶりのトップ交代で新たな舵取り役 内藤晴夫氏は会長に",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81411",
-      "source": "ミクスOnline",
-      "published": "2026-12-16T21:01:00Z",
-      "published_label": "2026/12/17 06:01",
-      "summary": "エーザイは12月16日、新たな代表執行役CEOに内藤景介代表執行役専務COO兼チーフグロースオフィサーが就任し、内藤晴夫代表執行役CEOは会長に就くと発表した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "中医協 27年度薬価改定 不採算品再算定診療側は「幅広い適用」求める 支払側「G1ルールの適用を」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81416",
-      "source": "ミクスOnline",
-      "published": "2026-12-16T21:00:00Z",
-      "published_label": "2026/12/17 06:00",
-      "summary": "中医協薬価専門部会は12月16日、2027年度薬価改定の対象範囲や算定ルールについて議論した。",
-      "tags": [
-        "薬価・制度"
       ],
       "importance": 4,
       "keywords": []
