@@ -1,8 +1,112 @@
 {
-  "updated_at": "2026-12-23T00:59:47.655126Z",
-  "updated_label": "2026/12/23 09:59",
-  "count": 164,
+  "updated_at": "2026-12-23T09:31:21.805187Z",
+  "updated_label": "2026/12/23 18:31",
+  "count": 154,
   "items": [
+    {
+      "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-23T07:00:00Z",
+      "published_label": "2026/12/23 16:00",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "電子処方箋とは？仕組みや薬局での流れ、メリット・デメリット、導入・補助金を解説",
+      "link": "https://www.yakuji.co.jp/entry143439.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T05:55:48Z",
+      "published_label": "2026/12/23 14:55",
+      "summary": "電子処方箋とは、処方箋の運用を電子的に行う仕組みで、2023年（令和5年）1月に運用が始まりました。2026年（令和8年）10月時点の薬局の導入率は92.1％に…",
+      "tags": [
+        "薬局経営"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "上野厚労相と片山財務相が大臣折衝 28年度薬価改革で市場実勢価改定見直し視野に検討 薬剤費1550億...",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81457",
+      "source": "ミクスOnline",
+      "published": "2026-12-23T05:50:00Z",
+      "published_label": "2026/12/23 14:50",
+      "summary": "上野賢一郎厚労相と片山さつき財務相は12月23日、大臣折衝を行い、2028年度薬価制度改革で、市場実勢価格改定の見直しを視野に入れて検討することに合意した。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "【資料】大臣折衝事項",
+      "link": "https://www.mixonline.jp/tabid55.html?artid=81455",
+      "source": "ミクスOnline",
+      "published": "2026-12-23T05:49:00Z",
+      "published_label": "2026/12/23 14:49",
+      "summary": "片山財務相と上野厚労相は12月23日、27年度厚労省予算案について大臣折衝を行った。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "薬事工業生産動態統計令和７年年報について",
+      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-23T05:00:00Z",
+      "published_label": "2026/12/23 14:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "医療機関の大再編、ついに号砲が鳴った～2026年医療界ニュース／萬田桃氏選",
+      "link": "https://www.carenet.com/hihyowed/346.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-23T01:00:10Z",
+      "published_label": "2026/12/23 10:00",
+      "summary": "2026年、新たな地域医療構想の策定に向けた議論が本格化しました。2040年を見据え、診療報酬による機能再編・集約化への政策誘導も強まっています。大再編の号砲が鳴った2026年を、医療ジャーナリストの萬田 桃氏が5つのニュースから振り返ります。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "新たな腫瘍溶解ウイルス、米国で逆転承認",
+      "link": "https://www.carenet.com/series/samurai/cg002850_197.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-23T01:00:00Z",
+      "published_label": "2026/12/23 10:00",
+      "summary": "ダートマス大学 腫瘍内科の白井敬祐氏が、米国のがん診療の現状を語る。今回は「新たな腫瘍溶解ウイルス、米国で逆転承認」。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "厚生科学審議会（匿名感染症関連情報の第三者提供に関する小委員会）",
+      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_38060.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-23T01:00:00Z",
+      "published_label": "2026/12/23 10:00",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も",
       "link": "https://www.yakuji.co.jp/entry143406.html",
@@ -229,25 +333,12 @@
       "keywords": []
     },
     {
-      "title": "【漫画】薬代が9000円安くなった！？医療費助成の地域差",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/ganbare/202612/595612.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-22T15:00:00Z",
-      "published_label": "2026/12/23 00:00",
-      "summary": "医療費を助成する制度には、国の法令に基づく公費負担医療制度と、自治体が独自に実施する地方単独医療費助成制度があります。 公費負担医療制度には自立支援医療制度や特定医療費（指定難病）助成制度などがあります。地方単独医療費助成制度には子どもやひとり親家庭、重度障害者などを対象とした福祉医療費助成制度などがあり、対象者や自己負担額などは自治体によって異なります。 福祉医療の地域差の例として、子育てしやすいまちづくりに力を入れている兵庫県明石…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "バリデーションとは？医薬品製造での意味や種類・適格性評価・文書化の手順まで解説",
       "link": "https://www.yakuji.co.jp/entry143382.html",
       "source": "薬事日報",
       "published": "2026-12-22T08:15:03Z",
       "published_label": "2026/12/22 17:15",
-      "summary": "バリデーションとは、医薬品の製造所の構造設備や手順、工程などが期待される結果を与えることを検証し、文書とすることです。求められる品質の製品が恒常的に得られるこ…",
+      "summary": "バリデーションとは、医薬品の製造所の構造設備や手順、工程などが期待される結果を与えることを検証し、文書とすることです。求められる品質の製品が恒常的に得られること…",
       "tags": [
         "その他"
       ],
@@ -348,58 +439,6 @@
       "keywords": []
     },
     {
-      "title": "キヤノンITSの特許、関東地方発明表彰「発明奨励賞」を受賞",
-      "link": "https://www.yakuji.co.jp/entry143358.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T22:33:52Z",
-      "published_label": "2026/12/22 07:33",
-      "summary": "キヤノンマーケティングジャパングループ（キヤノンMJグループ）のキヤノンITソリューションズは12月21日、同社が発明した「対話型応答機能を備えたアプリケーシ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【トプコン】「3次元眼底像撮影装置」「Maestro3（Maestro3／Maestro3 plus）」国内製造販売認証を取得",
-      "link": "https://www.yakuji.co.jp/entry143354.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T22:32:32Z",
-      "published_label": "2026/12/22 07:32",
-      "summary": "トプコンはこのほど、「3次元眼底像撮影装置 Maestro3（Maestro3／Maestro3 plus）（Maestro3シリーズ）」の国内製造販売認証を…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【オムロン】温室効果ガス排出削減目標を更新‐SBTiによる妥当性確認を完了",
-      "link": "https://www.yakuji.co.jp/entry143352.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T22:31:40Z",
-      "published_label": "2026/12/22 07:31",
-      "summary": "オムロンは12月21日、2030年に向けた科学的根拠に基づく温室効果ガスの短期排出削減目標を更新し、11月19日にScience Based Targets …",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】水圧マッサージチェア「Quattromano Reclina／HS-200」発売へ OGウェルネス",
-      "link": "https://www.yakuji.co.jp/entry143350.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T22:30:22Z",
-      "published_label": "2026/12/22 07:30",
-      "summary": "OGウェルネスは来年1月13日、水圧マッサージチェア「Quattromano Reclina（クワトロマーノ レクリーナ）／HS-200」を発売する。同製品は…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
       "title": "厚労省 27年度予算案 創薬・先端医療1262億円、MCM1415億円で調整 新たな投資枠を積極活用",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81437",
       "source": "ミクスOnline",
@@ -474,73 +513,6 @@
       "tags": [
         "業界動向",
         "安全性情報"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "タブネオスの製造販売承認を2027年3月31日付で取り消しへ",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595676.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "キッセイ薬品工業（長野県松本市）は2026年12月22日、国内で販売する顕微鏡的多発血管炎（MPA）と多発血管炎性肉芽腫症（GPA）の治療薬「タブネオスカプセル10mg」（一般名アバコパン）について、製造販売承認を取り消す行政処分を、同日付で厚生労働省から受けたと発表した。承認取り消し日は、2027年3月31日。 行政処分は「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律（医薬品医療機器等法）」に基づくもの。処分理由と…",
-      "tags": [
-        "承認・新薬",
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "ゾフルーザ顆粒の登場で薬剤師が注意すべきこと",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/matsumoto/202612/595579.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "2026年第49週（11月30日～12月6日）の全国の定点当たりの報告数は22.63となり、インフルエンザの流行が続いています。そのような中、今年も日本小児科学会から「2026／27シーズンのインフルエンザ治療・予防指針」が発表されました。昨年とどう変わったのか？薬剤師としては気になるところです。結論から言うと、今回の指針改訂は、",
-      "tags": [
-        "感染症・ワクチン",
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "GLP-1薬orforglipronは閉塞性睡眠時無呼吸を改善",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/jama/202612/595639.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "米国California大学San Diego校のAtul Malhotra氏らは、BMIが27以上で中等症から重症の閉塞性睡眠時無呼吸（OSA）患者を対象に、経口GLP-1受容体作動薬であるorforglipronを52週間投与する第3相臨床試験を行ったところ、プラセボ群より無呼吸低呼吸指数（AHI）の改善が大きかったと報告した。結果は2026年11月9日のJAMA誌電子版に掲載された。OSA治療の第1選択は気道陽圧（PAP）療法だ…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "マクロライド長期療法でNTMは増えるのか？",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/kurahara/202612/595638.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "気管支拡張症や慢性閉塞性肺疾患（COPD）で増悪を繰り返す患者に、マクロライド系抗菌薬を長期処方している方も多いのではないでしょうか。増悪抑制効果はランダム化比較試験で繰り返し示されており、国際ガイドラインでも言及されています。ただ、処方前に気になるのは非結核性抗酸菌（NTM）への影響です。NTM症が隠れているところにマクロライド単剤を投与すると、マクロライド耐性を誘導してしまいます。そして、もう一つ別の心配もあります。アジスロマイシ…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "平均乖離率4.4％を基準に薬価改定",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595662.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "内閣官房長官、財務大臣、厚生労働大臣は2026年12月18日、2027年度薬価改定において、平均乖離率4.4％を基準に品目ごとの性格に応じて2025年度改定と同様の範囲を対象とすることに合意した。",
-      "tags": [
-        "薬価・制度"
       ],
       "importance": 4,
       "keywords": []
@@ -651,48 +623,6 @@
       "keywords": []
     },
     {
-      "title": "薬剤師の働き方と調剤の自前主義をどう変えるか",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/hazama/202612/595622.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-20T15:00:00Z",
-      "published_label": "2026/12/21 00:00",
-      "summary": "前回は、「薬局経営の4つの常識を疑え」というテーマで、店舗数の拡大と処方箋への依存という、2つの常識について考えてみました。 これまでの調剤薬局では、店舗数を増やし、処方箋枚数を増やすことが成長の基本でした。しかし、これからは、一つひとつの薬局が関わる患者さんの数を増やし、提供する価値を高めることによっても、成長していけるのではないでしょうか。また、処方箋を待つのではなく、医療用医薬品とOTC医薬品を一元的に管理し、患者さんの健康や薬…",
-      "tags": [
-        "薬局経営"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "「加算脳」に侵されないようにしましょう",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/kumagai/202612/595573.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-20T15:00:00Z",
-      "published_label": "2026/12/21 00:00",
-      "summary": "調剤報酬のレセプト審査に対して、不満の声を耳にすることがあります。最近気になったのは、重複投薬や相互作用などを防止する取り組みを評価した「薬学的有害事象等防止加算」（重複投薬・相互作用等防止加算からの変更）について、「処方箋の用法・用量が間違っていたので疑義照会をして添付文書通りに直したのに、加算が認められず返戻された」といった声です。 同じ現場に立つ薬局の薬剤師として、その気持ちは分からないでもありません。忙しい業務の中で処方の不備…",
-      "tags": [
-        "安全性情報",
-        "薬価・制度",
-        "医療安全"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "内視鏡検査の鎮静は「レミマゾラム一強」となるか",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/report/202612/595634.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-20T15:00:00Z",
-      "published_label": "2026/12/21 00:00",
-      "summary": "2025年6月24日、レミマゾラムベシル酸塩（商品名アネレム）に「消化器内視鏡診療時の鎮静」の適応が追加された。手技者の責任問題や安全性の観点から、鎮静薬の保険適用が強く望まれてきた中での適応追加に加え、既存薬と比べて覚醒が早いという特徴もある。適応拡大から1年以上が経過した今、内視鏡診療時の鎮静薬としてレミマゾラムはどのような位置付けになったのか。 従来、内視鏡診療時の鎮静薬には、ミダゾラム（ドルミカム他）やジアゼパム（セルシン他）…",
-      "tags": [
-        "承認・新薬",
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "医薬品の名前から「コーワ」が消えた？",
       "link": "https://yakuzaic.com/archives/149693",
       "source": "くすりの勉強（薬剤師のブログ）",
@@ -718,32 +648,6 @@
         "回収"
       ],
       "importance": 5,
-      "keywords": []
-    },
-    {
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-18T04:55:00Z",
-      "published_label": "2026/12/18 13:55",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-18T04:55:00Z",
-      "published_label": "2026/12/18 13:55",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -792,19 +696,6 @@
       "published": "2026-12-18T01:14:00Z",
       "published_label": "2026/12/18 10:14",
       "summary": "令和９年度薬価改定については、令和８年薬価調査に基づいて、以下のとおり実施する。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "令和９年度薬価改定について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78127.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-18T00:30:00Z",
-      "published_label": "2026/12/18 09:30",
-      "summary": "",
       "tags": [
         "薬価・制度"
       ],
@@ -916,33 +807,6 @@
         "承認・新薬"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "サノフィ 抗リウマチ薬・ケブザラ皮下注 「リウマチ性多発筋痛症」の適応追加を一変申請",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81376",
-      "source": "ミクスOnline",
-      "published": "2026-12-17T19:48:00Z",
-      "published_label": "2026/12/18 04:48",
-      "summary": "サノフィと旭化成セラピューティクスは12月10日、関節リウマチ治療薬・ケブザラ皮下注（一般名：サリルマブ（遺伝子組換え））について、サノフィがリウマチ性多発筋痛症（PMR）の適応追加を一変申請したと発表した。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "中医協 MFN対応 外国平均価格調整の特例や迅速導入加算、先駆加算で臨時・特例的に 成長戦略踏まえ",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81417",
-      "source": "ミクスOnline",
-      "published": "2026-12-16T21:02:00Z",
-      "published_label": "2026/12/17 06:02",
-      "summary": "厚労省保険局は12月16日の中医協薬価専門部会に、米国の最恵国待遇（MFN）価格政策への対応として、「臨時・特例的」に「一定の要件の下で、ファーストインクラス及びそれに準じる革新的新薬」を対象に外国平均価格調整における特例的な対応を行うことを提案した。",
-      "tags": [
-        "薬価・制度",
-        "承認・新薬"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
