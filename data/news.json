@@ -1,8 +1,138 @@
 {
-  "updated_at": "2026-12-23T23:10:27.232698Z",
-  "updated_label": "2026/12/24 08:10",
-  "count": 157,
+  "updated_at": "2026-12-24T01:08:23.286206Z",
+  "updated_label": "2026/12/24 10:08",
+  "count": 163,
   "items": [
+    {
+      "title": "【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転",
+      "link": "https://www.yakuji.co.jp/entry143408.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T23:31:44Z",
+      "published_label": "2026/12/24 08:31",
+      "summary": "総務省統計局は、2026年科学技術研究調査結果を公表した。25年度の科学技術研究費の総額は前年度比5.0％増の24兆9788億円と5年連続で増加し、過去最高を…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える",
+      "link": "https://www.yakuji.co.jp/entry143414.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T23:30:36Z",
+      "published_label": "2026/12/24 08:30",
+      "summary": "医療用医薬品の使用成績調査について、市民の認知度が約1割にとどまる一方、7割以上が調査の必要性を認めていることが、日本臨床試験学会が実施したアンケート調査で明…",
+      "tags": [
+        "学術・エビデンス"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【新製品】女性のための飲み会サプリ「ノムクミン」新発売 ベルタ",
+      "link": "https://www.yakuji.co.jp/entry143468.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:38:28Z",
+      "published_label": "2026/12/24 07:38",
+      "summary": "女性のライフステージに寄り添い、美と健康を通じて毎日の暮らしを支えるベルタ（本社：東京都港区）は12月18日より、女性のための飲み会サプリ「ノムクミン」を、自…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？",
+      "link": "https://www.yakuji.co.jp/entry143466.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:36:14Z",
+      "published_label": "2026/12/24 07:36",
+      "summary": "シスメックスはこのほど、血液検査の価値や可能性、医療の未来に向けた同社の取り組みを紹介する特設サイト「Sysmex MIRAI Lab.」（https://w…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日立／日立ハイテク／藤田医大】放射線治療後の経過予測AI技術を開発‐治療前のCT画像・臨床情報・遺伝子変異情報を統合",
+      "link": "https://www.yakuji.co.jp/entry143464.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:35:36Z",
+      "published_label": "2026/12/24 07:35",
+      "summary": "日立製作所はこのほど、日立ハイテクおよび藤田医科大学と共同で、患者一人ひとりに適した治療方針の検討に向け、治療前に取得したCT画像、臨床情報、遺伝子変異情報か…",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【SHIMADZU Breakers】全日本テニス選手権、阿部選手がシングルスで初優勝",
+      "link": "https://www.yakuji.co.jp/entry143462.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:34:26Z",
+      "published_label": "2026/12/24 07:34",
+      "summary": "島津製作所テニスチーム「SHIMADZU Breakers」の阿部宏美選手は、先に開かれた「三菱電機ビルソリューションズ全日本テニス選手権101st」（有明テ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本光電】CDP2026の「水セキュリティ」分野、最高評価「Aリスト」に初選定",
+      "link": "https://www.yakuji.co.jp/entry143461.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:33:04Z",
+      "published_label": "2026/12/24 07:33",
+      "summary": "日本光電はこのほど、英国に本部を置く環境情報開示を推進する国際的な非営利団体であるCDPから、水資源に関する取り組みと情報開示が評価され、「水セキュリティ」分…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【アルケア】オストメイトの「自分らしいあした」共に考える‐日常に彩り添えるストーマ装具展示",
+      "link": "https://www.yakuji.co.jp/entry143460.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:32:29Z",
+      "published_label": "2026/12/24 07:32",
+      "summary": "国産唯一のストーマ装具メーカーであるアルケアはこのほど、日本福祉医療ファッション協会（JWMF）が主催した「STOMA Neo-ART Project」におい…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【日本電子】仏に「JHEテクニカルセンター」を開設‐欧州でのサービス体制強化に向けて",
+      "link": "https://www.yakuji.co.jp/entry143458.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:31:15Z",
+      "published_label": "2026/12/24 07:31",
+      "summary": "日本電子はこのほど、同社子会社のであるフランスのJEOL HOLDING EUROPE SASに「JHEテクニカルセンター」を開設し、12月17日に開所式をっ…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "【新潟大／十日町市／新潟県／日立】「とおかまち健康の処方箋」を検証‐健康指標の改善を確認",
+      "link": "https://www.yakuji.co.jp/entry143456.html",
+      "source": "薬事日報",
+      "published": "2026-12-23T22:30:24Z",
+      "published_label": "2026/12/24 07:30",
+      "summary": "新潟大学、新潟県十日町市、新潟県、日立製作所（日立）の4者は12月22日、十日町市の特定保健指導に社会的処方の取組「とおかまち健康の処方箋」を導入し、動機付け…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ",
       "link": "https://www.yakuji.co.jp/entry143416.html",
@@ -133,6 +263,47 @@
         "承認・新薬"
       ],
       "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "対物業務が軽んじられる昨今 薬を“ 触る” ことの大切さ",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/inout/202612/595438.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-23T15:00:00Z",
+      "published_label": "2026/12/24 00:00",
+      "summary": "対物から対人へ。薬局業界全体で、このようなスローガンが掲げられて久しい。2019年4月に厚生労働省が出した「調剤業務のあり方について」、いわゆる「0402通知」を境に、医薬品のピッキングを薬剤師以外も行えるようになり、動きは大きく加速した。2027年5月に改正医薬品医療機器等法（薬機法）が施行され、薬剤の一包化を中心とした作業を、他薬局へ外部委託できるようになる。将来的には、外部委託先から患者宅への直送も視野に入っていると聞く。調剤薬…",
+      "tags": [
+        "法令・行政"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "キッセイ薬品工業、タブネオスを自主回収",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/kyokyu/202612/595697.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-23T15:00:00Z",
+      "published_label": "2026/12/24 00:00",
+      "summary": "キッセイ薬品工業は2026年12月23日、タブネオスカプセル10mg（一般名アバコパン）について、使用期限内の全ロットを対象として、クラスIIの自主回収を開始したと発表しました。キッセイ薬品工業：「タブネオスカプセル 10mg」製造販売承認取消しに伴う自主回収（クラスII）のお知らせ",
+      "tags": [
+        "回収",
+        "供給・出荷",
+        "承認・新薬"
+      ],
+      "importance": 5,
+      "keywords": []
+    },
+    {
+      "title": "メトホルミン含有製剤に重要な基本的注意追加",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/sako/202612/595686.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-23T15:00:00Z",
+      "published_label": "2026/12/24 00:00",
+      "summary": "メトホルミン塩酸塩含有製剤の重要な基本的注意に「本剤投与中に脳卒中様症状を含む神経症状や乳酸アシドーシス等のミトコンドリア病の徴候や症状があらわれた場合には、本剤の投与を中止し、適切な処置を行うこと。」が追加されました。また、特定の背景を有する患者に関する注意に「ミトコンドリア病の患者」が追加されました。 該当一般名（先発品名）は次の通りです。・メトホルミン塩酸塩（メトグルコ錠、グリコラン錠）・ピオグリタゾン塩酸塩・メトホルミン塩酸塩…",
+      "tags": [
+        "安全性情報"
+      ],
+      "importance": 4,
       "keywords": []
     },
     {
@@ -360,46 +531,6 @@
       "keywords": []
     },
     {
-      "title": "医薬品アクセスに対応を‐日薬 岩月会長、27年度中間年改定で所感",
-      "link": "https://www.yakuji.co.jp/entry143412.html",
-      "source": "薬事日報",
-      "published": "2026-12-22T21:30:38Z",
-      "published_label": "2026/12/23 06:30",
-      "summary": "日本薬剤師会の岩月進会長は18日の定例会見で、2027年度中間年薬価改定に関する3大臣折衝の合意内容について「大変重く受け止めている」と述べた。26年度薬価調…",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】サンリオコラボ商品を発売‐「ヴィックス」シリーズから 大正製薬",
-      "link": "https://www.yakuji.co.jp/entry143385.html",
-      "source": "薬事日報",
-      "published": "2026-12-22T21:02:06Z",
-      "published_label": "2026/12/23 06:02",
-      "summary": "大正製薬は、指定医薬部外品ドロップ「ヴイックスメディケイテッドドロップ」において、大人から子供まで幅広い世代に親しまれているサンリオのキャラクターとコラボレー…",
-      "tags": [
-        "業界動向",
-        "承認・新薬"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "子供たちの相談窓口、カードで啓発",
-      "link": "https://www.yakuji.co.jp/entry143381.html",
-      "source": "薬事日報",
-      "published": "2026-12-22T21:01:56Z",
-      "published_label": "2026/12/23 06:01",
-      "summary": "◆先日、大阪府学校薬剤師会が作成した市販薬の過量服用（OD）に悩む子供たちを相談窓口につなぐ支援カードについて話を聞いた。カードは保健室などに置き、子供たちが持…",
-      "tags": [
-        "一般用医薬品"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "小野薬品 がん悪液質治療薬・エドルミズの適正使用を注意喚起 禁忌患者への投与など確認",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81441",
       "source": "ミクスOnline",
@@ -453,19 +584,6 @@
       "keywords": []
     },
     {
-      "title": "バリデーションとは？医薬品製造での意味や種類・適格性評価・文書化の手順まで解説",
-      "link": "https://www.yakuji.co.jp/entry143382.html",
-      "source": "薬事日報",
-      "published": "2026-12-22T08:15:03Z",
-      "published_label": "2026/12/22 17:15",
-      "summary": "バリデーションとは、医薬品の製造所の構造設備や手順、工程などが期待される結果を与えることを検証し、文書とすることです。求められる品質の製品が恒常的に得られること…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "医療用医薬品の流通改善に関する懇談会（第43回）資料",
       "link": "https://www.mhlw.go.jp/stf/newpage_78260.html",
       "source": "厚生労働省 新着情報",
@@ -503,33 +621,6 @@
         "法令・行政"
       ],
       "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "【厚労省調査】ポリファーマシー認知6％‐用語の難しさ浸透の壁に",
-      "link": "https://www.yakuji.co.jp/entry143323.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T23:31:50Z",
-      "published_label": "2026/12/22 08:31",
-      "summary": "「ポリファーマシー」という言葉を聞いたことがある人の割合はわずか6.2％にとどまることが、厚生労働省が実施した患者向けアンケート調査の中間報告で明らかになった…",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【厚労省】来局前に診療情報閲覧へ‐電子処方箋の機能追加案",
-      "link": "https://www.yakuji.co.jp/entry143315.html",
-      "source": "薬事日報",
-      "published": "2026-12-21T23:30:05Z",
-      "published_label": "2026/12/22 08:30",
-      "summary": "厚生労働省は16日、健康・医療・介護情報利活用検討会の電子処方箋等検討ワーキンググループに、電子処方箋管理サービスの機能追加・改善に向けた対応案を示した。既存…",
-      "tags": [
-        "薬局経営",
-        "法令・行政"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
@@ -634,19 +725,6 @@
       "summary": "2026年第49週（11月30日～12月6日）の全国の定点当たりの報告数は22.63となり、インフルエンザの流行が続いています。そのような中、今年も日本小児科学会から「2026／27シーズンのインフルエンザ治療・予防指針」が発表されました。昨年とどう変わったのか？薬剤師としては気になるところです。結論から言うと、今回の指針改訂は、",
       "tags": [
         "感染症・ワクチン",
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "GLP-1薬orforglipronは閉塞性睡眠時無呼吸を改善",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/jama/202612/595639.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-21T15:00:00Z",
-      "published_label": "2026/12/22 00:00",
-      "summary": "米国California大学San Diego校のAtul Malhotra氏らは、BMIが27以上で中等症から重症の閉塞性睡眠時無呼吸（OSA）患者を対象に、経口GLP-1受容体作動薬であるorforglipronを52週間投与する第3相臨床試験を行ったところ、プラセボ群より無呼吸低呼吸指数（AHI）の改善が大きかったと報告した。結果は2026年11月9日のJAMA誌電子版に掲載された。OSA治療の第1選択は気道陽圧（PAP）療法だ…",
-      "tags": [
         "学術・エビデンス"
       ],
       "importance": 2,
