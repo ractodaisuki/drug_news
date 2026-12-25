@@ -1,13 +1,169 @@
 {
-  "updated_at": "2026-12-25T01:03:00.928042Z",
-  "updated_label": "2026/12/25 10:03",
-  "count": 169,
+  "updated_at": "2026-12-25T09:51:35.496245Z",
+  "updated_label": "2026/12/25 18:51",
+  "count": 172,
   "items": [
+    {
+      "title": "【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説",
+      "link": "https://www.yakuji.co.jp/entry143583.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T06:25:12Z",
+      "published_label": "2026/12/25 15:25",
+      "summary": "遺伝子治療とは、遺伝子を体内に届けたり書き換えたりして、病気の治療を目指す方法です。国内では2025年から2026年にかけて、新しい遺伝子治療薬の承認や発売が相…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "2026年薬業界10大ニュース‐混迷続く中、明るい話題も",
+      "link": "https://www.yakuji.co.jp/entry143524.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T06:00:03Z",
+      "published_label": "2026/12/25 15:00",
+      "summary": "2026年も薬業界は様々な問題に揺れ動いた1年となった。門前薬局の調剤基本料を引き下げる調剤報酬改定や6年制薬学部の募集停止、血管炎治療薬「タブネオス」の承認…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "2026年その他の主なニュース",
+      "link": "https://www.yakuji.co.jp/entry143523.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T05:00:05Z",
+      "published_label": "2026/12/25 14:00",
+      "summary": "2026年は中東でイラン戦争が勃発し、薬業界も大きな影響を受ける1年となった。国内では衆議院議員選挙が行われ、与党が大勝。OTC類似薬の一部保険外療養を創設す…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "2025年度「家庭用品に係る健康被害の年次とりまとめ報告」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78350.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-25T05:00:00Z",
+      "published_label": "2026/12/25 14:00",
+      "summary": "",
+      "tags": [
+        "安全性情報"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-25T05:00:00Z",
+      "published_label": "2026/12/25 14:00",
+      "summary": "",
+      "tags": [
+        "回収"
+      ],
+      "importance": 5,
+      "keywords": []
+    },
+    {
+      "title": "最近の調剤医療費（電算処理分）の動向 令和8年度8月号",
+      "link": "https://www.mhlw.go.jp/topics/medias/c-med/2026/08/",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-25T05:00:00Z",
+      "published_label": "2026/12/25 14:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-25T04:55:00Z",
+      "published_label": "2026/12/25 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-25T04:55:00Z",
+      "published_label": "2026/12/25 13:55",
+      "summary": "",
+      "tags": [
+        "感染症・ワクチン"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "薬卸連・2026年卸業界10大ニュース・川柳‐1位は骨太に「流通強靭化」",
+      "link": "https://www.yakuji.co.jp/entry143521.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T04:00:05Z",
+      "published_label": "2026/12/25 13:00",
+      "summary": "日本医薬品卸売業連合会は、2026年業界10大ニュースと業界川柳ベストテンを発表した。ニュースの1位は骨太の方針への「流通体制の強靱化」の明記だった。 10大…",
+      "tags": [
+        "業界動向"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "来年1月26日にセミナー「薬局は忙しい！それでも対人業務に取り組める秘訣とは？」開催 ファーマシフト",
+      "link": "https://www.yakuji.co.jp/entry143437.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T02:00:32Z",
+      "published_label": "2026/12/25 11:00",
+      "summary": "日々の薬局業務の中で、電話対応や患者さんへの案内、服薬フォローなどに時間がかかり、業務負担を感じていませんか？ 本セミナーでは、日々の薬局業務に工夫を取り入れ、…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "日本薬剤師研修センター 研修会 2027/01",
+      "link": "https://www.yakuji.co.jp/entry143140.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T01:30:59Z",
+      "published_label": "2026/12/25 10:30",
+      "summary": "巻頭言 2027年 年頭に寄せて 一頭の羊から始まった医療の新時代 理事長 矢守隆夫 新年あけましておめでとうございます。 2027年は未（ひつじ）年です。羊と…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
+    {
+      "title": "慶應義塾大学薬学部 生涯学習講座 2027/01",
+      "link": "https://www.yakuji.co.jp/entry143434.html",
+      "source": "薬事日報",
+      "published": "2026-12-25T01:30:48Z",
+      "published_label": "2026/12/25 10:30",
+      "summary": "慶應義塾大学薬学部 市民公開講座 1月 市民公開講座(オンデマンド配信) 配信期間 2027年1月17日(日)13:30-1月24日(日)23:59(講演時間 …",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "国の財政を映した、あの話題～2026年医療界ニュース／村上和巳氏選",
       "link": "https://www.carenet.com/hihyofri/342.html?utm_source=rss&utm_medium=rss",
       "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-25T01:00:00Z",
+      "published": "2026-12-25T01:00:10Z",
       "published_label": "2026/12/25 10:00",
       "summary": "OTC類似薬の保険給付見直し、膵がん治療の進展、米国の薬価政策…。医療界の動向を長年追い続けてきた村上和巳氏が、独自の視点で2026年の重大ニュース5件を振り返ります。",
       "tags": [
@@ -20,8 +176,8 @@
       "title": "子宮頸がん罹患率の推移と国際格差拡大――日本に高所得国モデルは当てはまるか？（解説：前田裕斗氏）",
       "link": "https://www.carenet.com/news/clear/journal/64196?utm_source=rss&utm_medium=rss",
       "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-25T01:00:00Z",
-      "published_label": "2026/12/25 10:00",
+      "published": "2026-12-25T00:59:50Z",
+      "published_label": "2026/12/25 09:59",
       "summary": "本研究は、人口動態、性行動とヒトパピローマウイルス（HPV）の伝播、自然史、ワクチン、検診と治療の5つのパラメーターから作成した数理モデルを用い、67の低・低中所得国（LMIC）と42の高所得国（HIC）について子…",
       "tags": [
         "感染症・ワクチン",
@@ -44,7 +200,7 @@
       "keywords": []
     },
     {
-      "title": "【中外製薬】過去最多 年間17件を申請‐情報提供活動の革新進める",
+      "title": "【中外製薬】過去最多、年間17件を申請‐情報提供活動の革新進める",
       "link": "https://www.yakuji.co.jp/entry143522.html",
       "source": "薬事日報",
       "published": "2026-12-24T23:32:45Z",
@@ -124,7 +280,7 @@
       "keywords": []
     },
     {
-      "title": "【新製品】高機能エアマットレス「AXSIO」介護保険レンタル品として販売開始 モルテン",
+      "title": "【新製品】高機能エアマットレス「AXSIO」、介護保険レンタル品として販売開始 モルテン",
       "link": "https://www.yakuji.co.jp/entry143539.html",
       "source": "薬事日報",
       "published": "2026-12-24T22:33:11Z",
@@ -249,19 +405,6 @@
       "published": "2026-12-24T21:02:03Z",
       "published_label": "2026/12/25 06:02",
       "summary": "今年の漢字は「嵐」であった。まさに、嵐のような激しい変化に揺さぶられ続けた2026年が終わろうとしている。今年は年初にイラン戦争が勃発し、中東情勢の緊迫化でナ…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "AIと歩んだ1年",
-      "link": "https://www.yakuji.co.jp/entry143509.html",
-      "source": "薬事日報",
-      "published": "2026-12-24T21:01:13Z",
-      "published_label": "2026/12/25 06:01",
-      "summary": "◆AIと人間の関係が問われ続けた1年だった。サイバー攻撃や人類滅亡予測など、AIに絡む物騒な話もあった。だが、個人的には随分と助けられた ◆特にありがたかったの…",
       "tags": [
         "その他"
       ],
@@ -405,6 +548,33 @@
       "keywords": []
     },
     {
+      "title": "非医師の理事長、個別承認不要に懸念の声",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595722.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-24T15:00:00Z",
+      "published_label": "2026/12/25 00:00",
+      "summary": "厚生労働省の社会保障審議会医療部会は2026年12月24日、医師や歯科医師でない人を理事長とする際、都道府県が定めた要件に当てはまれば、医療審議会の個別の承認を不要にできるようにすることを承認した。同じ人が複数の医療法人の理事長を兼ねることについて、都道府県が判断する際の参考事例を示すことも含まれる。厚労省は通知を改正し、2026年度内の実施を目指す。委員からは、理事長の要件は現行のままとするよう求める意見や、ファンドによる病院の買収…",
+      "tags": [
+        "法令・行政",
+        "業界動向"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "キアゲンのデジタルPCR法で血中循環セルフリーDNA中のESR1遺伝子変異を検出する体外診断薬が承認、カミゼストラントのコンパニオン診断薬",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/search/cancer/news/202612/595718.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-24T15:00:00Z",
+      "published_label": "2026/12/25 00:00",
+      "summary": "キアゲンは、デジタルPCR（dPCR）法を用いて、血中循環セルフリーDNA（ccfDNA）中のESR1遺伝子変異を検出する体外診断用医薬品「QIAcuityDx ESR1 dPCR変異検出キット『キアゲン』」の製造販売承認を12月4日に取得したことをこのほど明らかにした。ホルモン受容体陽性かつHER2陰性の手術不能又は再発乳癌患者におけるカミゼストラントの適応判定を補助するコンパニオン診断薬で、NGSを用いた遺伝子パネル検査に比べ、よ…",
+      "tags": [
+        "承認・新薬"
+      ],
+      "importance": 3,
+      "keywords": []
+    },
+    {
       "title": "薬局の価格交渉代行、個店では利用率3割超",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/trend/202612/595700.html",
       "source": "日経メディカル Online",
@@ -472,71 +642,6 @@
         "法令・行政"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "専門薬剤師とは？種類一覧や認定薬剤師との違い、制度の仕組み・なり方を解説",
-      "link": "https://www.yakuji.co.jp/entry143503.html",
-      "source": "薬事日報",
-      "published": "2026-12-24T04:45:48Z",
-      "published_label": "2026/12/24 13:45",
-      "summary": "薬剤師としての専門性を高めたいと考え、専門薬剤師の取得を検討している方もいるでしょう。しかし、専門薬剤師の制度は学会や団体ごとに設けられており、資格の種類も多岐…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転",
-      "link": "https://www.yakuji.co.jp/entry143408.html",
-      "source": "薬事日報",
-      "published": "2026-12-23T23:31:44Z",
-      "published_label": "2026/12/24 08:31",
-      "summary": "総務省統計局は、2026年科学技術研究調査結果を公表した。25年度の科学技術研究費の総額は前年度比5.0％増の24兆9788億円と5年連続で増加し、過去最高を…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える",
-      "link": "https://www.yakuji.co.jp/entry143414.html",
-      "source": "薬事日報",
-      "published": "2026-12-23T23:30:36Z",
-      "published_label": "2026/12/24 08:30",
-      "summary": "医療用医薬品の使用成績調査について、市民の認知度が約1割にとどまる一方、7割以上が調査の必要性を認めていることが、日本臨床試験学会が実施したアンケート調査で明…",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【新製品】女性のための飲み会サプリ「ノムクミン」新発売 ベルタ",
-      "link": "https://www.yakuji.co.jp/entry143468.html",
-      "source": "薬事日報",
-      "published": "2026-12-23T22:38:28Z",
-      "published_label": "2026/12/24 07:38",
-      "summary": "女性のライフステージに寄り添い、美と健康を通じて毎日の暮らしを支えるベルタ（本社：東京都港区）は12月18日より、女性のための飲み会サプリ「ノムクミン」を、自…",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？",
-      "link": "https://www.yakuji.co.jp/entry143466.html",
-      "source": "薬事日報",
-      "published": "2026-12-23T22:36:14Z",
-      "published_label": "2026/12/24 07:36",
-      "summary": "シスメックスはこのほど、血液検査の価値や可能性、医療の未来に向けた同社の取り組みを紹介する特設サイト「Sysmex MIRAI Lab.」（https://w…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -700,20 +805,6 @@
       "keywords": []
     },
     {
-      "title": "2027年度薬価改定で薬剤費1550億円を削減へ",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595696.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-23T15:00:00Z",
-      "published_label": "2026/12/24 00:00",
-      "summary": "2026年12月23日、上野賢一郎厚生労働相と片山さつき財務相との間で大臣折衝が行われた。厚生労働省は同日公表した大臣折衝事項で、2027年度薬価改定により薬剤費を1550億円、うち国費で394億円を削減するとした。",
-      "tags": [
-        "薬価・制度",
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
       "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
       "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
       "source": "厚生労働省 新着情報",
@@ -763,19 +854,6 @@
         "その他"
       ],
       "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "厚生科学審議会（匿名感染症関連情報の第三者提供に関する小委員会）",
-      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_38060.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-23T01:00:00Z",
-      "published_label": "2026/12/23 10:00",
-      "summary": "",
-      "tags": [
-        "感染症・ワクチン"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -845,32 +923,6 @@
       "keywords": []
     },
     {
-      "title": "【漫画】薬代が9000円安くなった！？医療費助成の地域差",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/di/column/ganbare/202612/595612.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-22T15:00:00Z",
-      "published_label": "2026/12/23 00:00",
-      "summary": "医療費を助成する制度には、国の法令に基づく公費負担医療制度と、自治体が独自に実施する地方単独医療費助成制度があります。 公費負担医療制度には自立支援医療制度や特定医療費（指定難病）助成制度などがあります。地方単独医療費助成制度には子どもやひとり親家庭、重度障害者などを対象とした福祉医療費助成制度などがあり、対象者や自己負担額などは自治体によって異なります。 福祉医療の地域差の例として、子育てしやすいまちづくりに力を入れている兵庫県明石…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "医療用医薬品の流通改善に関する懇談会（第43回）資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78260.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-22T04:34:00Z",
-      "published_label": "2026/12/22 13:34",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
       "title": "厚労省 血管炎治療薬・タブネオスの承認27年３月末で取消し キッセイ薬品に業務改善命令を発出",
       "link": "https://www.mixonline.jp/tabid55.html?artid=81439",
       "source": "ミクスOnline",
@@ -882,19 +934,6 @@
         "法令・行政"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "医薬品医療機器等法に基づく行政処分について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-22T01:40:00Z",
-      "published_label": "2026/12/22 10:40",
-      "summary": "",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
