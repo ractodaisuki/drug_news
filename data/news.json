@@ -1,8 +1,47 @@
 {
-  "updated_at": "2026-12-27T23:10:30.197555Z",
-  "updated_label": "2026/12/28 08:10",
-  "count": 175,
+  "updated_at": "2026-12-28T10:49:04.274896Z",
+  "updated_label": "2026/12/28 19:49",
+  "count": 147,
   "items": [
+    {
+      "title": "薬剤師免許の申請手続き等について",
+      "link": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
+      "source": "厚生労働省 新着情報",
+      "published": "2026-12-28T02:00:00Z",
+      "published_label": "2026/12/28 11:00",
+      "summary": "",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1,
+      "keywords": []
+    },
+    {
+      "title": "医療全体の動きを5分で読む～2026年医療界ニュース／井上雅博氏選",
+      "link": "https://www.carenet.com/hihyomon/326.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-28T01:00:10Z",
+      "published_label": "2026/12/28 10:00",
+      "summary": "診療報酬改定、病院の再編と地域医療への影響、終末期の対応など医師が知っておきたい医療全体の大きな動きについて、毎週解説する「まとめる月曜日」。2026年の大きなトピックスを井上雅博氏がコンパクトに解説します。",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "ワルファリン管理に疲れた78歳、替えるべき3つの薬は？",
+      "link": "https://www.carenet.com/series/geriatrics/cg005701_010.html?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-28T01:00:09Z",
+      "published_label": "2026/12/28 10:00",
+      "summary": "ワルファリンを8年間服用している独居の78歳女性。PT-INRが安定せず、頻回の採血や食事制限に疲弊している。治療負担を軽減し、安全性を高めるために替えるべき3つの薬とは？ うち1つは処方箋外にある。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "テラムロ配合錠「DSEP」がAGではなくなる？オーソライズド・ジェネリックの許諾期間とは",
       "link": "https://yakuzaic.com/archives/150609",
@@ -14,86 +53,6 @@
         "薬価・制度"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "中医協 ベイフォータスの薬価、４万8510円に大幅下げ 定期接種追加で価格乖離による混乱避ける「例外...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81495",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:53:00Z",
-      "published_label": "2026/12/28 04:53",
-      "summary": "中医協総会は12月25日、ベイフォータス筋注の薬価を「例外的な対応」として、４万8510円（消費税相当額込み）に見直すことを了承した。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "製薬８社が「製薬ISAC」設立へ サイバー脅威の兆候やインシデント対応を共有 業界全体で対応力向上",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81493",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:52:00Z",
-      "published_label": "2026/12/28 04:52",
-      "summary": "中外製薬は12月25日、製薬企業8社を発起人企業として、サイバーセキュリティに関する情報を共有・分析する「一般社団法人 製薬ISAC」を2027年2月に設立すると発表した。",
-      "tags": [
-        "業界動向",
-        "医療安全"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "卸連・業界十大ニュース １位は骨太の方針の「流通体制強靭化」 川柳は「骨太で卸の利益 骨細り」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81494",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:51:00Z",
-      "published_label": "2026/12/28 04:51",
-      "summary": "日本医薬品卸売業連合会（卸連）は12月17日、年末恒例の「業界十大ニュース」と「業界川柳ベストテン」を発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "経産省 世界に選ばれる創薬・製造拠点へ27年度予算案で拠点整備に複数年で1000億円 薬価改革と車の...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81496",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:50:00Z",
-      "published_label": "2026/12/28 04:50",
-      "summary": "経産省は2027年度予算案で、「革新的医薬品の国内開発の強化・上市環境の整備事業」は複数年度で総額1000億円を計上する。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "上野厚労相・27年度予算案 創薬環境の整備等で1262億円計上 「企業目線に立った創薬支援策を進める...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81492",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:50:00Z",
-      "published_label": "2026/12/28 04:50",
-      "summary": "上野賢一郎厚労相は12月25日の閣議後会見で、この日閣議決定した2027年度予算案について、「投資枠を最大限活用して、創薬スタートアップ支援・人材育成、治験倍増、AI創薬・薬事審査などへの重点支援を通じた革新的医薬品の創薬環境の整備などに1262億円を計上した」と報告した。その上で日本成長戦略の重点分野に位置づけられた創薬について、「企業目線に立った創薬支援策を一体的に進めるとともに、薬価改定におけるイノベーションの更なる評価など、M…",
-      "tags": [
-        "薬価・制度",
-        "学術・エビデンス"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "製薬協 27年度政府予算案と成長戦略実行計画で声明 民間投資促す環境整備を 政府との建設的な対話継続",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81491",
-      "source": "ミクスOnline",
-      "published": "2026-12-27T19:50:00Z",
-      "published_label": "2026/12/28 04:50",
-      "summary": "日本製薬工業協会（製薬協）は12月25日、同日閣議決定した2027度政府予算案および日本成長戦略実行計画についてコメントを発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -195,19 +154,6 @@
       "published": "2026-12-25T15:00:00Z",
       "published_label": "2026/12/26 00:00",
       "summary": "日経メディカル Onlineの医師会員を対象に、ARB・Ca拮抗薬配合剤のうち最も処方頻度の高いものを聞いたところ、31.5％の医師がアジルサルタン・アムロジピンベシル酸塩配合剤（商品名ザクラス他）と回答した。 第2位のテルミサルタン・アムロジピンベシル酸塩配合剤（ミカムロ他）は24.0％、第3位のイルベサルタン・アムロジピンベシル酸塩配合剤（アイミクス他）は18.7％の医師が最も処方頻度の高い薬剤として選んだ。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説",
-      "link": "https://www.yakuji.co.jp/entry143583.html",
-      "source": "薬事日報",
-      "published": "2026-12-25T06:25:12Z",
-      "published_label": "2026/12/25 15:25",
-      "summary": "遺伝子治療とは、遺伝子を体内に届けたり書き換えたりして、病気の治療を目指す方法です。国内では2025年から2026年にかけて、新しい遺伝子治療薬の承認や発売が相…",
       "tags": [
         "その他"
       ],
@@ -583,111 +529,16 @@
       "keywords": []
     },
     {
-      "title": "成長戦略実行計画 ５年間の官民投資ファーストインクラス5.7兆円、バイオ3.2兆円 民間投資に必要な...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81479",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:53:00Z",
-      "published_label": "2026/12/25 04:53",
-      "summary": "政府は12月24日、「日本成長戦略実行計画」を取りまとめた。",
+      "title": "AIと歩んだ1年",
+      "link": "https://www.yakuji.co.jp/entry143509.html",
+      "source": "薬事日報",
+      "published": "2026-12-24T21:01:13Z",
+      "published_label": "2026/12/25 06:01",
+      "summary": "◆AIと人間の関係が問われ続けた1年だった。サイバー攻撃や人類滅亡予測など、AIに絡む物騒な話もあった。だが、個人的には随分と助けられた ◆特にありがたかったの…",
       "tags": [
         "その他"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "日薬連・安川会長 「市場実勢価に基づく薬価引下げの仕組み抜本的見直しを」28年薬価制度改革に期待",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81478",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:52:00Z",
-      "published_label": "2026/12/25 04:52",
-      "summary": "日本製薬団体連合会（日薬連）の安川健司会長は12月24日、「2027年度薬価改定に関する所感」を公表した。",
-      "tags": [
-        "薬価・制度",
-        "業界動向"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "製薬協、PhRMA、EFPIA Japanが「27年度薬価改定の骨子」で声明 米MFN価格政策への対...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81476",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:52:00Z",
-      "published_label": "2026/12/25 04:52",
-      "summary": "日本製薬工業協会（製薬協）、米国研究製薬工業協会 (PhRMA)、欧州製薬団体連合会（EFPIA Japan）は12月24日、中医協総会で了承された「2027年度薬価改定の骨子」について声明を発表した。",
-      "tags": [
-        "薬価・制度",
-        "業界動向",
-        "学術・エビデンス"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "厚労省 新薬等14製品を承認 初の肥満症に対する経口GLP-1受容体作動薬・フォンデイオなど",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81474",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:51:00Z",
-      "published_label": "2026/12/25 04:51",
-      "summary": "厚生労働省は12月24日、新医薬品など14製品を承認した。",
-      "tags": [
-        "承認・新薬",
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "厚科審制度部会 医薬品の遠隔販売の運用ルールで論点提示 年明け本格議論、27年3月中に運用通知発出へ",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81477",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:50:00Z",
-      "published_label": "2026/12/25 04:50",
-      "summary": "厚労省医薬局は12月23日開催の厚生科学審議会医薬品医療機器制度部会に、27年５月20日施行の「デジタル技術を活用した医薬品の遠隔販売」の運用に係る基本通知の論点を示した。基本通知は同制度施行に先立ち、27年３月発出を予定するもの。論点は、主に、①登録受渡店舗における「表示・広告」、②コンビニなど登録受渡店舗への「監査」、③医薬品の「配送」－の３点に関するもの。制度部会は年明けから本格的に議論を始め、遅くとも３月までにとりまとめる。厚…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "自維・社会保障協議体 高齢者窓口負担見直しの対象範囲は結論先送り 27年3月末までに結論 法案提出...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81475",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:50:00Z",
-      "published_label": "2026/12/25 04:50",
-      "summary": "自民党と日本維新の会の与党社会保障協議体は12月24日、高齢者の医療費窓口負担割合の対象範囲の拡大について、結論を年明けに先送りすることで合意した。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "JCRファーマ 経口HDAC阻害薬・givinostat デュシェンヌ型筋ジストロフィーを対象に承認...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81459",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:49:00Z",
-      "published_label": "2026/12/25 04:49",
-      "summary": "JCRファーマは12月23日、経口投与のヒストン脱アセチル化酵素（HDAC）阻害薬・givinostatについて、デュシェンヌ型筋ジストロフィー（DMD）を対象に承認申請したと発表した。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "サノフィ 免疫性血小板減少症治療薬・ウェイリズ 10歳以上の小児の適応追加を申請",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81425",
-      "source": "ミクスOnline",
-      "published": "2026-12-24T19:49:00Z",
-      "published_label": "2026/12/25 04:49",
-      "summary": "サノフィは12月17日、成人の免疫性血小板減少症（ITP）治療薬・ウェイリズ錠（一般名：リルザブルチニブ）について、10歳以上の小児の持続性及び慢性のITPへの適応追加を一変申請したと発表した。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
       "keywords": []
     },
     {
@@ -788,97 +639,6 @@
       "keywords": []
     },
     {
-      "title": "2027年度薬価改定骨子案 MFN対応で先駆・迅速導入加算を最大10％引上げ 承認から「正当な理由な...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81465",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T21:01:00Z",
-      "published_label": "2026/12/24 06:01",
-      "summary": "中医協総会は12月23日、2027年度薬価改定の骨子案を了承した。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "上野厚労相・片山財務相が大臣折衝 診療報酬の加減算なしも電子的診療情報体制加算を１点上乗せ",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81466",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T21:00:00Z",
-      "published_label": "2026/12/24 06:00",
-      "summary": "上野賢一郎厚労相と片山さつき財務相は12月23日、大臣折衝を行い、2027年度の診療報酬の加減算は実施しないことで合意した。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【中医協・費用対効果、薬価専門部会、総会 12月23日 議事要旨 大臣折衝関連事項などについて】",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81462",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T20:00:00Z",
-      "published_label": "2026/12/24 05:00",
-      "summary": "中医協・費用対効果評価専門部会、薬価専門部会、総会が相次いで開かれた。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "GLP-1受容体作動薬含有製剤等 「重大な副作用」に重度の食欲減退など追記 ケトアシドーシスも注意喚...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81460",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T19:52:00Z",
-      "published_label": "2026/12/24 04:52",
-      "summary": "GLP-1受容体作動薬含有製剤、及びマンジャロなどのGIP/GLP-1受容体作動薬（以下、GLP-1受容体作動薬含有製剤等）について、「重大な副作用」に「重度の食欲減退、下痢、嘔吐」を追記するほか、説明文中にケトアシドーシスなどに至るおそれがある旨の注意喚起も追記する添付文書改訂が行われた。",
-      "tags": [
-        "安全性情報"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "JCRファーマ ムコ多糖症I型対象のJR-171 伊Italfarmaco社と日本除く全世界の開発...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81464",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T19:50:00Z",
-      "published_label": "2026/12/24 04:50",
-      "summary": "JCRファーマは12月23日、伊Italfarmaco社とムコ多糖症I型（MPSI）を対象とするJR-171（開発コード、一般名：レプナフスプ アルファ）の日本を除く全世界における開発と商業化に関する独占的ライセンス契約を締結したと発表。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "日本新薬 フィンテプラでCDKL5欠損症の適応追加とドラベ症候群の１歳以上の用法追加を一変申請",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81463",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T19:50:00Z",
-      "published_label": "2026/12/24 04:50",
-      "summary": "日本新薬は12月23日、フィンテプラ内用液（一般名：フェンフルラミン塩酸塩）について、CDKL5欠損症に伴うてんかん発作の適応追加と、ドラベ症候群の１歳以上２歳未満の患者に対する用法・用量追加を一変申請したと発表した。",
-      "tags": [
-        "承認・新薬"
-      ],
-      "importance": 3,
-      "keywords": []
-    },
-    {
-      "title": "サワイGHD 沢井製薬によるトラストファーマの吸収合併契約締結 27年4月より全国８工場体制へ",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81461",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T19:50:00Z",
-      "published_label": "2026/12/24 04:50",
-      "summary": "サワイグループホールディングスは12月23日、沢井製薬を存続会社として、沢井製薬とトラストファーマテックの吸収合併契約を締結したと発表した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
       "title": "PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/search/cancer/news/202612/595702.html",
       "source": "日経メディカル Online",
@@ -945,138 +705,6 @@
         "感染症・ワクチン"
       ],
       "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "上野厚労相と片山財務相が大臣折衝 28年度薬価改革で市場実勢価改定見直し視野に検討 薬剤費1550億...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81457",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T05:50:00Z",
-      "published_label": "2026/12/23 14:50",
-      "summary": "上野賢一郎厚労相と片山さつき財務相は12月23日、大臣折衝を行い、2028年度薬価制度改革で、市場実勢価格改定の見直しを視野に入れて検討することに合意した。",
-      "tags": [
-        "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "【資料】大臣折衝事項",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81455",
-      "source": "ミクスOnline",
-      "published": "2026-12-23T05:49:00Z",
-      "published_label": "2026/12/23 14:49",
-      "summary": "片山財務相と上野厚労相は12月23日、27年度厚労省予算案について大臣折衝を行った。",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "薬事工業生産動態統計令和７年年報について",
-      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
-      "source": "厚生労働省 新着情報",
-      "published": "2026-12-23T05:00:00Z",
-      "published_label": "2026/12/23 14:00",
-      "summary": "",
-      "tags": [
-        "その他"
-      ],
-      "importance": 1,
-      "keywords": []
-    },
-    {
-      "title": "一社流通 製薬協調査で37社、約150品目に 卸の仲間売り豊見構成員「一社流通で逆ザヤ、許されない」",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81444",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T21:41:00Z",
-      "published_label": "2026/12/23 06:41",
-      "summary": "日本製薬工業協会（製薬協）は12月22日の医療用医薬品の流通改善に関する懇談会に、一社流通の実態調査の結果を報告した。",
-      "tags": [
-        "業界動向"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "厚労省 価格代行業者の取引実態把握へ 単品単価向上も卸連が取引内容把握できず「不透明」 流改懇",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81443",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T21:40:00Z",
-      "published_label": "2026/12/23 06:40",
-      "summary": "厚生労働省医政局医薬産業振興企画課は12月22日に開かれた「医療用医薬品の流通改善に関する懇談会」で、価格代行業者を介した取引実態の把握に向けた調査を行う方針を示した。",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "小野薬品 がん悪液質治療薬・エドルミズの適正使用を注意喚起 禁忌患者への投与など確認",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81441",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T19:51:00Z",
-      "published_label": "2026/12/23 04:51",
-      "summary": "小野薬品は、がん悪液質治療薬・エドルミズ錠（一般名：アナモレリン塩酸塩）について、これまでに報告された刺激伝導系抑制に係る重篤な副作用症例の中に、禁忌に該当する患者への投与症例などが含まれていたことから適正使用の注意喚起を行っている。",
-      "tags": [
-        "安全性情報"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "サノフィとVHO-net PPIパネル活用で患者協働プロジェクト実施 患者視点の治験説明文書で意見...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81442",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T19:50:00Z",
-      "published_label": "2026/12/23 04:50",
-      "summary": "サノフィと一般社団法人ヘルスケア関連団体ネットワーキングの会（VHO-net）は12月22日、患者・市民参画（PPI）の推進に向け、「PPIパネル」を活用した初の協働プロジェクトを実施した。",
-      "tags": [
-        "学術・エビデンス"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "中外製薬 PI3Kα阻害薬・イナボリシブ PIK3CA変異HR陽性HER2陰性の再発乳がんを対象に承...",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81440",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T19:50:00Z",
-      "published_label": "2026/12/23 04:50",
-      "summary": "中外製薬は12月22日、経口PI3Kα選択的阻害薬・イナボリシブについて、PIK3CA遺伝子変異を有するホルモン受容体（HR）陽性かつHER2陰性の手術不能又は再発乳がんを対象に承認申請したと発表した。",
-      "tags": [
-        "業界動向",
-        "承認・新薬"
-      ],
-      "importance": 2,
-      "keywords": []
-    },
-    {
-      "title": "厚労省 血管炎治療薬・タブネオスの承認27年３月末で取消し キッセイ薬品に業務改善命令を発出",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81439",
-      "source": "ミクスOnline",
-      "published": "2026-12-22T04:20:00Z",
-      "published_label": "2026/12/22 13:20",
-      "summary": "厚生労働省は12月22日、血管炎治療薬・タブネオスカプセル10mg（一般名：アバコパン）に関して、製造販売承認を取消すと発表した。",
-      "tags": [
-        "承認・新薬",
-        "法令・行政"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "厚労省 27年度予算案 創薬・先端医療1262億円、MCM1415億円で調整 新たな投資枠を積極活用",
-      "link": "https://www.mixonline.jp/tabid55.html?artid=81437",
-      "source": "ミクスOnline",
-      "published": "2026-12-21T19:52:00Z",
-      "published_label": "2026/12/22 04:52",
-      "summary": "厚生労働省は2027年度予算案で、「創薬・先端医療」に日本成長戦略で新設する「強く豊かな日本投資枠」の1197億円を含む1262億円確保する方向で調整を進める。",
-      "tags": [
-        "法令・行政"
-      ],
-      "importance": 4,
       "keywords": []
     },
     {
