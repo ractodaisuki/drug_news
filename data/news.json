@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-28T23:10:26.509589Z",
-  "updated_label": "2026/12/29 08:10",
-  "count": 143,
+  "updated_at": "2026-12-29T21:42:55.879518Z",
+  "updated_label": "2026/12/30 06:42",
+  "count": 142,
   "items": [
+    {
+      "title": "「薬が増えるのはイヤ」と治療強化を拒否する患者、どうアプローチする？",
+      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/misawa_iwaoka/202612/595469.html",
+      "source": "日経メディカル Online",
+      "published": "2026-12-29T15:00:00Z",
+      "published_label": "2026/12/30 00:00",
+      "summary": "丁寧に指導をしても反応が乏しい、そもそも治療に関心がないのかも……？ そう感じたときは、「患者さんが今何に一番困っているのか」を尋ね、異なる角度で見るようにしています。「困りごと」をひもとくと、糖尿病を抱えている生活に疲れ、投げやりになっていることが浮き彫りになる場合があるためです。 患者さんは、糖尿病と診断されたその瞬間から医療者に生活が評価・管理されるようになります。痛みや息苦しさのような症状がなくても、食事、運動、服薬、通院、検…",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2,
+      "keywords": []
+    },
     {
       "title": "ボトルのまま調剤する薬一覧｜小分け・分包の注意点と処方日数の疑義照会",
       "link": "https://yakuzaic.com/archives/149110",
@@ -14,19 +27,6 @@
         "医療安全"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "わが国初の進行性骨化性線維異形成症に対する治療薬／IPSEN",
-      "link": "https://www.carenet.com/news/general/carenet/64215?utm_source=rss&utm_medium=rss",
-      "source": "CareNet.com 医療ニュース",
-      "published": "2026-12-28T19:00:00Z",
-      "published_label": "2026/12/29 04:00",
-      "summary": "IPSENは、進行性骨化性線維異形成症（FOP）に対するわが国初の治療薬パロバロテン（商品名：ソホノス）の発売に寄せて、都内でメディアセミナーを開催した。 FOPは、筋肉、腱、靭帯などの軟部組織が永久的に骨…",
-      "tags": [
-        "その他"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
@@ -637,21 +637,6 @@
         "法令・行政"
       ],
       "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "PIK3CA遺伝子変異陽性でHR陽性HER2陰性の手術不能または再発乳癌に経口PI3Kα選択的阻害薬イナボリシブが承認申請",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/search/cancer/news/202612/595702.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-23T15:00:00Z",
-      "published_label": "2026/12/24 00:00",
-      "summary": "中外製薬は2026年12月22日、PIK3CA遺伝子変異を有するホルモン受容体（HR）陽性かつHER2陰性の手術不能または再発乳癌に対して、経口PI3Kα選択的阻害薬イナボリシブ（inavolisib）の承認申請を行ったと発表した。条件付承認制度に基づく申請で、承認されれば、同薬は乳癌に対する国内で初めてのPI3Kα選択的阻害薬となる見込み。 今回の承認申請は、海外で行われたフェーズ3試験であるINAVO120試験（NCT041914…",
-      "tags": [
-        "承認・新薬",
-        "学術・エビデンス",
-        "業界動向"
-      ],
-      "importance": 2,
       "keywords": []
     },
     {
