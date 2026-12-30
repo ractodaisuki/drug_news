@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-29T21:42:55.879518Z",
-  "updated_label": "2026/12/30 06:42",
-  "count": 142,
+  "updated_at": "2026-12-30T21:01:41.298053Z",
+  "updated_label": "2026/12/31 06:01",
+  "count": 143,
   "items": [
+    {
+      "title": "診療報酬改定、熊本地震対応など2026年を振り返る／日医",
+      "link": "https://www.carenet.com/news/general/carenet/64232?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-30T19:00:00Z",
+      "published_label": "2026/12/31 04:00",
+      "summary": "日本医師会（会長：松本 吉郎氏［松本皮膚科形成外科医院 理事長・院長］）は、12月23日に定例記者会見を開催した。会見では、会長の松本氏が第2世代顔認証付きカードリーダー導入をきわめて重要な課題として、日…",
+      "tags": [
+        "薬価・制度"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
+    {
+      "title": "GLP-1関連薬、胆嚢・消化管リスクは他剤より高い？",
+      "link": "https://www.carenet.com/news/general/carenet/64199?utm_source=rss&utm_medium=rss",
+      "source": "CareNet.com 医療ニュース",
+      "published": "2026-12-30T19:00:00Z",
+      "published_label": "2026/12/31 04:00",
+      "summary": "GLP-1受容体作動薬の使用は急速に拡大しているが、重篤な消化器系有害事象のリスクについては十分に明らかになっていない。米国の医療機器メーカー・PenumbraのAlin Kalayjian氏らは、2型糖尿病患者および肥満・…",
+      "tags": [
+        "安全性情報"
+      ],
+      "importance": 4,
+      "keywords": []
+    },
     {
       "title": "「薬が増えるのはイヤ」と治療強化を拒否する患者、どうアプローチする？",
       "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/misawa_iwaoka/202612/595469.html",
@@ -622,19 +648,6 @@
         "安全性情報",
         "承認・新薬",
         "薬価・制度"
-      ],
-      "importance": 4,
-      "keywords": []
-    },
-    {
-      "title": "出産無償化、基本単価は55万円、2028年2月から新制度施行へ",
-      "link": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595712.html",
-      "source": "日経メディカル Online",
-      "published": "2026-12-24T15:00:00Z",
-      "published_label": "2026/12/25 00:00",
-      "summary": "厚生労働省は2026年12月24日、社会保障審議会医療保険部会を開催した。同部会では、出産費用を無償化する新制度に関する議論の整理案を了承した。先立って、12月23日に行われた厚生労働省と財務省の大臣折衝で、分娩1件当たりの基本単価は55万円に、妊婦に現金で給付される出産時一時金は、2万円を基本とし、保険診療が発生した場合に一部負担額に応じて最大10万円（加算が最大8万円）に決定。今後、議論の整理案に基づいて、分娩取扱施設の体制や役割…",
-      "tags": [
-        "法令・行政"
       ],
       "importance": 4,
       "keywords": []
